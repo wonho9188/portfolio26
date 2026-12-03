@@ -286,6 +286,7 @@ export type Post = {
   sourceLabel?: string;
   image?: string;
   seriesOrder?: number;
+  numberSections?: boolean;
   presentation?: "screens";
 };
 const postImages: Record<string, string> = {

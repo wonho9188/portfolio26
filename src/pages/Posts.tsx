@@ -339,6 +339,7 @@ function PostArticle({
   const visibleSections = isScreenLesson
     ? [lessonSections[screenIndex]]
     : post.sections;
+  const showSectionNumbers = post.numberSections !== false;
   const screenUrl = (index: number) => {
     const screen = index ? String(index + 1) : undefined;
     return embedded
@@ -406,21 +407,31 @@ function PostArticle({
         </nav>
       )}
       <div className="article-layout">
-        {visibleSections.length > 0 && !isConceptIntro && !isScreenLesson && (
-          <nav className="article-toc" aria-label="이 글의 목차">
-            <p className="eyebrow">ON THIS PAGE</p>
-            {post.sections.map((s, i) => (
-              <button key={s.title} onClick={() => scrollTo(`section-${i}`)}>
-                {String(i + 1).padStart(2, "0")} {s.title}
-              </button>
-            ))}
-            {post.kind === "tech" && post.source && (
-              <TextLink href={post.source}>
-                기록의 바탕 보기 <Arrow />
-              </TextLink>
-            )}
-          </nav>
-        )}
+        {post.sections.some((section) => section.title) &&
+          !isConceptIntro &&
+          !isScreenLesson && (
+            <nav className="article-toc" aria-label="이 글의 목차">
+              <p className="eyebrow">ON THIS PAGE</p>
+              {post.sections.map(
+                (s, i) =>
+                  s.title && (
+                    <button
+                      key={s.title}
+                      onClick={() => scrollTo(`section-${i}`)}
+                    >
+                      {showSectionNumbers &&
+                        `${String(i + 1).padStart(2, "0")} `}
+                      {s.title}
+                    </button>
+                  ),
+              )}
+              {post.kind === "tech" && post.source && (
+                <TextLink href={post.source}>
+                  기록의 바탕 보기 <Arrow />
+                </TextLink>
+              )}
+            </nav>
+          )}
         <div className="article-body">
           {post.image && (
             <figure className="article-poster">
@@ -439,13 +450,13 @@ function PostArticle({
               id={`section-${i}`}
               tabIndex={-1}
             >
-              <SectionTitle>
-                {String((isScreenLesson ? screenIndex : i) + 1).padStart(
-                  2,
-                  "0",
-                )}{" "}
-                / {s.title}
-              </SectionTitle>
+              {s.title && (
+                <SectionTitle>
+                  {showSectionNumbers &&
+                    `${String((isScreenLesson ? screenIndex : i) + 1).padStart(2, "0")} / `}
+                  {s.title}
+                </SectionTitle>
+              )}
               {s.illustration && articleIllustrations[s.illustration] && (
                 <figure className="article-illustration">
                   <img
@@ -466,7 +477,7 @@ function PostArticle({
                       ? paragraphIndex === 0
                         ? "lesson-opening"
                         : "lesson-example"
-                      : undefined
+                      : "preserve-lines"
                   }
                 >
                   <LessonText text={p} emphasis={s.emphasis} />
