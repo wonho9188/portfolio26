@@ -10,6 +10,10 @@ import moveitMotionPlanning from "../assets/moveit-motion-planning.png";
 import moveitGoalToMotion from "../assets/moveit-goal-to-motion.png";
 import agentHarnessCover from "../assets/agent-harness-cover.webp";
 import agentHarnessOnboarding from "../assets/agent-harness-onboarding.webp";
+import cloudWeekOneCover from "../assets/cloud-week-one-cover.webp";
+import cloudWeekOneElasticity from "../assets/cloud-week-one-elasticity.webp";
+import cloudWeekThreeServiceModels from "../assets/cloud-week-three-service-models.webp";
+import cloudWeekFourMapReduce from "../assets/cloud-week-four-mapreduce.webp";
 
 export const links = {
   email: "mailto:wonho9188@gmail.com",
@@ -275,6 +279,10 @@ export const articleIllustrations: Record<string, string> = {
   "moveit-goal-to-motion": moveitGoalToMotion,
   "agent-harness-cover": agentHarnessCover,
   "agent-harness-onboarding": agentHarnessOnboarding,
+  "cloud-week-one-cover": cloudWeekOneCover,
+  "cloud-week-one-elasticity": cloudWeekOneElasticity,
+  "cloud-week-three-service-models": cloudWeekThreeServiceModels,
+  "cloud-week-four-mapreduce": cloudWeekFourMapReduce,
 };
 export type Post = {
   slug: string;
