@@ -276,8 +276,11 @@ function PostArticle({
   const { slug, title } = post;
   const ArticleTitle = embedded ? "h2" : "h1";
   const SectionTitle = embedded ? "h3" : "h2";
+  const StepTitle = embedded ? "h4" : "h3";
   const articleTitleId = useId();
-  const lessonSections = getLessonSlides(post);
+  const isEditorial = post.presentation === "article";
+  const cover = post.cover && articleIllustrations[post.cover.image];
+  const lessonSections = isEditorial ? [] : getLessonSlides(post);
   const isScreenLesson =
     lessonSections.length > 0 &&
     (post.kind === "tech" || post.presentation === "screens");
@@ -366,7 +369,7 @@ function PostArticle({
       ref={articleRef}
       tabIndex={embedded ? -1 : undefined}
       aria-labelledby={embedded ? articleTitleId : undefined}
-      className={`article-page ${embedded ? "graduate-article" : "container"}${isConceptIntro ? " concept-intro" : ""}${isScreenLesson ? " screen-lesson" : ""}${isScreenLesson && screenIndex > 0 ? " lesson-continuation" : ""}`}
+      className={`article-page ${embedded ? "graduate-article" : "container"}${isEditorial ? " editorial-article" : ""}${isConceptIntro ? " concept-intro" : ""}${isScreenLesson ? " screen-lesson" : ""}${isScreenLesson && screenIndex > 0 ? " lesson-continuation" : ""}`}
     >
       <header className="article-header">
         <div className="breadcrumbs">
@@ -381,6 +384,11 @@ function PostArticle({
         )}
         <p className="meta">{post.meta.replace(/^최원호 · /, "")}</p>
       </header>
+      {cover && post.cover && (
+        <figure className="article-illustration article-cover">
+          <img src={cover} alt={post.cover.alt} decoding="async" />
+        </figure>
+      )}
       {isRoboticsTopic && (
         <p className="article-topic">{roboticsTopic.title}</p>
       )}
@@ -551,7 +559,7 @@ function PostArticle({
                         {stepIndex + 1}
                       </span>
                       <div>
-                        <h3>{step.title}</h3>
+                        <StepTitle>{step.title}</StepTitle>
                         <p>
                           <LessonText text={step.body} emphasis={s.emphasis} />
                         </p>
@@ -567,8 +575,28 @@ function PostArticle({
                   ))}
                 </ul>
               )}
+              {s.example && (
+                <figure className="article-example">
+                  <figcaption>{s.example.label}</figcaption>
+                  <pre>{s.example.text}</pre>
+                </figure>
+              )}
             </section>
           ))}
+          {post.references && (
+            <nav className="article-references" aria-label="참고 자료">
+              <p className="eyebrow">참고 자료</p>
+              <ul>
+                {post.references.map(({ href, label }) => (
+                  <li key={href}>
+                    <TextLink href={href} target="_blank" rel="noopener noreferrer">
+                      {label} <Arrow />
+                    </TextLink>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+          )}
           {post.kind === "life" && post.source && (
             <TextLink
               className="article-source"
@@ -634,7 +662,8 @@ function PostArticle({
         </TextLink>
       )}
       {!embedded &&
-        (!post.presentation || screenIndex === lessonSections.length - 1) && (
+        (post.presentation !== "screens" ||
+          screenIndex === lessonSections.length - 1) && (
           <nav className="article-pagination" aria-label="다른 글">
             <Link to={previous ? `${base}/${previous.slug}` : listUrl}>
               <span className="eyebrow">

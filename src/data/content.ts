@@ -8,6 +8,8 @@ import gattaca from "../assets/gattaca.png";
 import moveitIntro from "../assets/moveit-intro.png";
 import moveitMotionPlanning from "../assets/moveit-motion-planning.png";
 import moveitGoalToMotion from "../assets/moveit-goal-to-motion.png";
+import agentHarnessCover from "../assets/agent-harness-cover.webp";
+import agentHarnessOnboarding from "../assets/agent-harness-onboarding.webp";
 
 export const links = {
   email: "mailto:wonho9188@gmail.com",
@@ -261,6 +263,7 @@ export type Section = {
   illustration?: string;
   illustrationAlt?: string;
   illustrationCaption?: string;
+  example?: { label: string; text: string };
   steps?: { title: string; body: string }[];
   interactive?: string;
   supplement?: string;
@@ -270,6 +273,8 @@ export const articleIllustrations: Record<string, string> = {
   "moveit-intro": moveitIntro,
   "moveit-motion-planning": moveitMotionPlanning,
   "moveit-goal-to-motion": moveitGoalToMotion,
+  "agent-harness-cover": agentHarnessCover,
+  "agent-harness-onboarding": agentHarnessOnboarding,
 };
 export type Post = {
   slug: string;
@@ -287,7 +292,9 @@ export type Post = {
   image?: string;
   seriesOrder?: number;
   numberSections?: boolean;
-  presentation?: "screens";
+  presentation?: "screens" | "article";
+  cover?: { image: string; alt: string };
+  references?: { label: string; href: string }[];
 };
 const postImages: Record<string, string> = {
   "bicentennial-man": bicentennial,

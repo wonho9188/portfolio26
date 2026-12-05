@@ -11,7 +11,9 @@ for (const width of [320, 1440]) {
     await page.setViewportSize({ width, height: 900 });
     const errors: string[] = [];
     page.on("pageerror", (error) => errors.push(error.message));
-    for (const post of source.posts.filter((p) => p.kind === "tech")) {
+    for (const post of source.posts.filter(
+      (p) => p.kind === "tech" && !("presentation" in p && p.presentation === "article"),
+    )) {
       const usesGraduateSidebar = post.group === "ai-masters";
       const hasChildren = source.posts.some(
         (child) => "parentSlug" in child && child.parentSlug === post.slug,
