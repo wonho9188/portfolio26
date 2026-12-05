@@ -14,6 +14,10 @@ import cloudWeekOneCover from "../assets/cloud-week-one-cover.webp";
 import cloudWeekOneElasticity from "../assets/cloud-week-one-elasticity.webp";
 import cloudWeekThreeServiceModels from "../assets/cloud-week-three-service-models.webp";
 import cloudWeekFourMapReduce from "../assets/cloud-week-four-mapreduce.webp";
+import cloudWeekNineLearning from "../assets/cloud-week-nine-machine-learning.webp";
+import cloudWeekTenConvolution from "../assets/cloud-week-ten-convolution.webp";
+import cloudWeekElevenPatterns from "../assets/cloud-week-eleven-patterns.webp";
+import cloudWeekTwelveMaze from "../assets/cloud-week-twelve-maze.webp";
 
 export const links = {
   email: "mailto:wonho9188@gmail.com",
@@ -283,6 +287,10 @@ export const articleIllustrations: Record<string, string> = {
   "cloud-week-one-elasticity": cloudWeekOneElasticity,
   "cloud-week-three-service-models": cloudWeekThreeServiceModels,
   "cloud-week-four-mapreduce": cloudWeekFourMapReduce,
+  "cloud-week-nine-machine-learning": cloudWeekNineLearning,
+  "cloud-week-ten-convolution": cloudWeekTenConvolution,
+  "cloud-week-eleven-patterns": cloudWeekElevenPatterns,
+  "cloud-week-twelve-maze": cloudWeekTwelveMaze,
 };
 export type Post = {
   slug: string;
