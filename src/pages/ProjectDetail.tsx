@@ -1,6 +1,6 @@
 import { Link, useLocation, useParams } from "react-router-dom";
 import { portfolioProjects } from "../data/world";
-import { links, posts } from "../data/content";
+import { links, posts, sortPostsByDate } from "../data/content";
 import { TextLink } from "../components/primitives";
 import { PostCard } from "../components/Cards";
 import { NotFound } from "./Posts";
@@ -49,7 +49,7 @@ export default function ProjectDetail() {
         <section className="project-page-related">
           <h2>이 작업에서 남긴 기술 기록</h2>
           <div className="card-grid">
-            {related.map((post) => (
+            {sortPostsByDate(related).map((post) => (
               <PostCard key={post.slug} post={post} />
             ))}
           </div>

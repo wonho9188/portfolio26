@@ -145,7 +145,6 @@ body:has(.screen-lesson:not(.graduate-article)) {
   margin-bottom: 24px;
 }
 .screen-lesson.lesson-continuation .breadcrumbs > .eyebrow,
-.screen-lesson.lesson-continuation .article-header > .meta,
 .screen-lesson.lesson-continuation .article-topic {
   display: none;
 }

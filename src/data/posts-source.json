@@ -27,6 +27,7 @@
       "quote": "로봇과 사람 사이의 경계는 무엇일까요?",
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "bicentennial-man",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "films",
       "status": "record"
     },
@@ -56,6 +57,7 @@
       "quote": "인간의 노력이란 무엇일까요?",
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "gattaca",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "films",
       "status": "record"
     },
@@ -83,6 +85,7 @@
       "quote": "나 자신과 타인의 감정을 이해하고 존중하는 태도.",
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "false-emotions",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "reading",
       "status": "record"
     },
@@ -110,6 +113,7 @@
       "quote": "서로 다른 지식을 연결해, 세상을 이해하는 시야를 넓히기.",
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "broad-shallow-knowledge",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "reading",
       "status": "record"
     },
@@ -136,6 +140,7 @@
       ],
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "graduation-design",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "activities",
       "status": "record"
     },
@@ -160,6 +165,7 @@
       ],
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "army-art-award",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "activities",
       "status": "record"
     },
@@ -184,11 +190,13 @@
       ],
       "source": "https://polar-cephalopod-b13.notion.site/Activity-22a483ba22f880c698b9cf8ffde6c7b5",
       "slug": "choir-accompanist",
+      "createdAt": "2026-11-16T13:11:49+09:00",
       "group": "activities",
       "status": "record"
     },
     {
       "slug": "moveit-concept-block",
+      "createdAt": "2026-11-19T14:10:10+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 1,
@@ -313,6 +321,7 @@
     },
     {
       "slug": "ros2-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 2,
@@ -340,6 +349,7 @@
     },
     {
       "slug": "lidar-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 3,
@@ -364,6 +374,7 @@
     },
     {
       "slug": "nav2-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 4,
@@ -388,6 +399,7 @@
     },
     {
       "slug": "natural-language-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 5,
@@ -412,6 +424,7 @@
     },
     {
       "slug": "llm-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 6,
@@ -436,6 +449,7 @@
     },
     {
       "slug": "mujoco-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 7,
@@ -460,6 +474,7 @@
     },
     {
       "slug": "task-planning-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 8,
@@ -484,12 +499,13 @@
     },
     {
       "slug": "design-trends",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "design",
       "title": "디자인 트렌드",
       "category": "DESIGN · WEB & UI",
       "excerpt": "2026년 웹 디자인 흐름을 살펴보고, 표현과 사용 경험을 함께 생각합니다.",
-      "meta": "자료 확인 · 2026.11.20",
+      "meta": "자료 확인",
       "status": "record",
       "source": "https://www.figma.com/resource-library/web-design-trends/",
       "sourceLabel": "Figma의 2026 웹 디자인 트렌드 보기",
@@ -506,12 +522,13 @@
     },
     {
       "slug": "style-guide-components",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "design",
       "title": "스타일 가이드와 컴포넌트",
       "category": "DESIGN · SYSTEM & COMPONENTS",
       "excerpt": "색상·폰트·여백의 공통 규칙이 버튼과 카드, 글 목록으로 이어지는 과정을 살펴봅니다.",
-      "meta": "WONHO 사이트 기준 · 2026.11.20",
+      "meta": "WONHO 사이트 기준",
       "status": "record",
       "sections": [
         {
@@ -526,12 +543,13 @@
     },
     {
       "slug": "design-reference-practice",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "design",
       "title": "디자인 감각 늘리는 법 : 레퍼런스 자주 보기",
       "category": "DESIGN · OBSERVATION & PRACTICE",
       "excerpt": "좋은 화면을 자주 보고, 좋아 보이는 이유를 기록하고, 내 화면에 적용하는 연습입니다.",
-      "meta": "디자인 관찰 노트 · 2026.11.20",
+      "meta": "디자인 관찰 노트",
       "status": "record",
       "source": "https://www.nngroup.com/articles/principles-visual-design/",
       "sourceLabel": "NN/g의 시각 디자인 원칙 읽기",
@@ -548,12 +566,13 @@
     },
     {
       "slug": "visual-priority",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "design",
       "title": "시각적 우선순위(레이아웃, 여백, 크기, 색상)",
       "category": "DESIGN · VISUAL HIERARCHY",
       "excerpt": "먼저 보여줄 내용을 정하고, 레이아웃·여백·크기·색상으로 읽는 흐름을 만드는 방법입니다.",
-      "meta": "디자인 기초 · 2026.11.20",
+      "meta": "디자인 기초",
       "status": "record",
       "source": "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/",
       "sourceLabel": "NN/g의 시각적 위계 설명 읽기",
@@ -570,12 +589,13 @@
     },
     {
       "slug": "component-kinds",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "design",
       "title": "컴포넌트의 종류",
       "category": "DESIGN · UI COMPONENTS",
       "excerpt": "버튼·입력창·탭·카드·알림을 역할별로 나누고, 직접 조작하며 쓰임을 살펴봅니다.",
-      "meta": "디자인 기초 · 2026.11.20",
+      "meta": "디자인 기초",
       "status": "record",
       "source": "https://designsystem.digital.gov/components/overview/",
       "sourceLabel": "USWDS의 컴포넌트 설명 보기",
@@ -592,12 +612,13 @@
     },
     {
       "slug": "tone-and-feel",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "design",
       "title": "톤 앤 매너와 룩앤필",
       "category": "DESIGN · IDENTITY & EXPERIENCE",
       "excerpt": "전달하려는 태도와 화면에서 느끼는 인상을 살펴보고, 문구와 시각 표현을 함께 맞추는 방법입니다.",
-      "meta": "디자인 기초 · 2026.11.20",
+      "meta": "디자인 기초",
       "status": "record",
       "source": "https://www.nngroup.com/articles/tone-of-voice-dimensions/",
       "sourceLabel": "NN/g의 톤 오브 보이스 설명 읽기",
@@ -614,6 +635,7 @@
     },
     {
       "slug": "fms-concept-block",
+      "createdAt": "2026-11-20T19:51:58+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 9,
@@ -638,6 +660,7 @@
     },
     {
       "slug": "conda-concept-block",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 10,
@@ -650,6 +673,7 @@
     },
     {
       "slug": "lifecycle-concept-block",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 11,
@@ -662,6 +686,7 @@
     },
     {
       "slug": "history-of-mathematicians",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "math",
       "title": "수학자의 역사",
@@ -673,6 +698,7 @@
     },
     {
       "slug": "buddhist-philosophy",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "life",
       "group": "thoughts",
       "title": "불교 철학",
@@ -684,6 +710,7 @@
     },
     {
       "slug": "cycle-of-suffering-and-happiness",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -696,6 +723,7 @@
     },
     {
       "slug": "nikaya",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -708,6 +736,7 @@
     },
     {
       "slug": "urdf-mujoco-simulation",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 12,
@@ -720,6 +749,7 @@
     },
     {
       "slug": "data-graph-visualization-habits",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "design",
       "title": "데이터 그래프 시각화 습관",
@@ -731,6 +761,7 @@
     },
     {
       "slug": "careful-with-relationships",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -743,6 +774,7 @@
     },
     {
       "slug": "being-the-childs-mother",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -777,6 +809,7 @@
     },
     {
       "slug": "choice-and-responsibility",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -811,6 +844,7 @@
     },
     {
       "slug": "love-without-expectations",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -851,6 +885,7 @@
     },
     {
       "slug": "monk-is-human",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -884,6 +919,7 @@
     },
     {
       "slug": "not-taking-on-anger",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -932,6 +968,7 @@
     },
     {
       "slug": "four-noble-truths",
+      "createdAt": "2026-12-02T22:34:42+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "buddhist-philosophy",
@@ -974,7 +1011,50 @@
       ]
     },
     {
+      "slug": "how-to-practice",
+      "createdAt": "2026-12-06T23:59:14+09:00",
+      "kind": "life",
+      "group": "thoughts",
+      "parentSlug": "buddhist-philosophy",
+      "title": "수행을 하는 방법",
+      "category": "PHILOSOPHY",
+      "excerpt": "욕구가 일어나는 순간을 알아차리고, 마음이 다른 데 가 있었다는 걸 알 때마다 지금으로 돌아오는 연습.",
+      "meta": "불교 철학",
+      "status": "record",
+      "numberSections": false,
+      "sections": [
+        {
+          "title": "즐거움과 괴로움은 함께 온다",
+          "p": [
+            "즐거움이 있으면 괴로움도 따라온다. 좋았던 순간이 끝나면 아쉽고, 즐거웠던 일이 다시 일어나길 바라게 된다. 고락은 그렇게 한 쌍이다.",
+            "사람들은 즐겁기만 한 세상을 바라고, 그런 곳을 천당이라 부르기도 한다. 하지만 즐거움이 끝나지도, 괴로움이 찾아오지도 않는 세상은 머릿속에서 그릴 수 있을 뿐이라고 생각한다."
+          ]
+        },
+        {
+          "title": "욕구가 일어났음을 알아차리기",
+          "p": [
+            "그렇다면 사람은 결국 고통 속에서 살아야 할까? 즐거움에는 괴로움도 따른다는 것을 알면, 즐거움을 붙들고 괴로움을 밀어내려는 마음부터 살펴볼 수 있다.",
+            "욕구에서 조금씩 자유로워지는 동안에도 욕구는 일어난다. 그때 ‘지금 이 즐거움이 계속됐으면 하는구나’, ‘이 불편함이 얼른 사라졌으면 하는구나’ 하고 알아차리는 것이다. 스님들이 하는 수행에서 내가 이해한 것도 이런 연습이다.",
+            "물질적으로 여유가 생겨도 마음이 계속 괴로울 때가 있다. 나보다 잘사는 사람을 보면서 마음이 괴로워진다면, ‘지금 내가 저 사람의 형편을 내 형편과 비교하고 있구나’ 하고 알아차려 볼 수 있다. 그렇게 내 마음에서 무슨 일이 일어나는지 살펴보는 것도 수행의 일부다."
+          ]
+        },
+        {
+          "title": "지금으로 돌아오는 연습",
+          "p": [
+            "내 안에 어떤 생각이 일어나고 있는지 자주 살펴본다. 걷다가도 어느 순간 어제 들은 말이나 내일 할 일에 마음이 가 있을 수 있다. 그걸 알아차렸다면 다시 발이 땅에 닿는 느낌을 느껴 본다.",
+            "마음이 다른 데 가 있었다는 걸 알아차릴 때마다 지금으로 돌아오는 연습. 그것이 수행이다."
+          ],
+          "emphasis": {
+            "strong": [
+              "마음이 다른 데 가 있었다는 걸 알아차릴 때마다 지금으로 돌아오는 연습"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "slug": "western-philosophy",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "title": "서양 철학",
@@ -986,6 +1066,7 @@
     },
     {
       "slug": "kants-dove",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "western-philosophy",
@@ -1014,6 +1095,7 @@
     },
     {
       "slug": "hegels-owl",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "thoughts",
       "parentSlug": "western-philosophy",
@@ -1041,6 +1123,7 @@
     },
     {
       "slug": "robotics-basics-and-terminology",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 13,
@@ -1053,6 +1136,7 @@
     },
     {
       "slug": "why-odom-is-always-wrong",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 14,
@@ -1076,6 +1160,7 @@
     },
     {
       "slug": "tf-concept-block",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 15,
@@ -1088,6 +1173,7 @@
     },
     {
       "slug": "pid-control",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 16,
@@ -1100,6 +1186,7 @@
     },
     {
       "slug": "nav2-navigation-step-by-step",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 17,
@@ -1171,6 +1258,7 @@
     },
     {
       "slug": "packages-and-stacks",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 18,
@@ -1183,6 +1271,7 @@
     },
     {
       "slug": "llm-and-prompt-engineering",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "title": "LLM및프롬프트엔지니어링",
@@ -1194,6 +1283,7 @@
     },
     {
       "slug": "llm-landscape-2026",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "llm-and-prompt-engineering",
@@ -1207,6 +1297,7 @@
     },
     {
       "slug": "llm-agent-harness",
+      "createdAt": "2026-12-05T14:46:16+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "llm-and-prompt-engineering",
@@ -1352,6 +1443,7 @@
     },
     {
       "slug": "data-analysis",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "title": "데이터분석",
@@ -1363,6 +1455,7 @@
     },
     {
       "slug": "understanding-big-data",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "data-analysis",
@@ -1376,6 +1469,7 @@
     },
     {
       "slug": "cloud-and-ai",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "title": "클라우드와AI",
@@ -1387,6 +1481,7 @@
     },
     {
       "slug": "cloud-computing-concepts",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "cloud-and-ai",
@@ -1505,6 +1600,7 @@
       "status": "record",
       "presentation": "article",
       "slug": "cloud-computing-technologies",
+      "createdAt": "2026-12-05T15:08:14+09:00",
       "seriesOrder": 3,
       "title": "클라우드 컴퓨팅 기술",
       "category": "AI MASTERS · CLOUD & AI · 3주차",
@@ -1610,6 +1706,7 @@
       "status": "record",
       "presentation": "article",
       "slug": "cloud-data-processing-and-trends",
+      "createdAt": "2026-12-05T15:08:14+09:00",
       "seriesOrder": 4,
       "title": "빅데이터 처리와 클라우드 동향",
       "category": "AI MASTERS · CLOUD & AI · 4주차",
@@ -1729,6 +1826,7 @@
       "status": "record",
       "presentation": "article",
       "slug": "artificial-intelligence-and-machine-learning",
+      "createdAt": "2026-12-06T01:18:31+09:00",
       "seriesOrder": 9,
       "title": "인공지능과 기계학습의 첫걸음",
       "category": "AI MASTERS · CLOUD & AI · 9주차",
@@ -1818,6 +1916,7 @@
       "status": "record",
       "presentation": "article",
       "slug": "neural-networks-and-cnn",
+      "createdAt": "2026-12-06T01:18:31+09:00",
       "seriesOrder": 10,
       "title": "인공신경망과 CNN",
       "category": "AI MASTERS · CLOUD & AI · 10주차",
@@ -1910,6 +2009,7 @@
       "status": "record",
       "presentation": "article",
       "slug": "deep-learning-and-unsupervised-learning",
+      "createdAt": "2026-12-06T01:18:31+09:00",
       "seriesOrder": 11,
       "title": "생성 모델과 비지도학습",
       "category": "AI MASTERS · CLOUD & AI · 11주차",
@@ -2000,6 +2100,7 @@
       "status": "record",
       "presentation": "article",
       "slug": "sequence-models-and-reinforcement-learning",
+      "createdAt": "2026-12-06T01:18:31+09:00",
       "seriesOrder": 12,
       "title": "순서를 기억하고 보상으로 배우는 AI",
       "category": "AI MASTERS · CLOUD & AI · 12주차",
@@ -2082,6 +2183,7 @@
     },
     {
       "slug": "full-stack-service-development",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "title": "풀스택서비스구축",
@@ -2093,6 +2195,7 @@
     },
     {
       "slug": "service-technology-evolution",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "full-stack-service-development",
@@ -2106,6 +2209,7 @@
     },
     {
       "slug": "aruco-markers-vs-uwb",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 19,
@@ -2118,6 +2222,7 @@
     },
     {
       "slug": "behavior-tree",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 20,
@@ -2130,6 +2235,7 @@
     },
     {
       "slug": "groot",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 21,
@@ -2142,6 +2248,7 @@
     },
     {
       "slug": "gimbal-lock",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 22,
@@ -2154,6 +2261,7 @@
     },
     {
       "slug": "robot-remote-management-ssh",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "tech",
       "group": "robotics-concept-blocks",
       "seriesOrder": 23,
@@ -2166,6 +2274,7 @@
     },
     {
       "slug": "various-emotions",
+      "createdAt": "2026-11-23T00:20:36+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "다양한 감정",
@@ -2177,6 +2286,7 @@
     },
     {
       "slug": "what-to-strive-for-in-the-ai-era",
+      "createdAt": "2026-11-25T23:27:27+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "AI 시대에는 뭘 위해 노력해야 할까?",
@@ -2223,6 +2333,7 @@
     },
     {
       "slug": "how-to-face-emotions",
+      "createdAt": "2026-11-25T23:27:27+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "감정을 대하는 법",
@@ -2255,6 +2366,7 @@
     },
     {
       "slug": "reason-for-living",
+      "createdAt": "2026-11-30T14:19:27+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "삶의 이유",
@@ -2288,6 +2400,7 @@
     },
     {
       "slug": "future-self-visualization",
+      "createdAt": "2026-11-25T23:27:27+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "이미 이루어낸 나를 상상하기",
@@ -2322,6 +2435,7 @@
     },
     {
       "slug": "desire-like-seawater",
+      "createdAt": "2026-11-28T18:28:29+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "바닷물 같은 욕망",
@@ -2357,6 +2471,7 @@
     },
     {
       "slug": "ai-valuable-abilities",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "AI로 귀해질 능력",
@@ -2396,6 +2511,7 @@
     },
     {
       "slug": "sixteen-years-of-a-webtoon-artist",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "없는사람 작가의 16년을 보며",
@@ -2431,6 +2547,7 @@
     },
     {
       "slug": "the-power-of-saju",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "사주의 힘",
@@ -2464,6 +2581,7 @@
     },
     {
       "slug": "former-lover",
+      "createdAt": "2026-11-30T00:18:38+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "헤어진 애인",
@@ -2504,6 +2622,7 @@
     },
     {
       "slug": "interpretation-and-confirmation-bias",
+      "createdAt": "2026-12-02T22:34:42+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "해석 편향과 확증 편향",
@@ -2539,6 +2658,7 @@
     },
     {
       "slug": "anxiety-and-looking-too-far-ahead",
+      "createdAt": "2026-12-02T22:34:42+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "너무 멀리 바라볼 때",
@@ -2572,6 +2692,7 @@
     },
     {
       "slug": "writing-my-own-portfolio",
+      "createdAt": "2026-12-04T18:13:19+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "내가 직접 쓰는 포트폴리오",
@@ -2591,6 +2712,7 @@
     },
     {
       "slug": "when-your-boss-singles-you-out",
+      "createdAt": "2026-12-03T23:18:12+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "상사한테 찍혔을 때",
@@ -2639,6 +2761,7 @@
     },
     {
       "slug": "what-knowledge-to-build",
+      "createdAt": "2026-12-06T01:18:31+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "어떤 지식을 쌓아야될까?",
@@ -2650,6 +2773,7 @@
     },
     {
       "slug": "why-live-and-what-i-like",
+      "createdAt": "2026-12-06T01:18:31+09:00",
       "kind": "life",
       "group": "personal-thoughts",
       "title": "왜 사는가? 나는 뭘 좋아하는가?",
@@ -2728,7 +2852,46 @@
       ]
     },
     {
+      "slug": "why-art-and-philosophy",
+      "createdAt": "2026-12-06T23:48:30+09:00",
+      "kind": "life",
+      "group": "personal-thoughts",
+      "title": "예술과 철학을 하는 이유",
+      "category": "REFLECTIONS",
+      "excerpt": "좋아하는 소리와 오래 기억에 남는 장면을 들여다보면, 내가 무엇을 아름답다고 느끼고 무엇을 중요하게 여기는지 조금씩 알게 된다.",
+      "meta": "나의 생각",
+      "status": "record",
+      "numberSections": false,
+      "source": "https://www.youtube.com/shorts/_8pveF5gIuw",
+      "sourceLabel": "참고 영상 보기",
+      "sections": [
+        {
+          "title": "낙엽을 밟을 때 발바닥에 닿는 느낌",
+          "p": [
+            "쇼츠에서 직관과 통찰에 관한 이야기를 들었다. 한 가지 일을 할 때도 수많은 정보가 들어온다. 그중 무엇을 눈여겨보고 무엇을 흘려보낼지 고르는 게 안목이고, 같은 상황에서 다른 사람이 놓친 것을 알아차리는 데서 직관과 통찰이 시작된다는 이야기였다.",
+            "영상에서는 그런 힘을 기르려면 온몸으로 느끼는 감각을 되살려 보라고 했다. 강의를 듣는 동안에도 의자에 실리는 몸의 무게를 느낄 수 있고, 길을 걷다 낙엽을 밟으면 발바닥에 닿는 감촉이 있다. 눈으로 보고 귀로 듣는 데 집중하다 보면 그런 감각은 쉽게 잊힌다. 예술과 문화, 사회와 철학에 관심을 가지면 그동안 놓쳤던 것에 눈을 돌리고, 따로 지나쳤던 경험을 연결해 생각해 볼 수 있다는 말에 공감했다."
+          ]
+        },
+        {
+          "title": "내가 무엇을 아름답다고 느끼는지",
+          "p": [
+            "나는 거기서 한 걸음 더 나아가 생각해 봤다. 내가 예술과 철학을 하는 이유는 결국 나라는 사람을 더 잘 알기 위해서다. 지나온 하루를 돌아보면 분명 좋았던 순간이 있는데, 무엇이 왜 좋았는지까지 생각해 보는 일은 드물다.",
+            "내가 듣기 좋았던 소리를 다시 꺼내 표현하면 음악이 되고, 눈에 오래 남은 장면을 색과 선으로 옮기면 그림이 된다. 내가 멋있다고 느꼈던 움직임을 몸으로 표현하면 춤이 된다. 내게 예술은 그렇게 아름답다고 느낀 것을 붙잡아 표현하는 일이다. 각자의 표현이 서로에게 닿고 쌓이면서 문화가 되고, 우리가 사는 사회의 모습도 조금씩 만들어 간다고 생각한다.",
+            "철학도 내게는 비슷하다. 내가 옳다고 여겨 온 생각을 꺼내 놓고, 왜 그렇게 생각하는지, 어떤 이유에서 그 생각이 참이라고 믿는지 되묻는 일이다. 그런 질문을 따라가다 보면 내가 무엇을 중요하게 여기는지가 드러난다."
+          ]
+        },
+        {
+          "title": "내가 느낀 것을 들여다보기",
+          "p": [
+            "같은 낙엽을 밟아도 누구는 바스락거리는 소리를 먼저 듣고, 누구는 발밑에서 부서지는 감촉을 기억할 수 있다. 나도 내가 보고, 듣고, 만지고, 움직이고, 생각한 것을 그냥 흘려보내기 전에 잠깐 돌아보고 싶다. 무엇이 눈에 들어왔는지, 어떤 기분이 들었는지, 그중 뭐가 오래 남았는지 내 감각의 주체로서 살펴보는 것이다.",
+            "그렇게 알아차리는 것이 늘어나고, 느낀 것에 대해 한 번 더 생각하다 보면 복잡한 상황에서도 무엇이 중요한지 조금 더 잘 알아볼 수 있을 것 같다. 나는 그렇게 감각을 넓히고 이해하는 일이 직관과 통찰의 뿌리라고 생각한다."
+          ]
+        }
+      ]
+    },
+    {
       "slug": "punch-drunkard-episode-44",
+      "createdAt": "2026-12-05T19:52:56+09:00",
       "kind": "life",
       "group": "films",
       "title": "펀치드렁커드 44화",

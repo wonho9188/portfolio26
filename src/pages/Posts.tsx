@@ -9,6 +9,7 @@ import {
   lifeGroups,
   posts,
   roboticsTopic,
+  sortPostsByDate,
   techGroups,
 } from "../data/content";
 import type { Post } from "../data/content";
@@ -18,7 +19,7 @@ import {
   Arrow,
   scrollTo,
 } from "../components/primitives";
-import { PostRow } from "../components/Cards";
+import { PostDate, PostMetadata, PostRow } from "../components/Cards";
 import KinematicsLab from "../components/KinematicsLab";
 import CoordinateFramesTF from "../components/CoordinateFramesTF";
 import CoordinatesPlayground from "../components/CoordinatesPlayground";
@@ -51,6 +52,7 @@ function graduateArticleUrl(slug: string, screen?: string) {
 function GraduateReader({ courses }: { courses: Post[] }) {
   const [params] = useSearchParams();
   const requestedSlug = params.get("article");
+  const linkId = useId();
   const entries = courses.map((course) => ({
     course,
     articles: getTopicPosts("tech", aiMastersTopicId, course.slug),
@@ -84,15 +86,17 @@ function GraduateReader({ courses }: { courses: Post[] }) {
                 </Link>
                 {active && articles.length > 0 && (
                   <ul className="graduate-article-links">
-                    {articles.map((item) => (
+                    {sortPostsByDate(articles).map((item) => (
                       <li key={item.slug}>
                         <Link
                           to={graduateArticleUrl(item.slug)}
+                          aria-labelledby={`${linkId}-${item.slug}`}
                           aria-current={
                             item.slug === article.slug ? "page" : undefined
                           }
                         >
-                          {item.title}
+                          <span id={`${linkId}-${item.slug}`}>{item.title}</span>
+                          <PostDate createdAt={item.createdAt} />
                         </Link>
                       </li>
                     ))}
@@ -119,7 +123,7 @@ function PostTabs({ kind }: { kind: "tech" | "life" }) {
   const index = groups.findIndex((g) => g[0] === current);
   const isRoboticsTopic = kind === "tech" && current === roboticsTopic.id;
   const isDesignTopic = kind === "tech" && current === designTopic.id;
-  const filtered = getTopicPosts(kind, current);
+  const filtered = sortPostsByDate(getTopicPosts(kind, current));
   useEffect(() => {
     const list = tabsRef.current;
     const tab = list?.querySelector<HTMLButtonElement>(
@@ -199,9 +203,9 @@ function PostTabs({ kind }: { kind: "tech" | "life" }) {
             {isDesignTopic && (
               <p className="topic-description">{designTopic.description}</p>
             )}
-            <div className={`post-list${kind === "tech" ? " tech-post-grid" : ""}`}>
-              {filtered.map((p, i) => (
-                <PostRow key={p.slug} post={p} number={i + 1} />
+            <div className="post-list post-grid">
+              {filtered.map((post) => (
+                <PostRow key={post.slug} post={post} />
               ))}
             </div>
             {!filtered.length && (
@@ -382,7 +386,10 @@ function PostArticle({
         {post.excerpt && (!isScreenLesson || screenIndex === 0) && (
           <p className="lead">{post.excerpt}</p>
         )}
-        <p className="meta">{post.meta.replace(/^최원호 · /, "")}</p>
+        <PostMetadata
+          text={post.meta.replace(/^최원호 · /, "")}
+          createdAt={post.createdAt}
+        />
       </header>
       {cover && post.cover && (
         <figure className="article-illustration article-cover">
@@ -408,9 +415,9 @@ function PostArticle({
         </p>
       )}
       {childPosts.length > 0 && (
-        <nav className="post-list" aria-label={`${post.title} 글 목록`}>
-          {childPosts.map((child, index) => (
-            <PostRow key={child.slug} post={child} number={index + 1} />
+        <nav className="post-list post-grid" aria-label={`${post.title} 글 목록`}>
+          {sortPostsByDate(childPosts).map((child) => (
+            <PostRow key={child.slug} post={child} />
           ))}
         </nav>
       )}

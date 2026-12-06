@@ -8,6 +8,10 @@ test("post identifiers and publication states are consistent", () => {
   for (const post of source.posts) {
     expect(post.slug).toMatch(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
     expect(post.group).toBeTruthy();
+    expect(post.createdAt).toMatch(
+      /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}[+-]\d{2}:\d{2}$/,
+    );
+    expect(Number.isFinite(Date.parse(post.createdAt))).toBe(true);
     expect(["draft", "planned", "record"]).toContain(post.status);
     if (post.status !== "planned") {
       expect(post.sections.length).toBeGreaterThan(0);
@@ -265,6 +269,15 @@ test("Philosophy and Personal Thoughts open their respective articles", async ({
   await personalThoughts.click();
   await expect(page).toHaveURL(/#\/life\?topic=personal-thoughts$/);
   const personalPosts = page.getByRole("tabpanel", { name: /^나의 생각/ });
+  const latestFirst = source.posts
+    .filter((post) => post.group === "personal-thoughts")
+    .sort((a, b) => Date.parse(b.createdAt) - Date.parse(a.createdAt));
+  await expect(personalPosts.locator(".post-row h3")).toHaveText(
+    latestFirst.map((post) => post.title),
+  );
+  await expect(personalPosts.locator(".post-row time")).toHaveText(
+    latestFirst.map((post) => post.createdAt.slice(0, 10).replaceAll("-", ".")),
+  );
   await expect(
     personalPosts.getByRole("link", { name: "불교 철학", exact: true }),
   ).toHaveCount(0);

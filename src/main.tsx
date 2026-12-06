@@ -38,7 +38,7 @@ import "./styles/visual-priority.css";
 import "./styles/component-kinds.css";
 import "./styles/tone-and-feel.css";
 import "./styles/fms-overview.css";
-import "./styles/tech-post-grid.css";
+import "./styles/post-grid.css";
 import App from "./App";
 
 createRoot(document.getElementById("root")!).render(

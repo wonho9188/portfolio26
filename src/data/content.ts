@@ -294,6 +294,7 @@ export const articleIllustrations: Record<string, string> = {
 };
 export type Post = {
   slug: string;
+  createdAt: string;
   kind: "tech" | "life";
   title: string;
   category: string;
@@ -325,6 +326,11 @@ export const posts: Post[] = source.posts.map((p) => ({
     : undefined) as Post["presentation"],
   image: postImages[p.slug],
 }));
+export function sortPostsByDate(items: readonly Post[]) {
+  return [...items].sort(
+    (a, b) => (Date.parse(b.createdAt) || 0) - (Date.parse(a.createdAt) || 0),
+  );
+}
 export const roboticsTopic = {
   id: "robotics-concept-blocks",
   label: "로보틱스 개념 블록",

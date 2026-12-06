@@ -41,6 +41,28 @@ export function ProjectCard({
     </article>
   );
 }
+export function PostDate({ createdAt }: Pick<Post, "createdAt">) {
+  if (!createdAt) return null;
+  const day = createdAt.slice(0, 10);
+  return (
+    <time className="post-date" dateTime={day}>
+      {day.replaceAll("-", ".")}
+    </time>
+  );
+}
+
+export function PostMetadata({
+  text,
+  createdAt,
+}: Pick<Post, "createdAt"> & { text: string }) {
+  return (
+    <p className="meta post-meta">
+      {text && <span>{text}</span>}
+      <PostDate createdAt={createdAt} />
+    </p>
+  );
+}
+
 export function PostCard({ post }: { post: Post }) {
   return (
     <article className="post-card">
@@ -55,20 +77,23 @@ export function PostCard({ post }: { post: Post }) {
       </h3>
       <p>{post.excerpt}</p>
       <div className="card-meta">
-        <span>
-          {post.status === "draft"
-            ? post.meta.replace("DRAFT ·", "DRAFT /")
-            : post.meta}
-        </span>
+        <PostMetadata
+          text={
+            post.status === "draft"
+              ? post.meta.replace("DRAFT ·", "DRAFT /")
+              : post.meta
+          }
+          createdAt={post.createdAt}
+        />
         <Arrow />
       </div>
     </article>
   );
 }
-export function PostRow({ post, number }: { post: Post; number: number }) {
+export function PostRow({ post, number }: { post: Post; number?: number }) {
   return (
     <article className={`post-row ${post.image ? "has-media" : ""}`}>
-      {!post.image && (
+      {!post.image && number !== undefined && (
         <span className="row-number">{String(number).padStart(2, "0")}</span>
       )}
       {post.image && (
@@ -90,8 +115,8 @@ export function PostRow({ post, number }: { post: Post; number: number }) {
             {post.title}
           </Link>
         </h3>
-        {post.excerpt && <p>{post.excerpt}</p>}
-        <p className="meta">{post.meta}</p>
+        {post.excerpt && <p className="post-excerpt">{post.excerpt}</p>}
+        <PostMetadata text={post.meta} createdAt={post.createdAt} />
       </div>
       <Arrow />
     </article>

@@ -8,6 +8,7 @@ import {
   principles,
   sideWork,
   skills,
+  sortPostsByDate,
   utilities,
 } from "../data/content";
 import { Arrow, SectionHeading, TextLink } from "../components/primitives";
@@ -215,8 +216,7 @@ export default function AboutMe() {
           description="로보틱스 개념과 디자인 원리, 수학을 정리합니다."
         />
         <div className="card-grid">
-          {posts
-            .filter((p) => p.kind === "tech")
+          {sortPostsByDate(posts.filter((post) => post.kind === "tech"))
             .slice(0, 4)
             .map((p) => (
               <PostCard post={p} key={p.slug} />

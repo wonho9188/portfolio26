@@ -57,7 +57,7 @@ React 19, TypeScript, Vite 8, React Router 7, Three.js를 사용합니다. GitHu
 
 - 주제 주소: `/#/blog?topic=robotics-concept-blocks`
 - 글에 `kind: "tech"`, `group: "robotics-concept-blocks"`를 지정하면 이 목록에 모입니다.
-- `seriesOrder`로 읽는 순서를 정합니다. 이 연재의 이전·다음 글은 같은 주제 안에서 연결됩니다.
+- 글 목록은 `createdAt`(시간대를 포함한 ISO 8601 등록 시각) 기준으로 최신 글부터 표시합니다. `seriesOrder`는 연재의 이전·다음 글을 연결하는 데 사용합니다.
 - [글 작성 안내](docs/ROBOTICS_CONCEPT_BLOCKS.md)와 [글 데이터 작성 틀](docs/examples/robotics-post.json)을 참고합니다.
 
 기존 회사명 `핑크랩`의 재직 시작은 사용자 제공 정보인 **2026.02**를 유지합니다. 실무 경력과 기타 경험을 분리했고 KDT 두 과정의 최우수상은 칩으로 표시합니다.

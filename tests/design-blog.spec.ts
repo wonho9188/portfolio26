@@ -12,13 +12,13 @@ test("design tab opens a sourced trend article and stays within its category", a
   await expect(page).toHaveURL(/blog\?topic=design$/);
   await expect(design).toHaveAttribute("aria-selected", "true");
   await expect(page.locator(".post-list h3")).toHaveText([
+    "데이터 그래프 시각화 습관",
     "디자인 트렌드",
     "스타일 가이드와 컴포넌트",
     "디자인 감각 늘리는 법 : 레퍼런스 자주 보기",
     "시각적 우선순위(레이아웃, 여백, 크기, 색상)",
     "컴포넌트의 종류",
     "톤 앤 매너와 룩앤필",
-    "데이터 그래프 시각화 습관",
   ]);
   await page.reload();
   await expect(design).toHaveAttribute("aria-selected", "true");
