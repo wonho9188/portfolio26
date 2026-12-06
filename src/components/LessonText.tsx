@@ -6,13 +6,15 @@ export type LessonEmphasis = { strong?: string[]; underline?: string[] };
 export default function LessonText({
   text,
   emphasis,
+  sourceLink,
 }: {
   text: string;
   emphasis?: LessonEmphasis;
+  sourceLink?: string;
 }) {
   const terms = new Set(emphasis?.strong ?? []);
   const underlines = new Set(emphasis?.underline ?? []);
-  const phrases = [...new Set([...terms, ...underlines])]
+  const phrases = [...new Set([...terms, ...underlines, sourceLink ?? ""])]
     .filter(Boolean)
     .sort((a, b) => b.length - a.length);
   if (!phrases.length) return <>{text}</>;
@@ -23,7 +25,17 @@ export default function LessonText({
   return (
     <>
       {text.split(pattern).map((part, index) =>
-        terms.has(part) ? (
+        part === sourceLink ? (
+          <a
+            className="article-inline-source"
+            href={sourceLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            key={index}
+          >
+            {part}
+          </a>
+        ) : terms.has(part) ? (
           <strong className="lesson-term" key={index}>
             {part}
           </strong>

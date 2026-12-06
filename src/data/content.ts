@@ -305,6 +305,7 @@ export type Post = {
   parentSlug?: string;
   sections: Section[];
   source?: string;
+  sourceInline?: boolean;
   sourceLabel?: string;
   image?: string;
   seriesOrder?: number;

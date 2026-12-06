@@ -495,7 +495,11 @@ function PostArticle({
                       : "preserve-lines"
                   }
                 >
-                  <LessonText text={p} emphasis={s.emphasis} />
+                  <LessonText
+                    text={p}
+                    emphasis={s.emphasis}
+                    sourceLink={post.sourceInline ? post.source : undefined}
+                  />
                 </p>
               ))}
               {s.interactive === "kinematics" && (
@@ -604,7 +608,7 @@ function PostArticle({
               </ul>
             </nav>
           )}
-          {post.kind === "life" && post.source && (
+          {post.kind === "life" && post.source && !post.sourceInline && (
             <TextLink
               className="article-source"
               href={post.source}

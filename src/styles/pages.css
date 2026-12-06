@@ -616,6 +616,12 @@ body:has(.screen-lesson:not(.graduate-article)) {
 .article-source {
   margin-top: 32px;
 }
+.article-inline-source {
+  color: var(--color-accent);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
 .article-body h2 {
   margin-bottom: 32px;
   font-weight: 700;
