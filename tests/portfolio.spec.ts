@@ -289,6 +289,29 @@ test("Philosophy and Personal Thoughts open their respective articles", async ({
   }
 });
 
+test("posts without a contents list use a full reading column on desktop", async ({
+  page,
+}) => {
+  const slug = "when-anxiety-rises";
+  const post = source.posts.find((item) => item.slug === slug)!;
+  await page.goto(`./#/life/${slug}`);
+  const paragraphs = page.locator(".article-body > section > p");
+  const sourceParagraphs = post.sections[0].p;
+  await expect(paragraphs).toHaveText(sourceParagraphs);
+  await page.evaluate(() => document.fonts.ready);
+  const lines = await paragraphs.evaluateAll((nodes) =>
+    nodes.map((paragraph) =>
+      Math.round(
+        paragraph.getBoundingClientRect().height /
+          parseFloat(getComputedStyle(paragraph).lineHeight),
+      ),
+    ),
+  );
+  expect(lines).toEqual(
+    sourceParagraphs.map((paragraph) => paragraph.split("\n").length),
+  );
+});
+
 for (const width of [320, 375, 768, 1200, 1440]) {
   test(`all pages fit ${width}px without cut titles`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });

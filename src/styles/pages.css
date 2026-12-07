@@ -600,7 +600,7 @@ body:has(.screen-lesson:not(.graduate-article)) {
   line-height: 1.85;
 }
 .article-layout {
-  grid-template-columns: 224px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 52rem);
   gap: 80px;
   justify-content: normal;
 }
@@ -712,7 +712,6 @@ body:has(.screen-lesson:not(.graduate-article)) {
     height: 240px;
   }
   .article-layout {
-    grid-template-columns: 1fr;
     gap: 64px;
   }
   .article-toc {
