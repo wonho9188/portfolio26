@@ -214,7 +214,7 @@ test("graduate courses open articles beside the sidebar and preserve direct link
     /#\/blog\?topic=ai-masters&article=cloud-computing-concepts$/,
   );
   await expect(
-    article.getByRole("heading", { name: "클라우드 컴퓨팅 개념" }),
+    article.getByRole("heading", { name: "1. 클라우드 컴퓨팅 개념" }),
   ).toBeVisible();
   await page.goto("./#/blog/service-technology-evolution");
   await expect(

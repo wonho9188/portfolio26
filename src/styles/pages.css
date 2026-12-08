@@ -1017,3 +1017,78 @@ body:has(.screen-lesson:not(.graduate-article)) {
     grid-column: 1 / -1;
   }
 }
+.article-exercises {
+  margin-block: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-line);
+}
+.article-body .article-exercises > h2,
+.article-body .article-exercises > h3 {
+  margin: 0 0 16px;
+  font-size: clamp(1.5rem, 2.5vw, 1.75rem);
+  line-height: 1.5;
+}
+.article-exercises .exercise-intro {
+  margin: 0 0 24px;
+  color: var(--color-muted);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.article-exercises .exercise-list {
+  display: grid;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.article-body .exercise-list > li {
+  margin: 0;
+  padding: clamp(16px, 3vw, 24px);
+  min-width: 0;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--color-surface);
+}
+.article-body .exercise-list > li::before {
+  content: none;
+}
+.exercise-number {
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.article-body .exercise-question {
+  margin: 12px 0 20px;
+  font-size: 1.125rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+.exercise-solution {
+  border-top: 1px solid var(--color-line);
+}
+.exercise-solution summary {
+  min-height: 44px;
+  padding-block: 12px;
+  color: var(--color-accent);
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.exercise-solution summary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+.exercise-solution > div {
+  padding-block: 8px;
+}
+.article-body .exercise-solution p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.85;
+  overflow-wrap: anywhere;
+}
+.article-body .exercise-solution .exercise-answer {
+  margin-bottom: 12px;
+  font-weight: 700;
+}

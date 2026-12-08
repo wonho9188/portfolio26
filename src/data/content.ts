@@ -313,6 +313,11 @@ export type Post = {
   presentation?: "screens" | "article";
   cover?: { image: string; alt: string };
   references?: { label: string; href: string }[];
+  exercises?: {
+    question: string;
+    answer: string;
+    explanation: string;
+  }[];
 };
 const postImages: Record<string, string> = {
   "bicentennial-man": bicentennial,

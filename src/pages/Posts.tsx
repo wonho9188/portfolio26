@@ -42,9 +42,13 @@ import ComponentKinds from "../components/ComponentKinds";
 import ToneAndFeel from "../components/ToneAndFeel";
 import FMSOverview from "../components/FMSOverview";
 import { getLessonSlides } from "../data/lesson-slides";
+import ArticleExercises from "../components/ArticleExercises";
 
 function graduateArticleUrl(slug: string, screen?: string) {
-  const params = new URLSearchParams({ topic: aiMastersTopicId, article: slug });
+  const params = new URLSearchParams({
+    topic: aiMastersTopicId,
+    article: slug,
+  });
   if (screen) params.set("screen", screen);
   return `/blog?${params}`;
 }
@@ -95,7 +99,9 @@ function GraduateReader({ courses }: { courses: Post[] }) {
                             item.slug === article.slug ? "page" : undefined
                           }
                         >
-                          <span id={`${linkId}-${item.slug}`}>{item.title}</span>
+                          <span id={`${linkId}-${item.slug}`}>
+                            {item.title}
+                          </span>
                           <PostDate createdAt={item.createdAt} />
                         </Link>
                       </li>
@@ -258,7 +264,8 @@ export function Article() {
   const post = posts.find((p) => p.slug === slug);
   if (!post) return <NotFound />;
   if (post.kind === "tech" && post.group === aiMastersTopicId) {
-    const article = getTopicPosts("tech", aiMastersTopicId, post.slug)[0] ?? post;
+    const article =
+      getTopicPosts("tech", aiMastersTopicId, post.slug)[0] ?? post;
     return (
       <Navigate
         to={graduateArticleUrl(article.slug, params.get("screen") ?? undefined)}
@@ -415,7 +422,10 @@ function PostArticle({
         </p>
       )}
       {childPosts.length > 0 && (
-        <nav className="post-list post-grid" aria-label={`${post.title} 글 목록`}>
+        <nav
+          className="post-list post-grid"
+          aria-label={`${post.title} 글 목록`}
+        >
           {sortPostsByDate(childPosts).map((child) => (
             <PostRow key={child.slug} post={child} />
           ))}
@@ -439,6 +449,11 @@ function PostArticle({
                       {s.title}
                     </button>
                   ),
+              )}
+              {!!post.exercises?.length && (
+                <button onClick={() => scrollTo(`exercises-${post.slug}`)}>
+                  연습문제
+                </button>
               )}
               {post.kind === "tech" && post.source && (
                 <TextLink href={post.source}>
@@ -594,13 +609,25 @@ function PostArticle({
               )}
             </section>
           ))}
+          {(!isScreenLesson || screenIndex === lessonSections.length - 1) && (
+            <ArticleExercises
+              key={post.slug}
+              anchorId={`exercises-${post.slug}`}
+              exercises={post.exercises}
+              headingAs={embedded ? "h3" : "h2"}
+            />
+          )}
           {post.references && (
             <nav className="article-references" aria-label="참고 자료">
               <p className="eyebrow">참고 자료</p>
               <ul>
                 {post.references.map(({ href, label }) => (
                   <li key={href}>
-                    <TextLink href={href} target="_blank" rel="noopener noreferrer">
+                    <TextLink
+                      href={href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       {label} <Arrow />
                     </TextLink>
                   </li>
