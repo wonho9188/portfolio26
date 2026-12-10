@@ -19,6 +19,17 @@ import cloudWeekTenConvolution from "../assets/cloud-week-ten-convolution.webp";
 import cloudWeekElevenPatterns from "../assets/cloud-week-eleven-patterns.webp";
 import cloudWeekTwelveMaze from "../assets/cloud-week-twelve-maze.webp";
 import llmWeekTwoCover from "../assets/llm-week-two-cover.svg";
+import llmWeekThreeAttention from "../assets/llm-week-three-attention.svg";
+import llmWeekFourRag from "../assets/llm-week-four-rag.svg";
+import llmWeekFiveSimilarity from "../assets/llm-week-five-similarity.svg";
+import llmWeekSixChain from "../assets/llm-week-six-chain.svg";
+import llmWeekSevenChunks from "../assets/llm-week-seven-chunks.svg";
+import llmWeekNineData from "../assets/llm-week-nine-data.svg";
+import llmWeekTenPrompt from "../assets/llm-week-ten-prompt.svg";
+import llmWeekElevenFlip from "../assets/llm-week-eleven-flip.svg";
+import llmWeekTwelveConsistency from "../assets/llm-week-twelve-consistency.svg";
+import llmWeekThirteenFeedback from "../assets/llm-week-thirteen-feedback.svg";
+import llmFinalExamCover from "../assets/llm-final-exam-cover.svg";
 
 export const links = {
   email: "mailto:wonho9188@gmail.com",
@@ -293,6 +304,17 @@ export const articleIllustrations: Record<string, string> = {
   "cloud-week-eleven-patterns": cloudWeekElevenPatterns,
   "cloud-week-twelve-maze": cloudWeekTwelveMaze,
   "llm-week-two-cover": llmWeekTwoCover,
+  "llm-week-three-attention": llmWeekThreeAttention,
+  "llm-week-four-rag": llmWeekFourRag,
+  "llm-week-five-similarity": llmWeekFiveSimilarity,
+  "llm-week-six-chain": llmWeekSixChain,
+  "llm-week-seven-chunks": llmWeekSevenChunks,
+  "llm-week-nine-data": llmWeekNineData,
+  "llm-week-ten-prompt": llmWeekTenPrompt,
+  "llm-week-eleven-flip": llmWeekElevenFlip,
+  "llm-week-twelve-consistency": llmWeekTwelveConsistency,
+  "llm-week-thirteen-feedback": llmWeekThirteenFeedback,
+  "llm-final-exam-cover": llmFinalExamCover,
 };
 export type Post = {
   slug: string;
