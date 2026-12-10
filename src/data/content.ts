@@ -18,6 +18,7 @@ import cloudWeekNineLearning from "../assets/cloud-week-nine-machine-learning.we
 import cloudWeekTenConvolution from "../assets/cloud-week-ten-convolution.webp";
 import cloudWeekElevenPatterns from "../assets/cloud-week-eleven-patterns.webp";
 import cloudWeekTwelveMaze from "../assets/cloud-week-twelve-maze.webp";
+import llmWeekTwoCover from "../assets/llm-week-two-cover.svg";
 
 export const links = {
   email: "mailto:wonho9188@gmail.com",
@@ -291,6 +292,7 @@ export const articleIllustrations: Record<string, string> = {
   "cloud-week-ten-convolution": cloudWeekTenConvolution,
   "cloud-week-eleven-patterns": cloudWeekElevenPatterns,
   "cloud-week-twelve-maze": cloudWeekTwelveMaze,
+  "llm-week-two-cover": llmWeekTwoCover,
 };
 export type Post = {
   slug: string;
