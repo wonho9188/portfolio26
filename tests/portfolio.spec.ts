@@ -253,7 +253,6 @@ test("graduate course links follow lesson order rather than publication date", a
   await expect(titles).toHaveText([
     "26년 LLM 현황",
     "2. 거대 언어 모델(LLM)의 개요",
-    "프롬프트에서 하네스로",
     "3. LLM의 원리와 구조",
     "4. LLM의 활용방법",
     "5. RAG 개념과 구현",
@@ -264,6 +263,7 @@ test("graduate course links follow lesson order rather than publication date", a
     "11. 효과적인 프롬프트 설계하기",
     "12. 고급 프롬프트 엔지니어링",
     "13. 프롬프트 엔지니어링 실습과 피드백",
+    "프롬프트에서 하네스로",
     "기말고사 대비 · 출제 범위와 서술형 답안",
   ]);
 });

@@ -1482,7 +1482,7 @@
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "llm-and-prompt-engineering",
-      "seriesOrder": 2,
+      "seriesOrder": 13.5,
       "title": "프롬프트에서 하네스로",
       "category": "AI MASTERS · LLM",
       "excerpt": "AI가 만든 초안은 작업의 시작입니다. 역할을 나누고, 사용자의 첫 화면을 점검하고, 테스트 결과로 완료를 판단하는 하네스 설계를 정리했습니다.",
