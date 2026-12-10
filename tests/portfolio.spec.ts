@@ -232,6 +232,42 @@ test("graduate courses open articles beside the sidebar and preserve direct link
   ).toBeInViewport();
 });
 
+test("graduate course links follow lesson order rather than publication date", async ({ page }) => {
+  await page.goto("./#/blog?topic=ai-masters&article=cloud-computing-concepts");
+  const sidebar = page.getByRole("navigation", { name: "대학원 과목" });
+  const titles = sidebar.locator(".graduate-article-links a > span:first-child");
+  const cloudTitles = [
+    "1. 클라우드 컴퓨팅 개념",
+    "3. 클라우드 컴퓨팅 기술",
+    "4. 빅데이터 처리와 클라우드 동향",
+    "9. 인공지능과 기계학습의 첫걸음",
+    "10. 인공신경망과 CNN",
+    "11. 생성 모델과 비지도학습",
+    "12. 순서를 기억하고 보상으로 배우는 AI",
+  ];
+  await expect(titles).toHaveText(cloudTitles);
+  await page.setViewportSize({ width: 375, height: 700 });
+  await expect(titles).toHaveText(cloudTitles);
+
+  await sidebar.getByRole("link", { name: "LLM및프롬프트엔지니어링", exact: true }).click();
+  await expect(titles).toHaveText([
+    "26년 LLM 현황",
+    "2. 거대 언어 모델(LLM)의 개요",
+    "프롬프트에서 하네스로",
+    "3. LLM의 원리와 구조",
+    "4. LLM의 활용방법",
+    "5. RAG 개념과 구현",
+    "6. 랭체인(LangChain)의 개요 및 주요 모듈",
+    "7. 랭체인으로 RAG 구현하기 #1",
+    "9. 랭체인으로 RAG 구현하기 #2",
+    "10. 프롬프트 엔지니어링의 기초",
+    "11. 효과적인 프롬프트 설계하기",
+    "12. 고급 프롬프트 엔지니어링",
+    "13. 프롬프트 엔지니어링 실습과 피드백",
+    "기말고사 대비 · 출제 범위와 서술형 답안",
+  ]);
+});
+
 test("Philosophy and Personal Thoughts open their respective articles", async ({
   page,
 }) => {

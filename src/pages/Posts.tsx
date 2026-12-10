@@ -90,7 +90,7 @@ function GraduateReader({ courses }: { courses: Post[] }) {
                 </Link>
                 {active && articles.length > 0 && (
                   <ul className="graduate-article-links">
-                    {sortPostsByDate(articles).map((item) => (
+                    {articles.map((item) => (
                       <li key={item.slug}>
                         <Link
                           to={graduateArticleUrl(item.slug)}
