@@ -10,6 +10,24 @@ import moveitMotionPlanning from "../assets/moveit-motion-planning.png";
 import moveitGoalToMotion from "../assets/moveit-goal-to-motion.png";
 import agentHarnessCover from "../assets/agent-harness-cover.webp";
 import agentHarnessOnboarding from "../assets/agent-harness-onboarding.webp";
+import dataAnalysisWeekTwoNightBus from "../assets/data-analysis-week-two-night-bus.webp";
+import dataAnalysisWeekFourSubplots from "../assets/data-analysis-week-four-subplots.webp";
+import dataAnalysisWeekFourLineChart from "../assets/data-analysis-week-four-line-chart.webp";
+import dataAnalysisWeekNineStockChart from "../assets/data-analysis-week-nine-stock-chart.webp";
+import dataAnalysisWeekTenDeliveryClusters from "../assets/data-analysis-week-ten-delivery-clusters.webp";
+import dataAnalysisWeekElevenRecyclingCounts from "../assets/data-analysis-week-eleven-recycling-counts.webp";
+import dataAnalysisWeekTwelveAbalonePredictions from "../assets/data-analysis-week-twelve-abalone-predictions.webp";
+import dataAnalysisWeekFourteenBostonTrainingMae from "../assets/data-analysis-week-fourteen-boston-training-mae.webp";
+import fullStackWeekTwoLibraryRequest from "../assets/full-stack-week-two-library-request.webp";
+import fullStackWeekTwoComponentRoles from "../assets/full-stack-week-two-component-roles.webp";
+import fullStackWeekThreeFastApiRequest from "../assets/full-stack-week-three-fastapi-request.webp";
+import fullStackWeekFourValidationFlow from "../assets/full-stack-week-four-validation-flow.webp";
+import fullStackWeekSixServingFlow from "../assets/full-stack-week-six-serving-flow.webp";
+import fullStackWeekNineCrawlingSources from "../assets/full-stack-week-nine-crawling-sources.webp";
+import fullStackWeekTenSheetsJsonFlow from "../assets/full-stack-week-ten-sheets-json-flow.webp";
+import fullStackWeekElevenNetlifyAnalyticsFlow from "../assets/full-stack-week-eleven-netlify-analytics-flow.webp";
+import fullStackWeekTwelveBootstrapGrid from "../assets/full-stack-week-twelve-bootstrap-grid.webp";
+import fullStackWeekThirteenV0Iteration from "../assets/full-stack-week-thirteen-v0-iteration.webp";
 import cloudWeekOneCover from "../assets/cloud-week-one-cover.webp";
 import cloudWeekOneElasticity from "../assets/cloud-week-one-elasticity.webp";
 import cloudWeekThreeServiceModels from "../assets/cloud-week-three-service-models.webp";
@@ -295,6 +313,24 @@ export const articleIllustrations: Record<string, string> = {
   "moveit-goal-to-motion": moveitGoalToMotion,
   "agent-harness-cover": agentHarnessCover,
   "agent-harness-onboarding": agentHarnessOnboarding,
+  "data-analysis-week-two-night-bus": dataAnalysisWeekTwoNightBus,
+  "data-analysis-week-four-subplots": dataAnalysisWeekFourSubplots,
+  "data-analysis-week-four-line-chart": dataAnalysisWeekFourLineChart,
+  "data-analysis-week-nine-stock-chart": dataAnalysisWeekNineStockChart,
+  "data-analysis-week-ten-delivery-clusters": dataAnalysisWeekTenDeliveryClusters,
+  "data-analysis-week-eleven-recycling-counts": dataAnalysisWeekElevenRecyclingCounts,
+  "data-analysis-week-twelve-abalone-predictions": dataAnalysisWeekTwelveAbalonePredictions,
+  "data-analysis-week-fourteen-boston-training-mae": dataAnalysisWeekFourteenBostonTrainingMae,
+  "full-stack-week-two-library-request": fullStackWeekTwoLibraryRequest,
+  "full-stack-week-two-component-roles": fullStackWeekTwoComponentRoles,
+  "full-stack-week-three-fastapi-request": fullStackWeekThreeFastApiRequest,
+  "full-stack-week-four-validation-flow": fullStackWeekFourValidationFlow,
+  "full-stack-week-six-serving-flow": fullStackWeekSixServingFlow,
+  "full-stack-week-nine-crawling-sources": fullStackWeekNineCrawlingSources,
+  "full-stack-week-ten-sheets-json-flow": fullStackWeekTenSheetsJsonFlow,
+  "full-stack-week-eleven-netlify-analytics-flow": fullStackWeekElevenNetlifyAnalyticsFlow,
+  "full-stack-week-twelve-bootstrap-grid": fullStackWeekTwelveBootstrapGrid,
+  "full-stack-week-thirteen-v0-iteration": fullStackWeekThirteenV0Iteration,
   "cloud-week-one-cover": cloudWeekOneCover,
   "cloud-week-one-elasticity": cloudWeekOneElasticity,
   "cloud-week-three-service-models": cloudWeekThreeServiceModels,

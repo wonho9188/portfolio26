@@ -4202,13 +4202,1825 @@
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "data-analysis",
-      "seriesOrder": 1,
-      "title": "빅데이터 이해",
-      "category": "AI MASTERS · DATA ANALYSIS",
-      "excerpt": "",
+      "seriesOrder": 2,
+      "title": "2. 빅데이터 이해와 데이터 분석",
+      "category": "AI MASTERS · DATA ANALYSIS · 2주차",
+      "excerpt": "밤늦게 집에 가려는 사람이 많은 곳은 어떻게 알아볼까요? 서울의 올빼미버스 이야기를 따라 빅데이터가 무엇이고, 기록을 어떻게 쓸 만한 답으로 바꾸는지 살펴봐요.",
       "meta": "데이터분석",
-      "status": "planned",
-      "sections": []
+      "status": "record",
+      "sections": [
+        {
+          "title": "밤에 버스를 어디로 보내면 좋을까요?",
+          "p": [
+            "집에 가려는데 막차가 떠났다고 상상해 봐요. 밤에 다니는 버스를 새로 만든다면, 어디에 정류장을 두면 좋을까요? 길을 한 번 둘러보는 것만으로는 날마다 어디에 사람이 많이 모이는지 알기 어려워요.",
+            "서울시는 심야에 휴대전화 발신이 많이 일어난 지역을 분석해 올빼미버스 노선을 정하는 데 참고했어요. 휴대전화 기록은 사람들이 많이 모인 곳을 짐작하는 단서였어요. 실제로 버스가 필요한 곳인지 판단하려면 시간대와 다른 교통 자료도 함께 살펴볼 수 있어요.",
+            "여러 곳에서 기록이 빠르게 생겨나고, 양이 많고 모양도 다양하면 표를 하나씩 열어 살피기 어려워요. 이렇게 쌓인 큰 데이터를 빅데이터라고 해요. 수업에서는 이 데이터를 저장하고 계산하고 활용하는 방법까지 함께 살펴봐요."
+          ],
+          "emphasis": {
+            "strong": [
+              "올빼미버스",
+              "빅데이터"
+            ]
+          }
+        },
+        {
+          "title": "빅데이터의 특징을 다섯 가지로 보기",
+          "p": [
+            "빅데이터를 설명하는 다섯 가지 영어 낱말은 모두 V로 시작해요. 처음에는 규모·다양성·속도를 3V라고 불렀고, 여기에 정확성과 가치를 더하면 5V가 돼요."
+          ],
+          "steps": [
+            {
+              "title": "규모 · Volume",
+              "body": "하루 기록과 1년 치 기록은 양이 다르지요. 여러 동네의 기록이 오랫동안 쌓이면 저장하고 살피는 데 더 많은 공간과 계산이 필요해요."
+            },
+            {
+              "title": "다양성 · Variety",
+              "body": "표로 적은 승차 수, 정류장 사진, 이용자 후기처럼 기록의 모양이 여러 가지예요."
+            },
+            {
+              "title": "속도 · Velocity",
+              "body": "새 기록이 얼마나 빠르게 들어오는지, 필요한 때에 얼마나 빨리 처리할 수 있는지 살펴봐요."
+            },
+            {
+              "title": "정확성 · Veracity",
+              "body": "시간이 잘못 적힌 기록이나 같은 기록이 두 번 들어온 일이 있을 수 있어요. 얼마나 믿고 써도 되는지 확인해요."
+            },
+            {
+              "title": "가치 · Value",
+              "body": "기록을 분석해 사람들이 오래 기다리는 시간과 장소를 찾고, 버스 배치를 바꾸는 데 활용할 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "3V",
+              "5V"
+            ]
+          }
+        },
+        {
+          "title": "표, 이름표가 달린 파일, 사진",
+          "p": [
+            "기록에 어떤 규칙이 있는지 보면 수집하고 정리할 방법을 고르기 쉬워요. 같은 버스 정보도 어떤 형태로 저장했는지에 따라 종류가 달라져요."
+          ],
+          "steps": [
+            {
+              "title": "정형 데이터",
+              "body": "정류장 이름, 날짜, 승차 수가 정해진 열에 들어 있는 표예요. 행과 열이 일정해 비교하거나 더하기 쉬워요."
+            },
+            {
+              "title": "반정형 데이터",
+              "body": "JSON이나 XML처럼 값마다 이름표가 달린 기록이에요. 어떤 기록에는 도착 시간과 정류장만 있고, 다른 기록에는 혼잡도도 들어갈 수 있어요."
+            },
+            {
+              "title": "비정형 데이터",
+              "body": "정류장 사진, 영상, 자유롭게 쓴 후기처럼 미리 정해 둔 열에 맞춰 들어가지 않는 자료예요. 후기에서 불편했던 이유를 알려면 글 내용을 따로 읽거나 분석해야 해요."
+            }
+          ]
+        },
+        {
+          "title": "기록은 어떻게 지도 위에 올라갈까요?",
+          "p": [
+            "버스에 탈 때마다 승차 기록이 생겨요. 여러 정류장에서 생긴 기록을 모으고, 저장하고, 필요한 계산을 한 뒤 지도나 그래프로 보여 줄 수 있어요. 큰 흐름은 생성 → 수집 → 저장 → 처리·분석 → 표현이에요.",
+            "표를 분석에 쓸 모양으로 옮길 때 ETL을 쓸 수 있어요. 여러 곳에서 기록을 꺼내고(추출), 시간이나 단위를 맞추고(변환), 쓸 곳에 넣는(적재) 과정이에요. 한 컴퓨터로 처리하기 어려울 만큼 기록이 많으면, 여러 컴퓨터에 일을 나누는 분산 처리를 쓸 수 있어요. 수업에서 다룬 하둡은 분산 저장과 처리를 돕는 도구의 한 예예요.",
+            "저장 공간, 처리 도구, 결과를 보는 화면을 이어 붙인 시스템을 빅데이터 플랫폼이라고 해요. 여기에 자료를 제공하는 곳, 분석하는 사람, 결과를 쓰는 기관과 시민까지 이어지면 빅데이터 생태계예요. 수업에서 말하는 서비스 프레임워크는 누가 장비나 소프트웨어를 제공하는지, 또 그 서비스가 서버·분석 도구·사용자 화면 중 어느 층에 해당하는지를 알아보는 분류표예요."
+          ],
+          "bullets": [
+            "인프라 층은 기록을 담고 계산할 서버나 클라우드예요.",
+            "플랫폼 층은 기록을 저장하고 처리·분석하는 도구예요. 형태가 다양한 자료를 저장하는 데 NoSQL 데이터베이스를 쓰는 경우도 있어요.",
+            "애플리케이션 층은 분석 결과를 지도나 대시보드처럼 실제로 사용할 수 있는 모양으로 보여 줘요."
+          ],
+          "emphasis": {
+            "strong": [
+              "ETL",
+              "분산 처리",
+              "빅데이터 플랫폼",
+              "빅데이터 생태계",
+              "NoSQL"
+            ]
+          }
+        },
+        {
+          "title": "무엇을 알고 싶은지에 따라 방법이 달라져요",
+          "p": [
+            "같은 승차 기록을 보더라도 궁금한 것이 다르면 할 일도 달라요. 수업에서는 분석 목적을 네 가지로 나눠 살펴봤어요."
+          ],
+          "steps": [
+            {
+              "title": "통계 분석",
+              "body": "지금까지 얼마나 탔는지 알아봐요. 요일별 승차 인원의 평균을 구하거나 정류장별 차이를 비교할 수 있어요."
+            },
+            {
+              "title": "예측 분석",
+              "body": "기존 기록을 바탕으로 앞으로의 일을 추정해요. 이번 주 금요일 밤에 몇 명쯤 탈지 예상하는 식이에요."
+            },
+            {
+              "title": "데이터 마이닝",
+              "body": "자료에 숨어 있는 규칙을 찾아요. 비슷한 시간대에 붐비는 정류장을 묶거나 평소와 크게 다른 승차 기록을 찾을 수 있어요."
+            },
+            {
+              "title": "최적화 분석",
+              "body": "정해진 조건 안에서 가장 나은 방법을 찾아요. 쓸 수 있는 버스가 세 대일 때 대기 시간을 가장 많이 줄이는 노선을 골라 보는 식이에요."
+            }
+          ]
+        },
+        {
+          "title": "질문에서 출발할까요, 기록부터 볼까요?",
+          "p": [
+            "처음부터 궁금한 문제가 뚜렷할 때도 있고, 기록을 보다 질문이 생길 때도 있어요."
+          ],
+          "steps": [
+            {
+              "title": "하향식 · 질문부터",
+              "body": "‘왜 금요일 밤에는 버스를 오래 기다릴까?’를 먼저 묻고, 답을 찾기 위해 배차 간격과 시간대별 승차 기록을 모아요."
+            },
+            {
+              "title": "상향식 · 기록부터",
+              "body": "승차 기록을 훑다가 특정 정류장에서만 자정 무렵에 승객이 몰린다는 점을 알아차렸어요. 왜 그런지 새로 묻고 살펴봐요."
+            },
+            {
+              "title": "프로토타이핑 · 작게 만들어 고치기",
+              "body": "어떤 자료가 도움이 될지 아직 잘 모르겠다면, 정류장 몇 곳만 골라 간단한 지도를 먼저 만들어 봐요. 빠진 정보가 보이면 더 모으고 지도를 다시 그려요."
+            }
+          ]
+        },
+        {
+          "title": "버스 문제를 푸는 여섯 단계",
+          "p": [
+            "데이터 과학은 기록으로 질문에 답을 찾는 일이에요. 수업의 두 자료는 단계 이름을 조금씩 다르게 부르지만, 질문을 정하고 자료를 모은 다음 답을 찾아 전달한다는 흐름은 같아요.",
+            "수업에 나온 시간 배분 예시에서는 수집이 19%, 정제와 전처리가 60%였어요. 모든 분석에 같은 비율이 적용되는 건 아니지만, 계산에 앞서 자료를 준비하는 데 시간이 꽤 들 수 있다는 점을 보여 줘요."
+          ],
+          "steps": [
+            {
+              "title": "1. 문제 정하기",
+              "body": "‘밤 12시 이후에 사람들이 오래 기다리는 정류장을 찾자’처럼 알고 싶은 것을 정해요. 어떤 결과를 만들고 어떻게 확인할지도 정해요."
+            },
+            {
+              "title": "2. 데이터 모으기",
+              "body": "시간표, 승차 기록, 정류장 위치를 찾아 모아요. 필요할 때는 공개자료나 새로 조사한 자료를 더해요."
+            },
+            {
+              "title": "3. 정리하기 · 전처리",
+              "body": "중복 기록을 확인하고, ‘밤 12시’와 ‘00:00’처럼 다르게 적힌 시간을 맞춰요. 값이 빈 칸은 실제로 0인지, 기록이 빠진 건지 확인해요."
+            },
+            {
+              "title": "4. 둘러보기 · 탐색적 데이터 분석(EDA)",
+              "body": "그래프나 지도를 그려 기록이 몰리는 시간과 장소를 살펴봐요. 눈에 띄는 값이 실제 상황인지 기록 오류인지도 확인해요."
+            },
+            {
+              "title": "5. 답 구하기 · 분석과 모델링",
+              "body": "노선별 대기 시간을 계산하거나, 다음 주의 승차 인원을 예측해요. 예측 모형을 만들었다면 모형을 만드는 데 쓰지 않은 기록과도 맞춰 봐요."
+            },
+            {
+              "title": "6. 결과 알리기 · 보고와 자동화",
+              "body": "어디에 버스가 더 필요한지 지도와 이유를 함께 보여 줘요. 같은 일을 매주 한다면 자료를 불러와 표를 만드는 작업을 자동으로 돌릴 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "전처리",
+              "탐색적 데이터 분석(EDA)",
+              "모델링"
+            ]
+          },
+          "example": {
+            "label": "다시 돌아가도 괜찮아요",
+            "text": "그래프에 어떤 정류장의 승차 인원이 갑자기 0명으로 나왔어요. 그날 기록이 빠진 거라면 3단계로 돌아가 확인해요. 자료가 부족하면 2단계에서 다시 모아요."
+          }
+        },
+        {
+          "title": "버스 말고도 데이터를 어디에 쓸까요?",
+          "p": [
+            "수업 자료에는 마트가 함께 팔리는 물건을 찾아 진열을 바꾸고, 항공기 엔진의 센서 기록으로 점검 시기를 판단하는 사례도 나와요. 아파트 관리비 비교처럼 비용이 유난히 높은 곳을 찾아 더 자세히 살펴보는 데도 쓸 수 있어요.",
+            "구매 기록으로 한 사람의 사적인 상황을 짐작해 광고를 보낸 사례도 나와요. 분석할 때는 목적에 필요한 기록만 쓰고, 개인별 정보는 꼭 필요할 때만 다뤄야 해요. 버스 노선을 그리는 지도에는 개인의 이름보다 동네별로 묶은 기록이 어울려요.",
+            "이 글은 2주차 강의자료 ‘빅데이터 이해’, ‘데이터 과학 기반의 빅데이터 분석’, ‘데이터 분석’을 바탕으로 정리했어요."
+          ]
+        }
+      ],
+      "presentation": "article",
+      "cover": {
+        "image": "data-analysis-week-two-night-bus",
+        "alt": "밤에 정류장으로 들어오는 파란 버스와, 사람들이 모인 곳을 점으로 나타낸 작은 지도"
+      },
+      "exercises": [
+        {
+          "question": "같은 승차 기록이 두 번 들어왔어요. 5V 중 무엇과 관련 있나요?",
+          "answer": "정확성(Veracity)이에요.",
+          "explanation": "기록이 많아도 중복이 있으면 타는 사람이 실제보다 많아 보일 수 있어요. 믿을 만한 자료인지 먼저 확인해요."
+        },
+        {
+          "question": "정류장별 승차 수가 담긴 표, JSON으로 저장한 운행 기록, 정류장 사진은 각각 어떤 데이터인가요?",
+          "answer": "표는 정형, JSON은 반정형, 사진은 비정형 데이터예요.",
+          "explanation": "정해진 열이 있는지, 값에 이름표만 붙어 있는지, 정해진 열 없이 내용이 담겨 있는지 살펴봐요."
+        },
+        {
+          "question": "‘금요일에 어느 정류장이 붐빌지 맞히기’와 ‘버스 세 대로 대기 시간이 가장 짧은 노선 찾기’는 어떤 분석인가요?",
+          "answer": "앞은 예측 분석, 뒤는 최적화 분석이에요.",
+          "explanation": "예측은 앞으로의 값을 추정하고, 최적화는 정해진 조건 안에서 더 나은 방법을 골라요."
+        },
+        {
+          "question": "승차 기록을 먼저 보다가 특정 정류장에서 밤 12시에 사람들이 몰리는 걸 발견했어요. 어떤 접근법인가요?",
+          "answer": "상향식 접근법이에요.",
+          "explanation": "기록에서 패턴을 찾고, 그 패턴을 보고 새로운 질문을 만들었어요."
+        },
+        {
+          "question": "승차 수가 빈 칸일 때 0으로 바꾸기 전에 무엇을 확인하나요?",
+          "answer": "정말 0명이었는지, 기록 자체가 빠졌는지 확인해요.",
+          "explanation": "빈 칸을 무조건 0으로 채우면 사람이 없는 곳으로 잘못 판단할 수 있어요. 분석 전에 하는 전처리의 예예요."
+        }
+      ]
+    },
+    {
+      "slug": "pandas-data-analysis",
+      "createdAt": "2026-12-12T16:23:49+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 3,
+      "title": "3. 판다스(Pandas)로 데이터 분석하기",
+      "category": "AI MASTERS · DATA ANALYSIS · 3주차",
+      "excerpt": "정류장별로 몇 명이 버스를 탔을까요? 작은 승차 기록표를 만들고, 원하는 칸을 꺼내고, 정류장별로 더하고, 다른 표에서 정류장 이름을 붙여 봐요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "버스 승차 기록을 표로 만들어요",
+          "p": [
+            "지난 시간에는 사람들이 어디서 버스를 많이 타는지 알아보려면 먼저 기록을 모아야 한다고 했어요. 이번에는 모아 둔 표를 파이썬으로 살펴봐요. 판다스(pandas)는 표를 읽고, 필요한 칸을 골라 계산할 수 있게 해 주는 파이썬 도구예요.",
+            "표 전체는 데이터프레임(DataFrame), 값이 한 줄로 늘어선 자료는 시리즈(Series)라고 해요. 승차 기록표에서 ‘승차 수’ 열 하나를 꺼내면 시리즈가 돼요. 아래 네 줄은 연습용으로 만든 가상의 기록이에요. 각 행에는 정류장 번호, 요일, 승차 수가 들어 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "판다스(pandas)",
+              "데이터프레임(DataFrame)",
+              "시리즈(Series)"
+            ]
+          },
+          "example": {
+            "label": "실습 1 · 아래 표부터 만들어 봐요",
+            "text": "import pandas as pd\n\nrides = pd.DataFrame({\n    \"stop_id\": [\"A\", \"A\", \"B\", \"C\"],\n    \"day\": [\"월\", \"화\", \"월\", \"월\"],\n    \"rides\": [12, 18, 5, 9],\n})\n\nprint(rides)\n#   stop_id day  rides\n# 0       A   월     12\n# 1       A   화     18\n# 2       B   월      5\n# 3       C   월      9"
+          }
+        },
+        {
+          "title": "값 옆에 이름표를 달 수 있어요",
+          "p": [
+            "시리즈에서 각 값의 이름표를 인덱스(index)라고 해요. 아무 이름표도 주지 않으면 보통 0, 1, 2 순으로 붙어요. 정류장 번호 ‘A’, ‘B’처럼 글자를 이름표로 쓸 수도 있어요.",
+            "시리즈에는 이름표와 값, 그리고 값의 종류(dtype)가 있어요. 이름표 ‘C’를 새로 넣었는데 그에 해당하는 값이 없으면 빈값으로 표시돼요. 예제에서는 NaN으로 나와요. 승차 기록이 없는 경우와 0명이 탔다고 확인한 경우는 구별해야 해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "인덱스(index)",
+              "dtype",
+              "NaN"
+            ]
+          },
+          "example": {
+            "label": "실습 2 · 이름표와 빈값을 살펴봐요",
+            "text": "counts = pd.Series({\"A\": 12, \"B\": 5}, name=\"rides\")\ncounts = counts.reindex([\"A\", \"B\", \"C\"])\n\nprint(counts.index.tolist())      # [\"A\", \"B\", \"C\"]\nprint(counts.to_numpy().tolist()) # [12.0, 5.0, nan]\nprint(counts.dtype)              # float64\nprint(pd.isna(counts.loc[\"C\"]))  # True"
+          }
+        },
+        {
+          "title": "파일을 열고 표의 앞뒤를 확인해요",
+          "p": [
+            "직접 표를 만들 수도 있고, 이미 있는 파일을 읽어 데이터프레임으로 바꿀 수도 있어요. CSV 파일은 read_csv(), 엑셀 파일은 read_excel()로 열어요. 아래 파일 이름은 예시라서, 실제 파일이 있다면 그 파일 이름으로 바꿔 주세요.",
+            "표가 길 때는 head(2)로 앞의 두 행, tail(2)로 뒤의 두 행을 확인해요. 표를 열자마자 몇 줄만 보면 열 이름과 자료가 기대한 모양으로 들어왔는지 알아보기 쉬워요. 행과 열을 바꿔 보고 싶으면 .T를 쓸 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "read_csv()",
+              "read_excel()",
+              "head(2)",
+              "tail(2)"
+            ]
+          },
+          "example": {
+            "label": "실습 3 · 앞뒤 두 줄을 확인해요",
+            "text": "# 실제 파일이 있는 경우 이름을 바꿔 실행해요.\n# rides = pd.read_csv(\"rides.csv\")\n# rides = pd.read_excel(\"rides.xlsx\")\n\nprint(rides.head(2))    # A 정류장 월요일과 화요일 기록\nprint(rides.tail(2))    # B, C 정류장 기록\nprint(rides.head(2).T)  # 앞의 두 행을 가로로 돌려 보기"
+          }
+        },
+        {
+          "title": "이름표로 고를까요, 자리로 고를까요?",
+          "p": [
+            "한 열을 시리즈로 꺼내려면 rides['day']를, 열을 표 모양 그대로 꺼내려면 rides[['day']]를 써요. 이름표로 행과 열을 함께 고를 때는 loc, 위에서 몇 번째인지와 왼쪽에서 몇 번째인지로 고를 때는 iloc를 써요. iloc의 첫 자리는 0번이에요.",
+            "아래에서는 월요일 기록만 골라 정류장 번호를 행 이름표로 달아요. 그러면 loc로 ‘B 정류장’을 찾을 수 있어요. 이름표가 숫자여도 loc는 이름표를 보고, iloc는 실제 자리를 세어요.",
+            "drop()은 행이나 열을 뺀 표를 돌려줘요. reset_index()는 다시 0부터 행 번호를 붙여요. 예를 들어 monday.reset_index()를 쓰면 정류장 번호가 표의 열로 돌아와요."
+          ],
+          "emphasis": {
+            "strong": [
+              "loc",
+              "iloc",
+              "drop()",
+              "reset_index()"
+            ]
+          },
+          "example": {
+            "label": "실습 4 · 같은 칸을 두 방법으로 찾아요",
+            "text": "print(type(rides[\"day\"]).__name__)   # Series\nprint(type(rides[[\"day\"]]).__name__) # DataFrame\n\nmonday = rides.loc[rides[\"day\"] == \"월\"]\nmonday = monday.set_index(\"stop_id\")\n\nprint(monday.loc[\"B\", \"rides\"])  # 5\nprint(monday.iloc[1, 1])         # 5\nprint(monday.drop(columns=\"day\"))\nprint(monday.reset_index())"
+          }
+        },
+        {
+          "title": "같은 정류장끼리 모아 더해요",
+          "p": [
+            "A 정류장의 승차 수는 월요일 12명과 화요일 18명을 더한 30명이에요. groupby()를 쓰면 정류장이 많아도 같은 번호끼리 묶고, 각 묶음을 계산하고, 결과를 한데 모을 수 있어요.",
+            "정류장과 요일을 같이 기준으로 삼을 수도 있어요. 그때는 ‘A, 월’처럼 이름표가 두 겹인 결과가 나와요. 이걸 다중 인덱스(MultiIndex)라고 해요. unstack()을 쓰면 안쪽 이름표인 요일을 표의 열로 펼칠 수 있어요."
+          ],
+          "steps": [
+            {
+              "title": "나누기",
+              "body": "A 기록끼리, B 기록끼리, C 기록끼리 모아요."
+            },
+            {
+              "title": "계산하기",
+              "body": "묶음마다 승차 수를 더해요. 평균이나 개수를 구할 수도 있어요."
+            },
+            {
+              "title": "다시 모으기",
+              "body": "A 30명, B 5명, C 9명을 한 결과로 보여 줘요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "groupby()",
+              "다중 인덱스(MultiIndex)",
+              "unstack()"
+            ]
+          },
+          "example": {
+            "label": "실습 5 · 정류장별 합계와 요일별 표",
+            "text": "totals = rides.groupby(\"stop_id\")[\"rides\"].sum()\nprint(totals.to_dict())  # {\"A\": 30, \"B\": 5, \"C\": 9}\n\ndaily = rides.groupby([\"stop_id\", \"day\"])[\"rides\"].sum()\nprint(daily.loc[(\"A\", \"화\")])  # 18\nprint(daily.unstack())         # 요일별 열로 펼친 표"
+          }
+        },
+        {
+          "title": "묶음을 요약하거나, 원래 행에 값을 붙여요",
+          "p": [
+            "정류장마다 전체 합계와 평균을 한 줄로 보고 싶으면 agg()로 요약해요. 각 기록 옆에 그 정류장의 평균을 붙이고 싶으면 transform()을 써요. A의 두 행에는 A의 평균인 15가 각각 들어가요.",
+            "filter()로 조건에 맞는 묶음의 행을 가져올 수도 있어요. 기록이 두 줄 이상인 정류장을 고르면 이 표에서는 A의 두 행만 남아요. get_group('A')는 이름을 지정해 A 묶음만 가져오는 방법이에요."
+          ],
+          "emphasis": {
+            "strong": [
+              "agg()",
+              "transform()",
+              "filter()",
+              "get_group('A')"
+            ]
+          },
+          "example": {
+            "label": "실습 6 · 같은 그룹으로 네 가지 작업",
+            "text": "groups = rides.groupby(\"stop_id\")\nprint(groups[\"rides\"].agg([\"sum\", \"mean\"]))\nprint(groups[\"rides\"].transform(\"mean\").tolist())\n# [15.0, 15.0, 5.0, 9.0]\n\nprint(groups.filter(lambda group: len(group) >= 2))\nprint(groups.get_group(\"A\"))"
+          }
+        },
+        {
+          "title": "정류장 번호가 같은 행끼리 연결해요",
+          "p": [
+            "승차 기록표에는 정류장 번호만 있어요. 다른 표에 정류장 이름이 적혀 있다면, 두 표가 함께 가진 정류장 번호를 열쇠처럼 써요. merge()에서 on은 맞춰 볼 열, how는 어떤 행을 남길지를 정해요.",
+            "예제에서는 C의 승차 기록은 있지만 정류장 이름이 없어요. 왼쪽 조인을 하면 C의 승차 기록은 그대로 남고 이름 칸만 빈값이 돼요."
+          ],
+          "bullets": [
+            "inner · 양쪽에 공통으로 있는 번호의 행을 남겨요. 예제에서는 A와 B예요.",
+            "left · 왼쪽인 승차 기록표의 행을 모두 남겨요. 예제에서는 A, B, C예요.",
+            "right · 오른쪽인 정류장 이름표의 행을 모두 남겨요. 예제에서는 A, B, D예요.",
+            "outer · 한쪽에만 나오는 번호까지 남겨요. 예제에서는 A, B, C, D예요."
+          ],
+          "emphasis": {
+            "strong": [
+              "merge()",
+              "on",
+              "how",
+              "왼쪽 조인"
+            ]
+          },
+          "example": {
+            "label": "실습 7 · 정류장 이름을 옆에 붙여요",
+            "text": "stops = pd.DataFrame({\n    \"stop_id\": [\"A\", \"B\", \"D\"],\n    \"stop_name\": [\"학교 앞\", \"도서관 앞\", \"공원 앞\"],\n})\n\njoined = rides.merge(stops, on=\"stop_id\", how=\"left\")\nprint(joined[[\"stop_id\", \"rides\", \"stop_name\"]])\n# A의 두 행과 B, C의 행이 남아요.\n# C의 stop_name에는 값이 없어요."
+          }
+        },
+        {
+          "title": "표의 모양이 같으면 아래로 이어 붙여요",
+          "p": [
+            "월요일 기록표와 화요일 기록표에 같은 열이 있다면, 화요일 행을 월요일 행 아래에 붙여 한 표로 볼 수 있어요. 이때 concat()을 써요. axis=0은 아래로 붙이라는 뜻이고, ignore_index=True는 합친 뒤 0부터 새 행 번호를 붙이라는 뜻이에요.",
+            "어떤 도구를 써야 할지 헷갈리면 결과 표의 모양을 떠올려 봐요. 승차 기록 옆에 정류장 이름이라는 새 열을 붙일 때는 merge(), 같은 모양의 기록을 아래에 더 붙일 때는 concat()이 어울려요."
+          ],
+          "emphasis": {
+            "strong": [
+              "concat()",
+              "axis=0",
+              "ignore_index=True",
+              "merge()"
+            ]
+          },
+          "example": {
+            "label": "실습 8 · 월요일과 화요일 기록을 합쳐요",
+            "text": "mon = rides.loc[rides[\"day\"] == \"월\"]\ntue = rides.loc[rides[\"day\"] == \"화\"]\n\nall_rides = pd.concat([mon, tue], axis=0, ignore_index=True)\nprint(all_rides[[\"stop_id\", \"day\", \"rides\"]])\nprint(all_rides.index.tolist())  # [0, 1, 2, 3]"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "pandas 공식 문서 · 행과 열 선택하기",
+          "href": "https://pandas.pydata.org/docs/user_guide/indexing.html"
+        },
+        {
+          "label": "pandas 공식 문서 · 그룹별 계산",
+          "href": "https://pandas.pydata.org/docs/user_guide/groupby.html"
+        },
+        {
+          "label": "pandas 공식 문서 · 병합하고 이어 붙이기",
+          "href": "https://pandas.pydata.org/docs/user_guide/merging.html"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "rides['day']와 rides[['day']]의 결과가 어떻게 다른가요?",
+          "answer": "앞은 시리즈, 뒤는 열이 하나인 데이터프레임이에요.",
+          "explanation": "대괄호 안에 열 이름을 바로 넣으면 열을 꺼내고, 열 이름을 리스트로 넣으면 표 모양을 유지해요."
+        },
+        {
+          "question": "‘B 정류장’이라는 이름표로 찾고 싶을 때와, 두 번째 행을 고르고 싶을 때는 각각 무엇을 쓰나요?",
+          "answer": "이름표로는 loc, 자리로는 iloc를 써요.",
+          "explanation": "인덱스가 B라면 loc['B'], 두 번째 행이라면 첫 자리가 0이므로 iloc[1]이에요."
+        },
+        {
+          "question": "각 기록 옆에 ‘그 정류장의 평균 승차 수’를 붙이려면 agg()와 transform() 중 무엇을 쓰나요?",
+          "answer": "transform()을 써요.",
+          "explanation": "agg()는 A의 두 기록을 하나의 평균으로 요약해요. transform()은 계산한 평균을 A의 두 행에 각각 넣을 수 있게 돌려줘요."
+        },
+        {
+          "question": "승차 기록에 C 정류장이 있지만 이름표에는 없어요. left 조인 결과에서 C는 어떻게 되나요?",
+          "answer": "C의 승차 기록이 남고 정류장 이름 칸이 비어요.",
+          "explanation": "left 조인은 왼쪽 표의 모든 행을 기준으로 삼아요. 오른쪽에 짝이 없는 행에는 오른쪽 표에서 가져올 값이 없어요."
+        },
+        {
+          "question": "같은 열을 가진 월요일 표와 화요일 표를 아래로 이어 붙이려면 무엇을 쓰나요?",
+          "answer": "pd.concat([mon, tue], ignore_index=True)를 써요.",
+          "explanation": "행을 그대로 이어 붙이고, ignore_index=True로 새 행 번호를 붙여요. 공통 번호로 정보를 찾아 옆에 붙이는 작업에는 merge()를 써요."
+        }
+      ]
+    },
+    {
+      "slug": "matplotlib-data-visualization",
+      "createdAt": "2026-12-12T16:28:10+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 4,
+      "title": "4. Matplotlib으로 그래프 그리기",
+      "category": "AI MASTERS · DATA ANALYSIS · 4주차",
+      "excerpt": "정류장별 승차 수를 표로 보면 숫자는 알 수 있어요. 이번에는 그 숫자를 선으로 이어, 어느 날 승객이 늘었는지 한눈에 알아봐요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "숫자 사이의 변화를 선으로 그려요",
+          "p": [
+            "3주차에는 판다스로 정류장별 승차 기록을 고르고 더했어요. 4주차에는 숫자를 그림으로 바꿔 봐요. 숫자가 언제 커지고 작아졌는지 쉽게 읽도록 그림으로 보여 주는 일을 데이터 시각화라고 해요.",
+            "Matplotlib은 파이썬에서 그래프를 그리는 도구예요. 아래는 월요일부터 목요일까지의 가상 승차 기록이에요. plot()은 요일과 승차 수를 순서대로 짝지어 점을 찍고, 그 점을 선으로 이어 줘요. Mon, Tue, Wed, Thu는 월, 화, 수, 목요일이에요."
+          ],
+          "emphasis": {
+            "strong": [
+              "데이터 시각화",
+              "Matplotlib",
+              "plot()"
+            ]
+          },
+          "example": {
+            "label": "실습 1 · A 정류장의 승차 기록을 그려요",
+            "text": "import matplotlib.pyplot as plt\n\ndays = [\"Mon\", \"Tue\", \"Wed\", \"Thu\"]\nstop_a = [12, 18, 15, 22]\nstop_b = [10, 13, 17, 16]\n\nplt.figure()\nplt.plot(days, stop_a, marker=\"o\")\nplt.show()"
+          }
+        },
+        {
+          "title": "종이 한 장과 그래프 한 칸을 구분해요",
+          "p": [
+            "그림 전체를 Figure, 그 안에서 실제 그래프를 그리는 한 칸을 Axes라고 해요. 도화지 한 장이 Figure라면, 그 위에 그린 그래프 상자가 Axes예요. 상자 안에는 가로축과 세로축, 선과 제목이 들어갈 수 있어요.",
+            "plt.subplots()를 처음 부르면 그림 한 장과 그래프 한 칸이 생겨요. 그림은 fig, 그래프 칸은 ax라고 부르는 경우가 많아요. ax.set()으로 그래프 제목과 가로축·세로축이 무엇을 뜻하는지 적을 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Figure",
+              "Axes",
+              "plt.subplots()",
+              "ax.set()"
+            ]
+          },
+          "example": {
+            "label": "실습 2 · 한 칸에 제목과 축 이름을 붙여요",
+            "text": "fig, ax = plt.subplots()\n\nax.plot(days, stop_a, marker=\"o\")\nax.set(\n    title=\"Stop A\",\n    xlabel=\"Day\",\n    ylabel=\"Riders\",\n)\n\nplt.show()"
+          }
+        },
+        {
+          "title": "두 선을 한 칸에 그릴까요, 나란히 놓을까요?",
+          "p": [
+            "같은 날 두 정류장의 차이를 바로 보고 싶다면 ax.plot()을 같은 칸에서 두 번 불러요. 그래프 하나에 선 두 개가 생겨요.",
+            "각 정류장의 모양을 따로 살피고 싶다면 plt.subplots(1, 2)로 한 줄에 두 칸을 만들어요. 왼쪽 칸은 axes[0], 오른쪽 칸은 axes[1]이에요. sharey=True는 세로축 범위를 공유한다는 뜻이라 두 그래프에서 같은 높이가 같은 승차 수를 뜻해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "plt.subplots(1, 2)",
+              "sharey=True"
+            ]
+          },
+          "example": {
+            "label": "실습 3 · 두 정류장을 나란히 비교해요",
+            "text": "fig, axes = plt.subplots(\n    1, 2, sharey=True, layout=\"constrained\"\n)\n\naxes[0].plot(days, stop_a, marker=\"o\")\naxes[0].set(title=\"Stop A\", ylabel=\"Riders\")\naxes[1].plot(days, stop_b, marker=\"s\")\naxes[1].set_title(\"Stop B\")\n\nplt.show()"
+          }
+        },
+        {
+          "title": "네 칸을 만들고 자리를 골라요",
+          "p": [
+            "그래프 네 개를 두 줄에 나누어 놓을 수도 있어요. plt.subplots(2, 2)는 도화지 한 장에 가로 두 칸, 세로 두 칸을 만들어요. axes[행, 열]은 0부터 세니까, axes[1, 0]은 아래 줄의 왼쪽이에요.",
+            "강의에는 fig.add_subplot(2, 2, 3)처럼 칸을 하나씩 만드는 방법도 나와요. 마지막 숫자는 1부터 세어서, 3은 위쪽 두 칸을 지난 뒤 아래쪽 왼편을 뜻해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "plt.subplots(2, 2)",
+              "axes[행, 열]",
+              "fig.add_subplot(2, 2, 3)"
+            ]
+          },
+          "illustration": "data-analysis-week-four-subplots",
+          "illustrationAlt": "정류장 A와 B가 윗줄, C와 D가 아랫줄에 놓인 2행 2열 선그래프. 네 그래프의 세로축 범위가 같다.",
+          "illustrationCaption": "한 장에 네 칸을 놓았어요. 네 칸이 같은 세로 눈금을 쓰면 승객 수를 쉽게 비교할 수 있어요.",
+          "example": {
+            "label": "실습 4 · 2행 2열로 네 정류장을 그려요",
+            "text": "stops = [\n    (\"Stop A\", stop_a),\n    (\"Stop B\", stop_b),\n    (\"Stop C\", [6, 8, 11, 10]),\n    (\"Stop D\", [7, 9, 8, 12]),\n]\n\nfig, axes = plt.subplots(\n    2, 2, figsize=(7.2, 5.2),\n    sharey=True, layout=\"constrained\"\n)\n\nfor ax, (name, counts) in zip(axes.flat, stops):\n    ax.plot(days, counts, marker=\"o\", color=\"#24578C\")\n    ax.set_title(name)\n    ax.set_ylim(0, 25)\n    ax.set_yticks([0, 5, 10, 15, 20, 25])\n    ax.grid(axis=\"y\", alpha=0.25)\n\nfig.supylabel(\"Riders\")\nplt.show()"
+          }
+        },
+        {
+          "title": "색, 선 모양, 범례로 두 선을 구별해요",
+          "p": [
+            "선 두 개를 한 칸에 그리면 어느 정류장의 선인지 표시해야 해요. color로 색을, linestyle으로 실선이나 점선을 정해요. marker를 쓰면 점 모양도 바꿀 수 있어요. 색에 점 모양이나 선 무늬를 함께 쓰면 흑백으로 봐도 두 선을 구별하기 쉬워요.",
+            "먼저 label로 선에 이름을 붙이고, ax.legend()로 그 이름과 선 모양을 함께 보여 주는 범례를 만들어요. loc='upper left'는 왼쪽 위에 놓으라는 뜻이에요. 그래프를 보고 범례가 선이나 점을 가리는지도 확인해요.",
+            "아래 그래프의 제목은 요일별 승차 수이고, 가로축은 요일, 세로축은 승객 수예요. 수요일(Wed)에만 B 정류장의 선이 A보다 위에 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "color",
+              "linestyle",
+              "marker",
+              "label",
+              "ax.legend()"
+            ]
+          },
+          "illustration": "data-analysis-week-four-line-chart",
+          "illustrationAlt": "월요일부터 목요일까지 정류장 A와 B의 승차 수를 비교한 선그래프. A는 12, 18, 15, 22명이고 B는 10, 13, 17, 16명이다. 수요일에만 B가 A보다 많다.",
+          "illustrationCaption": "파란 실선과 동그라미는 A, 주황 파선과 네모는 B예요. 왼쪽 위 범례에서도 확인할 수 있어요.",
+          "example": {
+            "label": "실습 5 · 한 칸에서 두 정류장의 추이를 비교해요",
+            "text": "fig, ax = plt.subplots(\n    figsize=(7.2, 3.9), layout=\"constrained\"\n)\n\nax.plot(days, stop_a, color=\"#24578C\",\n        linestyle=\"solid\", marker=\"o\", label=\"Stop A\")\nax.plot(days, stop_b, color=\"#9C462A\",\n        linestyle=\"dashed\", marker=\"s\", label=\"Stop B\")\n\nax.set(title=\"Riders by day\", xlabel=\"Day\", ylabel=\"Riders\")\nax.set_ylim(0, 25)\nax.set_yticks([0, 5, 10, 15, 20, 25])\nax.grid(axis=\"y\", alpha=0.25)\nax.legend(loc=\"upper left\")\nplt.show()"
+          }
+        },
+        {
+          "title": "다른 사람에게 보여 주기 전에 확인해요",
+          "p": [
+            "그래프를 다 그렸다면 보는 사람이 제목만 읽고도 무엇을 비교하는지 알 수 있는지 살펴봐요. 가로축과 세로축의 뜻, 승차 수의 단위도 분명해야 해요. 나란히 놓은 그래프로 값의 크기를 비교할 때는 눈금 범위도 확인해요.",
+            "파일로 남기고 싶을 때는 그래프를 그린 뒤 fig.savefig()를 호출해요. 파일 이름에 .png를 쓰면 그림 파일로 저장할 수 있어요. 아래 코드는 그래프를 만들고 화면에 보여 주기 전에 저장하는 순서예요."
+          ],
+          "emphasis": {
+            "strong": [
+              "fig.savefig()"
+            ]
+          },
+          "example": {
+            "label": "실습 6 · 그래프를 PNG 파일로 저장해요",
+            "text": "fig, ax = plt.subplots(layout=\"constrained\")\nax.plot(days, stop_a, marker=\"o\")\nax.set(title=\"Stop A\", xlabel=\"Day\", ylabel=\"Riders\")\n\nfig.savefig(\"stop-a-riders.png\", dpi=150)\nplt.show()"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Matplotlib 공식 문서 · 그림과 Axes",
+          "href": "https://matplotlib.org/stable/users/explain/quick_start.html"
+        },
+        {
+          "label": "Matplotlib 공식 문서 · 여러 그래프 배치",
+          "href": "https://matplotlib.org/stable/api/_as_gen/matplotlib.pyplot.subplots.html"
+        },
+        {
+          "label": "Matplotlib 공식 문서 · 범례",
+          "href": "https://matplotlib.org/stable/api/_as_gen/matplotlib.axes.Axes.legend.html"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "도화지 한 장에 그래프를 두 개 그렸어요. Figure와 Axes는 각각 몇 개인가요?",
+          "answer": "Figure는 한 개, Axes는 두 개예요.",
+          "explanation": "Figure는 전체 그림을 담고, Axes는 그래프가 실제로 그려지는 칸 하나를 뜻해요."
+        },
+        {
+          "question": "plt.subplots(2, 2)에서 오른쪽 아래 칸을 고르려면 어떻게 쓰나요?",
+          "answer": "axes[1, 1]이에요.",
+          "explanation": "행과 열 모두 0부터 세니까 둘째 줄과 둘째 칸의 번호는 각각 1이에요."
+        },
+        {
+          "question": "A 정류장과 B 정류장의 그래프를 두 칸에 나란히 뒀어요. 세로축 범위를 같게 하면 어떤 점이 좋나요?",
+          "answer": "두 그래프에서 같은 높이가 같은 승차 수를 뜻해요.",
+          "explanation": "범위가 다르면 한쪽의 선이 더 높아 보여도 실제 승차 수가 더 많다고 판단하기 어려워요."
+        },
+        {
+          "question": "선에 label='Stop A'를 붙였어요. 그래프에 범례를 나타내려면 어떤 함수를 부르나요?",
+          "answer": "ax.legend()를 불러요.",
+          "explanation": "label은 선의 이름을 정하고, legend()는 선 모양과 그 이름을 작은 상자에 보여 줘요."
+        },
+        {
+          "question": "정류장 그래프에서 A보다 B의 승객이 많았던 요일은 언제인가요?",
+          "answer": "수요일(Wed)이에요.",
+          "explanation": "그날 B는 17명이고 A는 15명이에요. 나머지 요일은 A의 승차 수가 더 많아요."
+        }
+      ]
+    },
+    {
+      "slug": "numpy-and-data-preprocessing",
+      "createdAt": "2026-12-12T16:31:51+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 5,
+      "title": "5. NumPy와 데이터 전처리",
+      "category": "AI MASTERS · DATA ANALYSIS · 5주차",
+      "excerpt": "버스 승차 수를 날짜별로 더하고, 사람이 많이 탄 날을 찾아봐요. 그런 다음 기록이 빠진 칸을 발견하면 어떻게 판단하고 정리할지 살펴봐요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "날짜별로 더할까요, 정류장별로 더할까요?",
+          "p": [
+            "지난 시간에는 승차 수를 선그래프로 그렸어요. 이번에는 숫자를 종이 표처럼 줄 맞춰 놓고 계산해 봐요. NumPy(넘파이)는 파이썬에서 이렇게 모아 둔 숫자, 즉 배열을 계산하는 도구예요.",
+            "한 행에 정류장 하나, 한 열에 날짜 하나를 두면, 정류장 두 곳의 3일치 표는 2행 3열이에요. axis=0은 행을 따라 위아래로 더하므로 날짜별 합계가 남아요. axis=1은 열을 따라 좌우로 더하므로 정류장별 합계가 남아요. 평균을 구하는 mean()에도 같은 규칙이 적용돼요."
+          ],
+          "emphasis": {
+            "strong": [
+              "NumPy(넘파이)",
+              "배열",
+              "axis=0",
+              "axis=1",
+              "mean()"
+            ]
+          },
+          "example": {
+            "label": "실습 1 · 같은 표에서 두 가지 합계를 구해요",
+            "text": "import numpy as np\n\n# 행: 정류장 A, B / 열: 월, 화, 수\ncounts = np.array([[12, 18, 15],\n                   [10, 13, 17]])\n\nprint(counts.shape)        # (2, 3)\nprint(counts.sum())        # 85\nprint(counts.sum(axis=0))  # [22 31 32], 날짜별\nprint(counts.sum(axis=1))  # [45 40], 정류장별\nprint(counts.mean(axis=1).round(2))  # [15.00 13.33]"
+          }
+        },
+        {
+          "title": "새 정류장은 아래에, 새 날짜는 옆에 붙여요",
+          "p": [
+            "정류장 C의 월·화·수 기록을 더한다면 표 아래에 한 행을 붙여요. 목요일 기록은 A와 B에 각각 한 칸씩 들어가니까 맨 오른쪽에 한 열을 붙여요. vstack()은 위아래로, hstack()은 2차원 표를 옆으로 붙일 때 쓸 수 있어요.",
+            "1차원 배열 두 개를 hstack()에 바로 넣으면 숫자가 옆으로 이어진 긴 1차원 배열이 돼요. 여러 행에 새 열을 넣으려면 reshape(-1, 1)로 한 열짜리 표를 만들어요. concatenate()는 이미 차원 수가 같은 배열을 지정한 축으로 붙여요."
+          ],
+          "emphasis": {
+            "strong": [
+              "vstack()",
+              "hstack()",
+              "reshape(-1, 1)",
+              "concatenate()"
+            ]
+          },
+          "example": {
+            "label": "실습 2 · 행과 열 하나씩 늘려 봐요",
+            "text": "stop_c = np.array([6, 8, 11])\nthursday = np.array([22, 16]).reshape(-1, 1)\n\nmore_stops = np.vstack((counts, stop_c))\nmore_days = np.hstack((counts, thursday))\nsame_result = np.concatenate((counts, thursday), axis=1)\n\nprint(more_stops.shape)  # (3, 3)\nprint(more_days)\n# [[12 18 15 22]\n#  [10 13 17 16]]\nprint(np.array_equal(more_days, same_result))  # True"
+          }
+        },
+        {
+          "title": "모든 칸에 더할 수도 있고, 같은 자리끼리 계산할 수도 있어요",
+          "p": [
+            "표 전체에 1을 더하면 모든 칸이 1씩 커져요. [0, 1, 0]을 더하면 각 정류장의 화요일 칸만 1씩 커져요. 이렇게 모양이 달라도 맞는 방향으로 작은 쪽이 퍼지듯 계산하는 것을 브로드캐스팅이라고 해요. 뒤쪽 축부터 비교해 길이가 같거나 한쪽 길이가 1이면 그 축을 맞출 수 있어요.",
+            "곱하기 기호 *는 같은 자리에 있는 값끼리 곱해요. 행렬 곱 @는 왼쪽 한 행과 오른쪽 한 열의 값들을 짝지어 곱한 뒤 합해요. 이때 왼쪽 표의 열 수와 오른쪽 표의 행 수가 같아야 해요. 수업에 나온 3차원 배열은 이런 표를 주 단위로 여러 장 쌓은 모습으로 생각하면 쉬워요."
+          ],
+          "emphasis": {
+            "strong": [
+              "브로드캐스팅",
+              "행렬 곱"
+            ]
+          },
+          "example": {
+            "label": "실습 3 · 숫자 더하기와 행렬 곱을 비교해요",
+            "text": "print((counts + 1)[0])             # [13 19 16]\nprint((counts + [0, 1, 0])[0])     # [12 19 15]\nprint((counts * counts)[0])        # [144 324 225]\n\n# 열 0은 모든 요일, 열 1은 화요일만 더해요.\npick = np.array([[1, 0], [1, 1], [1, 0]])\nprint(counts @ pick)\n# [[45 18]\n#  [40 13]]\n\nweeks = np.stack((counts, counts + 1))\nprint(weeks.shape)         # (2, 2, 3): 주, 정류장, 요일\nprint(weeks.sum(axis=0))   # 두 주의 같은 자리를 더해요."
+          }
+        },
+        {
+          "title": "15명 이상인 기록만 꺼내요",
+          "p": [
+            "숫자 하나하나에 ‘15명 이상인가요?’라고 물으면 True나 False가 들어 있는 표가 나와요. 이 표를 마스크라고 해요. counts[mask]는 True인 자리에 있던 숫자만 꺼내요.",
+            "np.where(mask)는 참이 된 자리의 행 번호와 열 번호를 알려 줘요. np.where(mask, 참일 때 값, 거짓일 때 값)처럼 쓰면 각 자리를 두 값 중 하나로 표시할 수도 있어요. all()은 모두가 조건에 맞는지, any()는 하나라도 맞는지 알려 줘요.",
+            "조건과 관계없이 지정한 자리만 골라야 할 때는 정수 인덱스를 써요. argsort()는 값이 작은 순서로 자리 번호를, argmax()와 argmin()은 가장 큰 값과 작은 값의 자리 번호를 돌려줘요."
+          ],
+          "emphasis": {
+            "strong": [
+              "마스크",
+              "np.where(mask)",
+              "all()",
+              "any()",
+              "argsort()",
+              "argmax()",
+              "argmin()"
+            ]
+          },
+          "example": {
+            "label": "실습 4 · 값, 위치, 표시를 각각 구해요",
+            "text": "mask = counts >= 15\nprint(counts[mask])          # [18 15 17]\nprint(np.where(mask))        # 행 [0 0 1], 열 [1 2 2]\nprint(mask.all(), mask.any())  # False True\n\ntags = np.where(mask, \"busy\", \"quiet\")\nprint(tags[0])  # ['quiet' 'busy' 'busy']\n\nstop_a = counts[0]\nprint(stop_a[[2, 0]])       # [15 12]\nprint(stop_a.argsort())     # [0 2 1]\nprint(stop_a.argmax(), stop_a.argmin())  # 1 0"
+          }
+        },
+        {
+          "title": "AI에게 표를 주기 전에 무엇을 확인할까요?",
+          "p": [
+            "버스가 얼마나 붐빌지 예상하는 AI에 표를 주기 전에, 기록에 빠진 것이 있는지 살펴봐요. 표를 분석이나 학습에 쓸 수 있도록 미리 정리하는 일을 데이터 전처리라고 해요. 학습할 때와 답을 확인할 때는 같은 뜻과 순서를 가진 열을 사용해요.",
+            "정류장 A, B, C는 이름표에 가까워요. 그대로 1, 2, 3을 붙이면 숫자 사이에 크기나 거리 차이가 있는 것처럼 해석될 수 있어요. 예를 들어 ‘A인가’, ‘B인가’, ‘C인가’ 같은 0과 1의 열로 표시할 수 있어요. ‘혼잡 낮음·보통·높음’처럼 순서에 뜻이 있는 값은 그 순서를 따로 다뤄요.",
+            "승차 수와 이동 거리는 숫자의 범위나 단위가 크게 다를 수 있어요. 그 차이에 민감한 계산을 할 때는 숫자 범위를 맞추는 방법을 써요. 승차 수가 갑자기 999로 기록되는 이상치가 있다면, 오타인지 축제 같은 실제 사건 때문인지 먼저 확인해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "데이터 전처리",
+              "이상치"
+            ]
+          },
+          "example": {
+            "label": "실습 5 · 정류장 이름표를 0과 1로 표시해요",
+            "text": "import pandas as pd\n\nraw = pd.DataFrame({\n    \"stop\": [\"A\", \"A\", \"A\", \"B\", \"B\", \"B\", \"C\"],\n    \"day\": [\"월\", \"화\", \"수\", \"월\", \"화\", \"수\", \"수\"],\n    \"rides\": [12, 18, np.nan, 10, 14, np.nan, np.nan],\n    \"note\": [np.nan] * 7,\n})\n\nflags = pd.get_dummies(raw[\"stop\"], dtype=int)\nprint(flags.iloc[[0, 3, 6]])\n# A 행에는 A만 1, B 행에는 B만 1, C 행에는 C만 1이에요."
+          }
+        },
+        {
+          "title": "빈칸을 먼저 세고, 뺄 기록을 골라요",
+          "p": [
+            "A 정류장의 수요일에 기록이 없다면 그 칸은 결측치예요. 승객이 0명이었다는 뜻과 달라요. isna()로 빈칸을 찾아 True로 표시한 뒤 열마다 평균을 내면, 전체 행 중 빈칸의 비율을 구할 수 있어요.",
+            "승차 수가 꼭 필요한 계산에는 dropna(subset=['rides'])로 해당 숫자가 빠진 행만 빼요. 열이 통째로 비었다면 axis=1, how='all'로 그 열을 뺄 수 있어요. thresh는 남겨 둘 값이 몇 개 있어야 하는지 정하는 옵션이에요. 빠진 행은 따로 확인할 수 있도록 원본 표는 남겨 둬요."
+          ],
+          "emphasis": {
+            "strong": [
+              "결측치",
+              "isna()",
+              "dropna()",
+              "thresh"
+            ]
+          },
+          "example": {
+            "label": "실습 6 · 빈칸의 수와 비율을 구해요",
+            "text": "print(raw.isna().sum().to_dict())\n# {'stop': 0, 'day': 0, 'rides': 3, 'note': 7}\n\nprint(raw.isna().mean().round(2).to_dict())\n# rides는 0.43, note는 1.00\n\nobserved = raw.dropna(subset=[\"rides\"])\nfiltered = raw.dropna(axis=1, how=\"all\")\nprint(len(observed))          # 4\nprint(filtered.columns.tolist())  # ['stop', 'day', 'rides']"
+          }
+        },
+        {
+          "title": "평균으로 채울 때도, 빈칸이 남을 수 있어요",
+          "p": [
+            "기록을 많이 버릴 수 없다면 fillna()로 빈칸을 채우는 방법을 고려해요. 숫자에는 평균이나 중앙값을, 이름표에는 가장 자주 등장한 값인 최빈값을 쓸 수 있어요. 채운 값은 실제로 잰 값이 아니므로, 어떻게 채웠는지와 어느 칸이 비었는지 기록해 두면 좋아요.",
+            "A와 B의 승차 수가 원래부터 다를 수 있으니 같은 정류장의 평균으로 채워 봐요. groupby()로 정류장별로 나눈 뒤 transform('mean')을 쓰면 각 행 옆에 그 정류장의 평균이 생겨요. C에 관측값이 하나도 없다면 C의 평균도 계산할 수 없어서 빈칸이 남아요."
+          ],
+          "emphasis": {
+            "strong": [
+              "fillna()",
+              "groupby()",
+              "transform('mean')"
+            ]
+          },
+          "example": {
+            "label": "실습 7 · 같은 정류장의 평균을 사용해요",
+            "text": "by_stop = raw.groupby(\"stop\")[\"rides\"].transform(\"mean\")\nfilled = raw.assign(\n    was_missing=raw[\"rides\"].isna(),\n    rides=raw[\"rides\"].fillna(by_stop),\n)\n\nprint(filled[\"rides\"].tolist())\n# [12.0, 18.0, 15.0, 10.0, 14.0, 12.0, nan]\nprint(filled[\"was_missing\"].sum())  # 3"
+          }
+        },
+        {
+          "title": "연습용 기록으로 기준을 정하고, 확인용 기록에 적용해요",
+          "p": [
+            "모델을 만들 때는 학습용 기록과 평가용 기록을 먼저 나눠요. 평가 결과를 제대로 재려면 빈칸을 채울 평균, 범위를 맞출 때 쓸 최솟값·최댓값 같은 기준을 학습용에서만 구해요. 평가용에는 이미 정한 기준을 그대로 적용해요.",
+            "예를 들어 학습용 숫자가 10에서 18 사이면 최솟값 10을 0, 최댓값 18을 1에 맞출 수 있어요. 평가 중 20처럼 학습 범위 밖의 값이 들어오면 그대로 계산했을 때 1보다 커질 수 있어요. 평균을 빼고 표준편차로 나누는 표준화도 수업에서 다루는 크기 맞추기 방법이에요."
+          ],
+          "emphasis": {
+            "strong": [
+              "학습용 기록",
+              "평가용 기록",
+              "표준화"
+            ]
+          },
+          "example": {
+            "label": "실습 8 · 학습 데이터의 범위를 써요",
+            "text": "train = np.array([10, 12, 14, 18], dtype=float)\ntest = np.array([16, 20], dtype=float)\n\nlow, high = train.min(), train.max()\nscaled_train = (train - low) / (high - low)\nscaled_test = (test - low) / (high - low)\n\nprint(scaled_train)  # [0.   0.25 0.5  1.  ]\nprint(scaled_test)   # [0.75 1.25]"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "NumPy 공식 문서 · 브로드캐스팅",
+          "href": "https://numpy.org/doc/stable/user/basics.broadcasting.html"
+        },
+        {
+          "label": "NumPy 공식 문서 · 배열 인덱싱",
+          "href": "https://numpy.org/doc/stable/user/basics.indexing.html"
+        },
+        {
+          "label": "pandas 공식 문서 · 결측치",
+          "href": "https://pandas.pydata.org/docs/user_guide/missing_data.html"
+        },
+        {
+          "label": "scikit-learn 공식 문서 · 전처리와 데이터 누수",
+          "href": "https://scikit-learn.org/stable/common_pitfalls.html#data-leakage"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "행이 정류장이고 열이 요일이라면, 정류장별 승차 합계를 구할 때 어떤 축으로 더하나요?",
+          "answer": "axis=1로 더해요.",
+          "explanation": "한 정류장의 행 안에서 여러 요일의 값을 왼쪽에서 오른쪽으로 더해요."
+        },
+        {
+          "question": "배열에서 *와 행렬 곱 @가 하는 일은 어떻게 다른가요?",
+          "answer": "*는 같은 자리끼리 곱하고, @는 왼쪽 행과 오른쪽 열의 짝을 곱한 뒤 더해요.",
+          "explanation": "같은 모양의 배열 두 개를 곱할 때는 결과가 무엇을 뜻해야 하는지 먼저 생각해 봐요."
+        },
+        {
+          "question": "counts >= 15와 counts[counts >= 15]의 결과는 어떻게 다른가요?",
+          "answer": "앞은 True와 False가 든 표, 뒤는 조건에 맞는 값만 든 배열이에요.",
+          "explanation": "조건식으로 만든 참·거짓 표를 마스크로 넣으면 참인 자리의 값만 꺼낼 수 있어요."
+        },
+        {
+          "question": "C 정류장의 관측값이 하나도 없어요. 정류장별 평균으로 결측치를 채우면 C의 빈칸은 어떻게 되나요?",
+          "answer": "빈칸이 그대로 남아요.",
+          "explanation": "C의 평균을 만들 숫자가 없어요. 다른 자료를 찾아보거나 분석 목적에 맞는 별도 방법을 정해야 해요."
+        },
+        {
+          "question": "비어 있는 칸에 넣을 전체 평균을 계산할 때 평가용 기록까지 같이 써도 될까요?",
+          "answer": "학습용 기록으로만 평균을 계산해요.",
+          "explanation": "평가용 기록으로 평균을 정하면 평가에 쓰는 정보가 미리 전처리에 들어가 결과를 공정하게 확인하기 어려워요."
+        }
+      ]
+    },
+    {
+      "slug": "stock-price-and-volume-analysis",
+      "createdAt": "2026-12-12T16:36:23+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 9,
+      "title": "9. 주식 시세와 거래량 분석",
+      "category": "AI MASTERS · DATA ANALYSIS · 9주차",
+      "excerpt": "종가가 가장 높은 날에 거래도 가장 많았을까요? 웹에서 기록을 받는 방법을 알아보고, 작은 연습용 표로 가격과 거래량을 각각 비교해 봐요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "가격이 높은 날과 거래가 많은 날은 같을까요?",
+          "p": [
+            "하루에 장난감이 몇 개 팔렸는지와 가게가 문을 닫기 전에 마지막으로 팔린 가격은 서로 다른 숫자예요. 주식 기록에서도 하루 거래를 마칠 때의 가격인 종가(원)와, 그날 거래된 주식 수인 거래량(주)을 따로 적어요.",
+            "두 숫자의 가장 큰 값을 찾아 날짜를 비교해 봐요. 그 결과를 알아보려면 어떤 회사의 어느 기간인지 정하고, 날짜·종가·거래량이 들어 있는 표부터 마련해야 해요. 이번 글에서는 수업 자료의 순서를 따라가되, 실습에서는 직접 만든 가상의 다섯 거래일 기록을 사용해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "종가(원)",
+              "거래량(주)"
+            ]
+          }
+        },
+        {
+          "title": "웹 화면 뒤에는 어떤 자료가 있을까요?",
+          "p": [
+            "브라우저에서 페이지를 열면 브라우저가 서버에 자료를 요청해요. HTTP는 요청을 보내고 응답을 받는 규칙이에요. 응답이 HTML 문서라면 브라우저가 내용을 읽어 화면에 보여 줘요.",
+            "HTML은 제목이나 표 같은 페이지의 구조를 표시해요. CSS는 글씨 크기와 색처럼 화면에 보이는 모양을 정해요. 연습용 HTML 파일을 브라우저로 열고 제목을 우클릭해 ‘검사’를 누르면, Elements 탭에서 해당 제목의 태그를 찾을 수 있어요.",
+            "이미 알고 있는 페이지에서 필요한 값을 꺼내는 일을 웹 스크래핑이라고 해요. 링크를 따라가서 어떤 페이지가 있는지 찾는 일은 웹 크롤링이라고 불러요. 수업의 주가 실습에서는 서버가 돌려준 목록의 첫 줄을 열 이름으로, 나머지 줄을 거래일 기록으로 써요."
+          ],
+          "emphasis": {
+            "strong": [
+              "HTTP",
+              "HTML",
+              "CSS",
+              "웹 스크래핑",
+              "웹 크롤링"
+            ]
+          },
+          "example": {
+            "label": "실습 1 · 연습용 HTML을 만들고 제목을 검사해요",
+            "text": "<!doctype html>\n<html lang=\"ko\">\n  <head><meta charset=\"utf-8\"></head>\n  <body>\n    <h1>주가 기록</h1>\n    <p>예시 종가: 12,000원</p>\n  </body>\n</html>"
+          }
+        },
+        {
+          "title": "종목과 날짜를 정해 요청해요",
+          "p": [
+            "같은 이름처럼 보이는 회사가 있을 수 있어 종목 코드를 써요. 자료 예시의 005930처럼 코드 앞에 0이 있을 수 있으니 문자열로 적어요. 여기에 시작일과 종료일, 일별 기록을 뜻하는 day를 함께 보내요.",
+            "requests.get()은 서버에 자료를 요청해요. timeout으로 응답을 기다리는 시간을 정하고, raise_for_status()로 HTTP 오류가 있었는지 확인해요. 응답 코드가 200이어도 우리가 원하는 열과 날짜가 들어 있는지는 표로 바꾼 뒤 확인해야 해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "종목 코드",
+              "requests.get()",
+              "timeout",
+              "raise_for_status()"
+            ]
+          },
+          "example": {
+            "label": "실습 2 · 수업 자료에 나온 요청 방식",
+            "text": "import requests\n\ndef fetch_prices(code, start, end):\n    url = \"https://api.finance.naver.com/siseJson.naver\"\n    params = {\n        \"symbol\": code,\n        \"requestType\": 1,\n        \"startTime\": start,\n        \"endTime\": end,\n        \"timeframe\": \"day\",\n    }\n    response = requests.get(url, params=params, timeout=30)\n    response.raise_for_status()\n    return response.text\n\n# 실제 요청을 해볼 때만 주석을 풀어요.\n# text = fetch_prices(\"005930\", \"20261001\", \"20261025\")"
+          }
+        },
+        {
+          "title": "받은 글을 날짜와 숫자가 있는 표로 바꿔요",
+          "p": [
+            "받은 내용이 파이썬 목록을 적어 놓은 모양이라면 ast.literal_eval()로 목록으로 읽을 수 있어요. 연습 자료의 첫 줄에는 열 이름이 있고, 그 아래 줄에는 각 날짜의 종가와 거래량이 있어요. 여기서는 실제 네트워크 요청을 하지 않아도 따라 할 수 있도록 짧은 예시 응답을 준비했어요.",
+            "날짜는 to_datetime()으로, 종가와 거래량은 to_numeric()으로 바꿔요. 예제의 errors='coerce'는 바꾸기 어려운 값을 빈값으로 표시해, 어떤 기록을 다시 살펴봐야 하는지 드러내요."
+          ],
+          "emphasis": {
+            "strong": [
+              "ast.literal_eval()",
+              "to_datetime()",
+              "to_numeric()"
+            ]
+          },
+          "example": {
+            "label": "실습 3 · 인터넷 연결 없이 거래일 표 만들기",
+            "text": "import ast\nimport pandas as pd\n\nsample = \"\"\"\n[\n  [\"날짜\", \"종가\", \"거래량\"],\n  [\"20261001\", \"12000\", \"3400\"],\n  [\"20261002\", \"12500\", \"4000\"],\n  [\"20261006\", \"11800\", \"8100\"],\n  [\"20261007\", \"12100\", \"5100\"],\n  [\"20261008\", \"12300\", \"4600\"]\n]\n\"\"\"\n\n# 실습 2에서 실제 응답을 받았다면 sample을 text로 바꿔요.\nrows = ast.literal_eval(sample.strip())\nraw = pd.DataFrame(rows[1:], columns=rows[0])\ndf = raw[[\"날짜\", \"종가\", \"거래량\"]].copy()\ndf[\"날짜\"] = pd.to_datetime(\n    df[\"날짜\"].astype(str), format=\"%Y%m%d\", errors=\"coerce\"\n)\nfor column in [\"종가\", \"거래량\"]:\n    df[column] = pd.to_numeric(df[column], errors=\"coerce\")\ndf = df.sort_values(\"날짜\").reset_index(drop=True)"
+          }
+        },
+        {
+          "title": "가장 큰 값을 고르기 전에 표를 확인해요",
+          "p": [
+            "기록이 몇 줄인지, 첫 거래일과 마지막 거래일이 언제인지, 비어 있는 칸과 중복 날짜가 있는지 살펴봐요. 휴장일에는 기록 자체가 없을 수 있어요. 빈칸이 있다고 거래량 0을 넣거나, 같은 날짜가 두 줄이라고 어느 한 줄을 바로 버리기 전에 원본을 확인해요.",
+            "연습 표에는 거래일 다섯 줄이 있고 날짜가 겹치거나 빈 칸이 없어요. 표가 비어 있거나 열을 찾을 수 없다는 KeyError가 나오면, 요청한 종목과 기간을 확인하고 받은 응답의 첫 줄에 실제로 어떤 열 이름이 있는지 살펴봐요."
+          ],
+          "bullets": [
+            "HTTPError 또는 Timeout · 요청이 성공했는지와 연결 상태를 먼저 확인해요.",
+            "NameError · 필요한 변수를 만든 셀을 먼저 실행했는지 확인해요.",
+            "SyntaxError · 따옴표, 쉼표, 괄호가 짝을 이루는지 확인해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "중복 날짜",
+              "KeyError"
+            ]
+          },
+          "example": {
+            "label": "실습 4 · 날짜 범위와 빈값, 중복 건수 확인",
+            "text": "print(len(df))    # 5\nprint(df[\"날짜\"].min(), df[\"날짜\"].max())\nprint(df.isna().sum().to_dict())\n# {'날짜': 0, '종가': 0, '거래량': 0}\nprint(df[\"날짜\"].duplicated().sum())   # 0"
+          }
+        },
+        {
+          "title": "선은 가격, 막대는 거래량을 보여 줘요",
+          "p": [
+            "위에는 종가를 선으로 이어 그려요. 아래에는 거래량을 막대로 그려요. 날짜는 함께 쓰고, 세로축은 위는 원, 아래는 주로 따로 적어요. 그러면 두 숫자의 단위를 섞지 않고 어느 날 각각 높았는지 쉽게 비교할 수 있어요.",
+            "연습 표에서 가장 높은 종가는 10월 2일의 12,500원이고, 가장 많은 거래량은 10월 6일의 8,100주예요. 그래프에서 눈으로 찾은 뒤 두 열을 따로 정렬해 날짜와 값을 확인해요. 값이 같은 날이 여러 개라면 최댓값과 같은 기록을 모두 골라 보면 돼요.",
+            "수업 PDF에 저장된 삼성전자 예시에서도 종가 최고일은 10월 2일, 거래량 최대일은 10월 15일로 달랐어요. 관찰한 기간에서 나온 결과이므로 다른 기간에는 직접 같은 방법으로 확인해 봐요."
+          ],
+          "illustration": "data-analysis-week-nine-stock-chart",
+          "illustrationAlt": "가상의 다섯 거래일 가격과 거래량을 비교한 그래프. 위의 종가 선그래프 최고점은 10월 2일 12,500원, 아래 거래량 막대의 최댓값은 10월 6일 8,100주다.",
+          "illustrationCaption": "가격과 거래량에 각각 맞는 눈금을 사용했어요. 가상의 기록에서는 높은 점과 높은 막대가 서로 다른 날짜에 있어요.",
+          "emphasis": {
+            "strong": [
+              "종가",
+              "거래량"
+            ]
+          },
+          "example": {
+            "label": "실습 5 · 같은 날짜 축으로 두 그래프 그리기",
+            "text": "import matplotlib.pyplot as plt\n\ndays = df[\"날짜\"].dt.strftime(\"%m-%d\")\nfig, (top, bottom) = plt.subplots(\n    2, 1, sharex=True, figsize=(7.2, 5.1),\n    layout=\"constrained\"\n)\ntop.plot(days, df[\"종가\"], marker=\"o\", color=\"#24578C\")\ntop.set(title=\"Practice stock data\", ylabel=\"Close (KRW)\")\nbottom.bar(days, df[\"거래량\"], color=\"#967042\")\nbottom.set(xlabel=\"Trading day\", ylabel=\"Volume (shares)\")\n\nfor ax in (top, bottom):\n    ax.set_axisbelow(True)\n    ax.grid(axis=\"y\", alpha=0.2)\n\nplt.show()"
+          }
+        },
+        {
+          "title": "정렬해서 답을 확인하고 CSV로 저장해요",
+          "p": [
+            "종가를 기준으로 내림차순 정렬하면 가장 비쌌던 기록이 맨 위에 와요. 같은 방법으로 이번에는 거래량을 기준으로 정렬해 가장 많이 거래된 날을 찾아요. 정렬할 열을 바꾸는 것이 두 질문에 답하는 방법이에요.",
+            "to_csv()는 정리한 표를 CSV 파일로 저장해요. index=False는 파이썬이 붙인 행 번호를 파일에 쓰지 않는다는 뜻이에요. utf-8-sig는 CSV를 여는 일부 스프레드시트 앱이 한글 인코딩을 알아보는 데 도움이 돼요. 파일이 안 보이면 저장 명령을 실행한 폴더를 확인해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "sort_values()",
+              "to_csv()",
+              "index=False",
+              "utf-8-sig"
+            ]
+          },
+          "example": {
+            "label": "실습 6 · 두 날짜를 나란히 확인하고 저장해요",
+            "text": "top_close = df.sort_values(\"종가\", ascending=False).iloc[0]\ntop_volume = df.sort_values(\"거래량\", ascending=False).iloc[0]\n\nprint(top_close[\"날짜\"].date(), top_close[\"종가\"])\n# 2026-10-02 12500\nprint(top_volume[\"날짜\"].date(), top_volume[\"거래량\"])\n# 2026-10-06 8100\n\ndf.to_csv(\"sample-prices-clean.csv\",\n          index=False, encoding=\"utf-8-sig\")"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Requests 공식 문서 · 요청과 응답",
+          "href": "https://requests.readthedocs.io/en/latest/user/quickstart/"
+        },
+        {
+          "label": "Python 공식 문서 · ast.literal_eval",
+          "href": "https://docs.python.org/3/library/ast.html#ast.literal_eval"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "종가와 거래량은 각각 무엇을 세고 어떤 단위를 쓰나요?",
+          "answer": "종가는 그날 거래를 마친 가격으로 원, 거래량은 그날 거래된 주식 수로 주를 써요.",
+          "explanation": "그래프를 읽을 때 숫자 앞에 어떤 이름이 붙었는지와 단위를 먼저 확인해요."
+        },
+        {
+          "question": "웹 화면의 제목이 어떤 HTML 태그인지 알아보려면 어디를 열면 되나요?",
+          "answer": "브라우저의 검사 기능을 열고 Elements 탭을 봐요.",
+          "explanation": "화면의 요소와 그 요소를 만드는 태그를 연결해서 살펴볼 수 있어요."
+        },
+        {
+          "question": "서버에서 200을 받으면 곧바로 분석해도 될까요?",
+          "answer": "응답에 필요한 열과 날짜가 들어 있는지 먼저 확인해요.",
+          "explanation": "200은 HTTP 요청이 성공했다는 뜻이에요. 값이 빠졌거나 날짜가 중복되었는지는 표에서 따로 확인해요."
+        },
+        {
+          "question": "연습 표에서 가격이 가장 높은 날과 가장 많이 거래된 날을 각각 찾으려면 무슨 열을 정렬하나요?",
+          "answer": "종가 열과 거래량 열을 따로 내림차순으로 정렬해요.",
+          "explanation": "종가의 첫 행은 10월 2일, 거래량의 첫 행은 10월 6일이에요."
+        },
+        {
+          "question": "주가 표를 내보낼 때 index=False를 쓰면 무엇이 달라지나요?",
+          "answer": "파이썬이 붙인 행 번호가 CSV 열로 추가되지 않아요.",
+          "explanation": "분석에 사용한 날짜·종가·거래량을 그대로 파일에 저장할 수 있어요."
+        }
+      ]
+    },
+    {
+      "slug": "orange-classification-and-clustering",
+      "createdAt": "2026-12-12T16:40:54+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 10,
+      "title": "10. Orange3로 평점 분류와 배송지 군집화",
+      "category": "AI MASTERS · DATA ANALYSIS · 10주차",
+      "excerpt": "감귤의 맛과 싱싱함으로 종합 별점을 골라 보고, 지도 위의 가까운 배송지들을 한 묶음으로 나눠 봐요. 두 실습을 Orange3 위젯으로 연결해요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "Orange3에서는 작업을 상자처럼 연결해요",
+          "p": [
+            "Orange3는 빈 화면에 작은 도구를 끌어다 놓고 선으로 이어서 데이터를 살펴보는 프로그램이에요. 이 작은 도구를 위젯이라고 해요. 코드를 쓰지 않고도 어떤 표가 어디로 들어갔고, 어떤 결과가 나왔는지 흐름을 볼 수 있어요.",
+            "먼저 File에서 파일을 열고 Data Table에 연결해 보세요. 앞 상자의 출력과 뒤 상자의 입력을 선으로 연결하면 표가 전달돼요. 위젯을 두 번 클릭하면 어떤 자료를 받았고 어떤 설정을 쓰는지 확인할 수 있어요."
+          ],
+          "steps": [
+            {
+              "title": "File · 자료 열기",
+              "body": "엑셀이나 CSV 파일을 읽어요. 이곳에서 각 열을 어떤 종류로 읽을지와 어떤 일에 쓸지도 확인해요."
+            },
+            {
+              "title": "Data Table · 표 들여다보기",
+              "body": "행 수와 열 이름을 살펴봐요. 감귤 평점인지, 배송 위치인지, 필요한 값이 빠졌는지 확인할 수 있어요."
+            },
+            {
+              "title": "모델과 결과 위젯 · 다음 작업 연결하기",
+              "body": "별점을 골라 주는 분류 도구나 가까운 점끼리 묶는 군집 도구를 붙여요. 결과는 표나 그림으로 살펴봐요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Orange3",
+              "위젯",
+              "File",
+              "Data Table"
+            ]
+          }
+        },
+        {
+          "title": "감귤 리뷰에서 무엇을 맞힐까요?",
+          "p": [
+            "맛, 싱싱함, 당도, 새콤함을 평가한 기록을 보고 종합 별점이 몇 점인지 골라 봐요. 수업에서는 별점이 적힌 감귤 리뷰 310개를 학습에 쓰고, 뒤에서 별도로 모은 리뷰 15개에 예측을 적용해요.",
+            "File에서 종합 별점이 들어 있는 scope 열을 Target으로 정해요. Target은 맞히려고 하는 정답 칸이에요. 맛 만족도, 싱싱함, 당도, 새콤함은 모델이 문제를 푸는 데 참고하는 칸이므로 Feature로 정해요. 열의 역할(Role)과 값의 종류(Type)는 서로 다른 설정이에요.",
+            "이 실습에서는 다섯 열을 범주형(Categorical)으로 지정해요. 예를 들어 맛 만족도의 1, 2, 3은 ‘맛있어요’, ‘괜찮아요’, ‘맛없어요’를 가리키는 번호예요. 종합 평점은 1점부터 5점까지 정해진 선택지 중 하나를 고르는 문제예요."
+          ],
+          "emphasis": {
+            "strong": [
+              "scope",
+              "Target",
+              "Feature",
+              "범주형(Categorical)"
+            ]
+          },
+          "example": {
+            "label": "File에서 열의 역할 확인하기",
+            "text": "scope              → Target  · 종합 평점 1~5\nTaste satisfaction → Feature · 맛 만족도\nFresh              → Feature · 싱싱함\nSugar content      → Feature · 당도\nSour               → Feature · 새콤함"
+          }
+        },
+        {
+          "title": "별점이 적힌 리뷰로 연습하고, 새 리뷰를 읽어요",
+          "p": [
+            "종합 별점이 이미 적힌 리뷰로 모델을 가르치는 방법을 지도학습이라고 해요. 이번에 쓰는 로지스틱 회귀(Logistic Regression)는 이름에 ‘회귀’가 있지만, Orange의 이 위젯은 각 별점에 해당할 가능성을 계산해 범주를 골라요.",
+            "정답이 있는 연습 문제를 여러 번 보다 보면 정답을 외워 버릴 수 있지요. 모델도 학습 자료에만 있는 우연한 특징을 과하게 따라가면 새 자료에서 잘 맞히지 못해요. 이를 과적합이라고 해요. Ridge(L2)와 Lasso(L1)는 모델이 쓰는 가중치에 제약을 주는 규제 방법이에요."
+          ],
+          "steps": [
+            {
+              "title": "학습용 File → Logistic Regression",
+              "body": "310개 리뷰로 모델을 만들어요. 학습용 파일에서 종합 평점과 입력 열을 먼저 확인해요."
+            },
+            {
+              "title": "Logistic Regression → Predictions",
+              "body": "이미 학습된 모델을 Predictions에 연결해요. 이 연결에 필요한 출력은 Model이에요."
+            },
+            {
+              "title": "테스트용 File → Predictions",
+              "body": "별도로 불러온 15개 리뷰도 열 이름과 타입, 역할을 맞춘 뒤 Predictions에 데이터로 전달해요. 예측 별점과 실제 별점을 나란히 볼 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "지도학습",
+              "로지스틱 회귀(Logistic Regression)",
+              "과적합",
+              "Ridge(L2)",
+              "Lasso(L1)"
+            ]
+          }
+        },
+        {
+          "title": "높은 점수를 봤다면 어떤 자료에서 나왔는지 확인해요",
+          "p": [
+            "수업 화면에서 학습용 리뷰 310개를 다시 Predictions로 보내 봤을 때 AUC는 0.952, 분류 정확도(CA)는 0.819였어요. CA는 실제 별점과 예측 별점이 일치한 비율이에요. AUC는 각 별점과 다른 별점을 예측 점수로 얼마나 잘 구분했는지 보는 지표예요. 두 숫자는 같은 뜻이 아니에요.",
+            "학습에 쓴 표에서 잘 맞췄더라도 새 리뷰에서 같은 결과를 낼지는 별도로 확인해야 해요. 모델을 일반적인 리뷰에서 평가하려면 학습에 쓰지 않은 별도 자료를 쓰거나 Test and Score에서 교차 검증을 할 수 있어요.",
+            "강의의 테스트 15개는 세부 평가와 실제 별점이 어긋난 사례를 살펴보기 위해 모은 리뷰예요. 예를 들어 껍질 까기가 불편해 2점을 준 리뷰에 모델이 5점을 줄 수 있어요. 껍질 이야기는 모델에 전달한 네 칸에 없어요. 차이가 난 행을 보면 무엇을 추가로 살펴볼지 알 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "AUC",
+              "분류 정확도(CA)",
+              "Test and Score",
+              "교차 검증"
+            ]
+          }
+        },
+        {
+          "title": "정답 없는 배송지들을 가까운 곳끼리 묶어요",
+          "p": [
+            "수업의 Delivery.csv에는 인천 연안 일대 배송 위치 371개의 위도와 경도가 들어 있어요. 이 표에는 ‘이곳은 1번 배송 구역’이라는 정답이 없어요. 모델이 위치를 보고 가까운 점끼리 묶는 일을 군집화라고 해요. 정답 없이 자료의 모양을 살피는 비지도학습의 예예요.",
+            "일련번호 Num은 배송지를 구별할 때 보는 이름표예요. File에서 Meta로 두고 거리 계산에는 넣지 않아요. 위도 Latitude와 경도 Longitude는 위치를 알려 주는 숫자이므로 두 열을 Feature로 정해요.",
+            "k-Means에서 k는 나눌 묶음 수예요. 가운데 점을 k개 정한 다음, 각 배송지를 가장 가까운 가운데 점에 붙여요. 다시 각 묶음 안의 위치 평균으로 가운데 점을 옮겨요. 묶음과 가운데 점이 안정될 때까지 이 동작을 반복해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "군집화",
+              "비지도학습",
+              "Meta",
+              "Feature",
+              "k-Means"
+            ]
+          },
+          "example": {
+            "label": "배송지 표의 역할과 위젯 연결",
+            "text": "Num        → Meta    · 행을 구분하는 번호\nLatitude   → Feature · 위도\nLongitude  → Feature · 경도\n\nFile → k-Means → Scatter Plot"
+          }
+        },
+        {
+          "title": "몇 묶음이 보기 좋은지 비교해요",
+          "p": [
+            "k-Means에서 Fixed는 묶음 수 하나를 정하는 방법이고, From은 여러 묶음 수를 비교하는 방법이에요. 실루엣 점수는 같은 묶음의 점과 가깝고, 다른 묶음의 점과 떨어져 있는지를 살펴보는 수치예요.",
+            "강의에서는 비교한 후보에서 k=4의 실루엣 점수가 0.516으로 가장 높았어요. 먼저 네 묶음을 보고, 5~8로 바꿔 위치가 어떻게 더 잘게 나뉘는지도 확인해요.",
+            "Scatter Plot에서는 가로축에 Longitude, 세로축에 Latitude를 고르고 Color를 Cluster로 맞춰요. 아래 그림은 가까운 점들이 같은 묶음이 되는 모습을 보여 주기 위해 만든 가상의 배송지 예시예요."
+          ],
+          "illustration": "data-analysis-week-ten-delivery-clusters",
+          "illustrationAlt": "가상의 배송 위치를 색과 모양이 다른 네 묶음으로 나눈 산점도. 검은 X 네 개는 각 묶음의 평균 위치를 가리킨다.",
+          "illustrationCaption": "점의 색과 모양으로 묶음을 구별해요. 검은 X는 각 묶음의 가운데 점이에요.",
+          "emphasis": {
+            "strong": [
+              "Fixed",
+              "From",
+              "실루엣 점수",
+              "Scatter Plot"
+            ]
+          }
+        },
+        {
+          "title": "지도에서 묶음을 보면 무엇을 알 수 있을까요?",
+          "p": [
+            "Geo 추가 기능의 Geo Map을 k-Means에 연결하면 묶음을 지도 위에서 볼 수 있어요. Latitude와 Longitude를 각각 선택하고 색을 Cluster에 맞춰요. 수업 화면에서는 네 묶음이 영종도, 인천 시내, 부천, 안산 쪽에 어떻게 퍼져 있는지 살펴봤어요.",
+            "가운데 점은 배송 거점 후보를 생각해 보는 데 도움이 돼요. 실제 배송 거점이나 순서를 정하려면 도로와 다리, 이동 시간, 차량이 실을 수 있는 양도 확인해야 해요.",
+            "평점 분류에서는 이미 적혀 있는 별점을 새 리뷰에서 맞혀 봤어요. 배송지 군집화에서는 별도의 정답 없이, 가까운 위치를 모아 지도를 읽었어요. 표에 맞힐 정답이 있는지 먼저 보면 두 작업을 고르기 쉬워요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Geo Map",
+              "평점 분류",
+              "배송지 군집화"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Orange 공식 다운로드",
+          "href": "https://orangedatamining.com/download/"
+        },
+        {
+          "label": "Orange 공식 문서 · File 위젯",
+          "href": "https://orangedatamining.com/widget-catalog/data/file/"
+        },
+        {
+          "label": "Orange 공식 문서 · Logistic Regression",
+          "href": "https://orangedatamining.com/widget-catalog/model/logisticregression/"
+        },
+        {
+          "label": "Orange 공식 문서 · Predictions",
+          "href": "https://orangedatamining.com/widget-catalog/evaluate/predictions/"
+        },
+        {
+          "label": "Orange 공식 문서 · Test and Score",
+          "href": "https://orangedatamining.com/widget-catalog/evaluate/testandscore/"
+        },
+        {
+          "label": "Orange 공식 문서 · k-Means",
+          "href": "https://orangedatamining.com/widget-catalog/unsupervised/kmeans/"
+        },
+        {
+          "label": "Orange 공식 문서 · Geo Map",
+          "href": "https://orangedatamining.com/widget-catalog/geo/geomap/"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "감귤 리뷰의 종합 점수와 맛 만족도는 File에서 각각 어떤 역할로 지정하나요?",
+          "answer": "종합 점수는 Target, 맛 만족도는 Feature예요.",
+          "explanation": "Target은 맞힐 답이고 Feature는 그 답을 고르는 데 넣는 정보예요."
+        },
+        {
+          "question": "학습용 리뷰로 만든 모델이 새 리뷰에서도 잘 맞히는지 보려면 어떤 자료를 Predictions에 연결하나요?",
+          "answer": "모델 학습에 쓰지 않은 별도의 테스트 리뷰를 연결해요.",
+          "explanation": "같은 리뷰로 평가하면 어떤 패턴을 배웠는지보다 그 리뷰를 얼마나 익혔는지가 더 많이 반영될 수 있어요."
+        },
+        {
+          "question": "AUC가 0.952라는 숫자는 별점을 95.2% 맞혔다는 뜻인가요?",
+          "answer": "실제 정답 비율은 분류 정확도(CA)를 확인해요.",
+          "explanation": "AUC는 여러 범주를 예측 점수로 얼마나 잘 구분하는지를 살펴봐요. 강의의 해당 화면에서 CA는 0.819였어요."
+        },
+        {
+          "question": "배송지 일련번호 Num을 위치 계산에 넣으면 어떤 문제가 생길 수 있나요?",
+          "answer": "번호가 가까운 배송지들이 실제 위치도 가까운 것처럼 계산에 영향을 줄 수 있어요.",
+          "explanation": "번호는 참고용 Meta에 두고, 위도와 경도를 Feature로 써요."
+        },
+        {
+          "question": "Scatter Plot에서 배송지를 동서·남북 위치로 그리고 군집을 구별하려면 무엇을 선택하나요?",
+          "answer": "X축에 경도, Y축에 위도를 두고 색은 Cluster로 고릅니다.",
+          "explanation": "경도와 위도는 점이 찍힐 위치를 정하고, Cluster는 점이 어느 묶음에 속했는지 알려 줘요."
+        }
+      ]
+    },
+    {
+      "slug": "orange-recyclable-image-classification",
+      "createdAt": "2026-12-12T16:44:37+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 11,
+      "title": "11. Orange3로 재활용품 사진 분류하기",
+      "category": "AI MASTERS · DATA ANALYSIS · 11주차",
+      "excerpt": "사진 한 장을 보고 캔인지 유리병인지 어떻게 알아볼까요? 사진에 정답을 붙이고, 숫자로 바꿔 모델을 비교한 뒤, 처음 보는 사진으로 확인해 봐요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "사진을 여섯 가지로 나눠요",
+          "p": [
+            "지난 시간에는 감귤의 맛과 싱싱함을 숫자로 보고 종합 별점을 골랐어요. 이번에는 표 대신 사진을 사용해요. 빈 캔이나 유리병을 찍은 사진을 보여 주고, 캔·유리·종이·플라스틱·비닐봉지·스티로폼 중 어느 것인지 맞혀 봐요.",
+            "수업 자료에는 처음에 사진이 282장 있어요. 플라스틱은 85장, 스티로폼은 19장이라 종류마다 사진 수가 달라요. 결과를 볼 때는 전체 정답률과 함께, 사진이 적은 종류를 얼마나 잘 맞혔는지도 살펴볼 수 있어요."
+          ],
+          "illustration": "data-analysis-week-eleven-recycling-counts",
+          "illustrationAlt": "훈련용과 테스트용으로 나누기 전 사진 수. 캔 26장, 유리 60장, 종이 55장, 플라스틱 85장, 비닐봉지 37장, 스티로폼 19장으로 총 282장.",
+          "illustrationCaption": "재활용품 종류별 사진 수를 비교했어요. 플라스틱 사진이 가장 많고, 스티로폼 사진이 가장 적어요.",
+          "emphasis": {
+            "strong": [
+              "사진",
+              "282장"
+            ]
+          }
+        },
+        {
+          "title": "폴더 이름으로 사진에 정답을 붙여요",
+          "p": [
+            "캔 사진을 can 폴더에, 유리병 사진을 glass 폴더에 넣어요. Orange3의 Import Images로 상위 폴더를 열면 각 하위 폴더 이름이 사진의 정답 이름인 레이블이 돼요. 종이 사진을 실수로 캔 폴더에 넣으면 모델은 그 사진을 캔으로 배우게 돼요.",
+            "모델에게 처음 보는 사진을 보여 주려면 일부를 test 폴더로 미리 옮겨요. 수업 화면에서는 학습용 사진 270장과 테스트용 사진 12장을 사용했어요. 같은 사진을 두 폴더에 남겨 두면 처음 보는 사진에서도 잘 맞히는지 확인하기 어려워요."
+          ],
+          "example": {
+            "label": "수업의 사진 폴더 구조",
+            "text": "recyclable_materials/   ← 학습용\n  can/\n  glass/\n  paper/\n  plastic/\n  plastic_bag/\n  styrofoam/\n\ntest/                   ← 나중에 보여 줄 사진"
+          },
+          "emphasis": {
+            "strong": [
+              "Import Images",
+              "레이블",
+              "test"
+            ]
+          }
+        },
+        {
+          "title": "사진을 열어서 정답과 이름을 확인해요",
+          "p": [
+            "Orange3에서 Options → Add-ons를 열어 Image Analytics를 설치하면 사진을 다루는 위젯을 사용할 수 있어요. 수업에서 사용한 Import Images, Image Viewer, Image Embedding이 여기에 있어요.",
+            "처음에는 사진부터 눈으로 확인해요. Import Images를 Image Viewer에 연결하면 그림을 볼 수 있고, Data Table에 연결하면 한 행에 사진 한 장의 이름, 경로, 크기와 종류가 나와요. 이때 category는 모델이 맞힐 정답인 Target이에요."
+          ],
+          "steps": [
+            {
+              "title": "Import Images · 사진 모으기",
+              "body": "학습용 상위 폴더 recyclable_materials를 골라 여러 사진을 한 번에 읽어요."
+            },
+            {
+              "title": "Image Viewer · 사진 보기",
+              "body": "사진에 담긴 물건이 폴더 이름과 맞는지 살펴봐요."
+            },
+            {
+              "title": "Data Table · 표 확인하기",
+              "body": "사진이 몇 장 들어왔는지, category와 파일 정보가 제대로 보이는지 확인해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Image Analytics",
+              "Image Viewer",
+              "Data Table",
+              "category",
+              "Target"
+            ]
+          }
+        },
+        {
+          "title": "사진 한 장을 숫자 목록으로 바꿔요",
+          "p": [
+            "파일 이름과 가로·세로 크기만 알아서는 그 사진이 캔인지 병인지 구분하기 어려워요. Image Embedding 위젯은 사진의 모양과 질감 같은 시각적 특징을 계산해 숫자 목록으로 바꿔요. 이렇게 사진을 숫자로 표현하는 과정을 이미지 임베딩이라고 해요.",
+            "강의에서는 Inception v3를 사용했고, Data Table에 n0부터 n2047까지 특징 2,048개가 추가됐어요. 이 숫자들은 분류 모델이 받는 입력(Feature)이에요. 학습용과 테스트용에 같은 임베딩 모델을 써야 같은 방식으로 만들어진 특징을 비교할 수 있어요. Orange 공식 문서에 따르면 Inception v3는 인터넷 연결을 사용하고, SqueezeNet은 컴퓨터에서 로컬로 실행할 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Image Embedding",
+              "이미지 임베딩",
+              "Inception v3",
+              "2,048개",
+              "Feature"
+            ]
+          },
+          "example": {
+            "label": "임베딩 전과 후를 비교해요",
+            "text": "임베딩 전  사진 종류, 파일 이름, 경로, 너비, 높이\n임베딩 후  위 정보 + n0, n1, …, n2047\n\nImport Images → Image Embedding → Data Table"
+          }
+        },
+        {
+          "title": "세 모델을 같은 방식으로 비교해요",
+          "p": [
+            "숫자로 바꾼 사진에 정답을 붙여 모델을 비교해요. 로지스틱 회귀는 어떤 종류일 가능성이 큰지 계산하고, kNN은 숫자 표현이 비슷한 사진들의 정답을 참고해요. 인공신경망은 여러 층의 계산을 거치며 숫자와 정답 사이의 규칙을 배워요.",
+            "Test and Score에는 임베딩한 학습 자료를 Data로 보내고, 비교할 모델 위젯 세 개의 Learner를 연결해요. 강의 화면은 5겹 교차 검증을 사용했어요. 학습 자료를 다섯 부분으로 나눠, 돌아가면서 한 부분씩 평가에 써요.",
+            "강의 화면에서 AUC는 로지스틱 회귀가 0.991로 가장 높았고, 분류 정확도(CA)는 인공신경망이 0.900으로 가장 높았어요. AUC는 예측 점수가 사진의 범주를 얼마나 잘 구분하는지를, CA는 고른 정답이 실제 종류와 일치한 비율을 보여 줘요. 수업에서는 AUC를 기준으로 로지스틱 회귀를 골라 이어서 실습했어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Test and Score",
+              "Learner",
+              "5겹 교차 검증",
+              "AUC",
+              "분류 정확도(CA)"
+            ]
+          },
+          "example": {
+            "label": "수업 화면의 교차 검증 결과",
+            "text": "모델                 AUC     CA\nLogistic Regression  0.991   0.896\nNeural Network       0.989   0.900\nkNN                  0.968   0.793"
+          }
+        },
+        {
+          "title": "처음 보는 사진에 모델을 적용해요",
+          "p": [
+            "새 Import Images 위젯에서 test 폴더를 열어요. 새 Image Embedding 위젯에서 학습 때와 같은 Inception v3를 골라 사진을 숫자로 바꿔요. 이 결과는 Predictions의 Data 입력에 연결해요.",
+            "학습 자료로 만들어 둔 Logistic Regression의 Model 출력을 Predictions의 Predictors 입력으로 보내요. Predictions에서 행을 하나 고르고 Image Viewer에 연결하면, 예측이 붙은 사진을 나란히 보며 확인할 수 있어요.",
+            "강의 화면에서는 캔 사진에 can, 종이 사진에 paper, 유리병 사진에 glass라는 예측이 붙었어요. test 폴더에 실제 종류를 따로 적어 두지 않았다면 이렇게 사진을 보며 확인할 수 있고, 종류별 정확도를 계산하려면 사람이 확인한 정답도 마련해야 해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Predictions",
+              "Data",
+              "Model",
+              "Predictors",
+              "Image Viewer"
+            ]
+          },
+          "example": {
+            "label": "새 사진을 분류할 때의 연결",
+            "text": "test 폴더\n  → Import Images → Image Embedding → Predictions (Data)\n\n학습한 Logistic Regression → Predictions (Predictors)\nPredictions의 Selected Predictions → Image Viewer"
+          }
+        },
+        {
+          "title": "틀린 사진은 어떤 점이 어려웠을까요?",
+          "p": [
+            "캔과 플라스틱의 색이 비슷하거나, 사진에서 배경이 물건보다 넓게 보이면 모델이 헷갈릴 수 있어요. 예측이 틀린 사진을 종류별로 모아 두고, 사진의 각도나 빛, 물건의 모양에 공통점이 있는지 살펴봐요.",
+            "사진 분류는 여섯 종류 중 하나를 골라 주는 연습이에요. 여러 재질이 섞인 물건이나 내용물이 남은 물건처럼 사진만으로 알기 어려운 경우도 있어요. 모델의 예측을 실제 분리배출에 쓰려면 물건의 재질과 상태도 함께 확인해야 해요."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "Orange 공식 문서 · Import Images",
+          "href": "https://orangedatamining.com/widget-catalog/image-analytics/importimages/"
+        },
+        {
+          "label": "Orange 공식 문서 · Image Embedding",
+          "href": "https://orangedatamining.com/widget-catalog/image-analytics/imageembedding/"
+        },
+        {
+          "label": "Orange 공식 문서 · Test and Score",
+          "href": "https://orangedatamining.com/widget-catalog/evaluate/testandscore/"
+        },
+        {
+          "label": "Orange 공식 문서 · Predictions",
+          "href": "https://orangedatamining.com/widget-catalog/evaluate/predictions/"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "Import Images에서 glass 폴더에 있는 사진에는 어떤 정답 이름이 붙나요?",
+          "answer": "glass가 붙어요.",
+          "explanation": "하위 폴더 이름을 종류로 읽기 때문에, 처음 사진을 넣을 때 물건과 폴더 이름을 맞추는 게 중요해요."
+        },
+        {
+          "question": "Image Embedding을 거친 사진에는 어떤 정보가 추가되나요?",
+          "answer": "사진을 설명하는 숫자 목록이 추가돼요.",
+          "explanation": "수업의 Inception v3 예제에서는 n0부터 n2047까지 2,048개의 특징이 생겨요. 분류 모델은 이 특징을 입력으로 받아요."
+        },
+        {
+          "question": "학습용에 Inception v3를 사용했다면 테스트용은 어떤 임베딩 모델을 고르면 될까요?",
+          "answer": "같은 Inception v3를 골라요.",
+          "explanation": "훈련 때와 같은 규칙으로 사진을 숫자로 바꿔야 학습한 분류 모델에 입력할 수 있어요."
+        },
+        {
+          "question": "수업 결과에서 AUC가 가장 높은 모델과 분류 정확도가 가장 높은 모델은 각각 무엇인가요?",
+          "answer": "AUC는 로지스틱 회귀, 분류 정확도는 인공신경망이에요.",
+          "explanation": "AUC와 정확도는 다른 질문에 답하는 수치라서 같은 데이터에서도 순서가 달라질 수 있어요."
+        },
+        {
+          "question": "Predictions에 표시된 사진 한 장을 크게 보려면 무엇을 연결하나요?",
+          "answer": "Predictions에서 사진 행을 고르고 Selected Predictions를 Image Viewer에 연결해요.",
+          "explanation": "모델이 고른 정답을 실제 사진과 나란히 보면 어떤 사진에서 잘 맞거나 헷갈렸는지 확인할 수 있어요."
+        }
+      ]
+    },
+    {
+      "slug": "orange-heritage-classification-and-abalone-regression",
+      "createdAt": "2026-12-12T16:49:31+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 12,
+      "title": "12. 문화재 사진 분류와 전복 순살 무게 예측",
+      "category": "AI MASTERS · DATA ANALYSIS · 12주차",
+      "excerpt": "‘이 사진은 어느 문화재일까?’와 ‘전복의 순살은 몇 g일까?’는 답의 모양이 달라요. Orange3에서 이름을 고르는 분류와 숫자를 구하는 회귀를 나란히 살펴봐요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "이름을 고르는 문제와 숫자를 구하는 문제",
+          "p": [
+            "사진 속 문화재의 이름을 네 가지 중 하나로 고르면 분류예요. 전복을 보고 순살이 얼마나 무거울지 숫자로 예상하면 회귀예요. 두 실습 모두 이미 정답을 알고 있는 예시를 보고 규칙을 배우는 지도학습이에요.",
+            "Orange3에서 먼저 Target을 확인하면 문제를 이해하기 쉬워요. Target은 모델에게 맞혀 달라고 할 답이에요. 사진 실습에서는 문화재 이름이, 전복 실습에서는 순살 무게 숫자가 Target이에요."
+          ],
+          "emphasis": {
+            "strong": [
+              "분류",
+              "회귀",
+              "지도학습",
+              "Target"
+            ]
+          }
+        },
+        {
+          "title": "문화재 사진에 이름표를 달아요",
+          "p": [
+            "수업은 건원릉 정자각, 경원릉, 아차산 삼층석탑, 현등사 삼층석탑 사진을 사용해요. 문화재마다 학습용 60장, 테스트용 10장이어서 모두 학습용 240장과 테스트용 40장이에요. 11주차 재활용품 실습처럼 하위 폴더 이름이 사진의 정답 이름이 돼요.",
+            "Image Analytics의 Import Images로 학습용 폴더를 열고 Image Viewer에서 사진과 이름이 맞는지 먼저 확인해요. Image Embedding에서 강의와 같이 Inception v3를 고르면 Data Table에 사진 한 장당 숫자 특징 2,048개가 들어와요. 이미지를 같은 규칙으로 숫자로 바꾸는 이 단계를 임베딩이라고 해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Import Images",
+              "Image Viewer",
+              "Image Embedding",
+              "Inception v3",
+              "임베딩"
+            ]
+          },
+          "example": {
+            "label": "학습용 사진을 읽는 위젯 연결",
+            "text": "Import Images → Image Viewer\nImport Images → Image Embedding → Data Table\n\n학습용: 네 종류 × 60장 = 240장\n테스트: 네 종류 × 10장 = 40장"
+          }
+        },
+        {
+          "title": "배운 모델에게 처음 보는 사진을 보여 줘요",
+          "p": [
+            "Neural Network 위젯에 학습용 사진의 숫자 특징을 보내면, 특징을 보고 문화재 이름을 고르는 모델을 만들 수 있어요. 그다음 테스트용 사진도 같은 임베딩 모델로 처리해 Predictions에 보내요.",
+            "Predictions에서 예측 이름과 폴더에 적어 둔 실제 이름(category)을 나란히 봐요. 수업 화면의 테스트 40장에서는 AUC·CA·F1이 모두 1.000으로 표시됐어요. CA는 실제 이름을 맞힌 비율이고, F1은 특정 이름으로 골랐을 때 얼마나 맞는지와 그 이름의 사진을 얼마나 놓치지 않았는지를 함께 살펴봐요.",
+            "이 점수는 강의의 40장에 대한 결과예요. 다른 카메라나 계절, 촬영 각도에서도 잘 구분하는지 알아보려면 그런 사진을 따로 모아 같은 방식으로 확인해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Neural Network",
+              "Predictions",
+              "category",
+              "AUC·CA·F1"
+            ]
+          },
+          "example": {
+            "label": "학습용과 테스트용을 연결하는 순서",
+            "text": "학습용 → Import Images → Image Embedding → Neural Network\n학습한 Neural Network의 Model → Predictions의 Predictors\n테스트용 → Import Images → Image Embedding → Predictions의 Data"
+          }
+        },
+        {
+          "title": "전복 표에서 맞힐 열을 바꿔요",
+          "p": [
+            "Orange3의 Datasets에서 UCI의 Abalone 표를 불러와요. Data Table에서 전복 4,177마리의 길이, 두께, 무게 등을 볼 수 있어요. 기본 Target은 나이테 개수인 Rings예요. 이번에 알고 싶은 답은 순살 무게여서 Select Columns에서 Shucked weight를 Target으로 옮겨요.",
+            "강의의 최종 화면에서는 Rings는 Features로 옮겨져 있어요. Sex는 범주형이고 길이와 무게는 숫자형이에요. 실습에서는 전체 무게, 내장 무게, 껍질 무게도 입력에 들어가요. 전복을 손질하기 전에 예측하려는 상황이라면 그때 실제로 잴 수 있는 정보만 골라 다시 평가해야 해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Abalone",
+              "Select Columns",
+              "Shucked weight",
+              "Rings",
+              "Features"
+            ]
+          },
+          "example": {
+            "label": "수업 화면의 최종 열 설정",
+            "text": "Target\n  Shucked weight                 순살 무게\n\nFeatures\n  Sex, Length, Diameter, Height  범주와 크기\n  Whole weight                   전체 무게\n  Viscera weight, Shell weight   내장·껍질 무게\n  Rings                          나이테 개수"
+          }
+        },
+        {
+          "title": "연습에 쓸 전복과 답을 확인할 전복을 나눠요",
+          "p": [
+            "Data Sampler에서 자료의 70%를 뽑아요. 강의 화면에서는 Data Sample이 2,924행, Remaining Data가 1,253행이에요. 70%로 모델을 학습하고, 남은 약 30%는 답을 확인할 때 써요.",
+            "Linear Regression은 여러 입력의 숫자를 합쳐 순살 무게를 짐작하는 선형 회귀 위젯이에요. 예를 들어 다른 조건이 같을 때 전체 무게가 늘면 예상 순살 무게가 얼마나 달라지는지, 자료를 보고 관계를 찾는 식이에요."
+          ],
+          "steps": [
+            {
+              "title": "Data Sample → Linear Regression",
+              "body": "2,924행의 자료로 무게를 예측하는 모델을 학습해요."
+            },
+            {
+              "title": "Linear Regression의 Model → Predictions",
+              "body": "훈련이 끝난 모델을 Predictions의 Predictors에 전달해요."
+            },
+            {
+              "title": "Remaining Data → Predictions",
+              "body": "남은 1,253행을 Predictions의 Data에 연결해요. 선을 두 번 클릭해 Data Sample 대신 Remaining Data가 연결됐는지 확인해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Data Sampler",
+              "Data Sample",
+              "Remaining Data",
+              "Linear Regression",
+              "Predictors"
+            ]
+          }
+        },
+        {
+          "title": "예측한 무게가 실제와 얼마나 차이 날까요?",
+          "p": [
+            "Predictions에서 모델이 예상한 값과 실제 Shucked weight를 비교해요. 예를 들어 순살이 30g인데 모델이 27g이라고 답했다면 3g만큼 작게 예상한 거예요. 연습 그래프에서는 점이 대각선에 가까울수록 실제 값과 예측값이 비슷해요.",
+            "강의의 테스트 결과 화면에는 MAE 0.023, RMSE 0.036, R² 0.975가 표시됐어요. 두 오차 값은 강의 표의 수치 단위를 따라 읽어요. R²는 평균값만으로 예측하는 경우와 비교해 제곱오차가 얼마나 줄었는지 보여 주는 지표예요."
+          ],
+          "bullets": [
+            "MAE · 차이의 크기만 모아서 평균을 내요. 크게 나왔든 작게 나왔든 오차를 양수로 세어요.",
+            "RMSE · 오차를 제곱해서 평균을 낸 뒤 제곱근을 구해요. 크게 틀린 예측이 점수에 더 크게 반영돼요.",
+            "R² · 평균만 사용한 예측과 비교하는 수치예요. 문화재 실습에서 쓴 정답률과는 계산 방법이 달라요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Shucked weight",
+              "MAE",
+              "RMSE",
+              "R²"
+            ]
+          },
+          "illustration": "data-analysis-week-twelve-abalone-predictions",
+          "illustrationAlt": "가상의 전복 네 마리의 실제 무게와 예측 무게 비교. 실제와 예측 값은 각각 20과 22g, 30과 27g, 40과 41g, 50과 54g이며 점선은 실제와 예측이 같은 위치를 나타낸다.",
+          "illustrationCaption": "연습용 숫자로 그린 그림이에요. 30g을 27g으로 예측한 점은 점선 아래, 50g을 54g으로 예측한 점은 위에 있어요.",
+          "example": {
+            "label": "연습용 MAE 계산",
+            "text": "실제 무게(g)   20   30   40   50\n예측 무게(g)   22   27   41   54\n오차 크기(g)    2    3    1    4\n\nMAE = (2 + 3 + 1 + 4) ÷ 4 = 2.5g"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Orange 공식 문서 · Image Embedding",
+          "href": "https://orangedatamining.com/widget-catalog/image-analytics/imageembedding/"
+        },
+        {
+          "label": "Orange 공식 문서 · Neural Network",
+          "href": "https://orangedatamining.com/widget-catalog/model/neuralnetwork/"
+        },
+        {
+          "label": "Orange 공식 문서 · Data Sampler",
+          "href": "https://orangedatamining.com/widget-catalog/transform/datasampler/"
+        },
+        {
+          "label": "Orange 공식 문서 · Linear Regression",
+          "href": "https://orangedatamining.com/widget-catalog/model/linearregression/"
+        },
+        {
+          "label": "UCI 데이터 저장소 · Abalone",
+          "href": "https://archive.ics.uci.edu/dataset/1/abalone"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "사진에서 문화재 이름을 고르는 일과 전복의 순살 무게를 숫자로 구하는 일은 각각 어떤 문제인가요?",
+          "answer": "문화재 이름을 고르는 일은 분류, 전복 무게를 구하는 일은 회귀예요.",
+          "explanation": "분류의 답은 정해진 이름이나 종류이고, 회귀의 답은 무게처럼 이어지는 숫자예요."
+        },
+        {
+          "question": "문화재 네 종류의 테스트 사진이 각 10장이라면 테스트에는 모두 몇 장을 쓰나요?",
+          "answer": "40장을 써요.",
+          "explanation": "각 종류에 10장씩 있으니 4 × 10 = 40장이에요."
+        },
+        {
+          "question": "전복 실습에서 기본 Target Rings를 어떤 열로 바꾸나요?",
+          "answer": "Shucked weight로 바꿔요.",
+          "explanation": "이번 실습에서 맞힐 답은 나이테 개수가 아니라 순살 무게예요."
+        },
+        {
+          "question": "Data Sampler의 두 출력 중, Predictions의 Data에는 무엇을 연결하나요?",
+          "answer": "Remaining Data를 연결해요.",
+          "explanation": "Data Sample은 이미 모델을 만드는 데 쓰였고, Remaining Data로 처음 보는 전복의 무게를 평가해요."
+        },
+        {
+          "question": "실제 순살이 30g이고 예측이 27g이면 오차 크기는 몇 g인가요?",
+          "answer": "3g이에요.",
+          "explanation": "오차의 방향은 실제보다 작게 예상한 쪽이지만, MAE에는 방향 대신 차이의 크기 3g을 사용해요."
+        }
+      ]
+    },
+    {
+      "slug": "boston-housing-price-regression",
+      "createdAt": "2026-12-12T16:53:24+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "data-analysis",
+      "seriesOrder": 14,
+      "title": "14. 보스턴 주택 가격 분석",
+      "category": "AI MASTERS · DATA ANALYSIS · 14주차",
+      "excerpt": "평균 방 수 같은 동네 정보를 보고 주택 가격을 숫자로 예상해 봐요. Orange3에서 세 모델의 오차를 비교하고, 그 점수가 어떤 자료에서 나왔는지도 확인해요.",
+      "meta": "데이터분석",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "전복 무게를 맞히듯 가격을 숫자로 예상해요",
+          "p": [
+            "12주차에는 전복의 크기와 무게로 순살 무게를 예상했어요. 이번에는 주택에 방이 몇 개나 있는지 같은 동네 정보를 보고 가격을 예상해요. 답이 정해진 이름이 아니라 연속적인 숫자라서 이번에도 회귀 문제예요.",
+            "강의에서는 보스턴 주택 가격 자료 506행을 썼어요. 한 행은 지역에 대한 기록이고, 맞힐 값은 MEDV예요. MEDV는 해당 지역의 자가 소유 주택 가격을 작은 값부터 늘어놓았을 때 가운데에 있는 값, 즉 중위값이에요. 단위가 천 달러라서 24.0은 24,000달러를 나타내요."
+          ],
+          "emphasis": {
+            "strong": [
+              "회귀",
+              "MEDV",
+              "중위값"
+            ]
+          }
+        },
+        {
+          "title": "File에서 정답 칸과 참고할 칸을 정해요",
+          "p": [
+            "Orange3에서 File로 강의의 CSV를 열고 MEDV를 숫자형(Numeric) Target으로 설정해요. 모델이 참고할 정보는 Feature로 둬요. 예를 들어 RM은 주택 한 채의 평균 방 수, NOX는 대기 중 질소산화물 농도, PTRATIO는 학생 수를 교사 수로 나눈 값이에요.",
+            "강의 화면에는 0과 1이 들어 있는 CAT. MEDV 열도 있어요. 가격 숫자를 맞히는 이번 실습에서는 이 열을 Skip으로 둬요. 예측할 때 알 수 없는 정답 정보가 입력에 들어가면 모델 점수를 실제보다 좋게 볼 수 있어요.",
+            "File을 Data Table에 연결하면 506행, 입력 열 13개, 숫자형 정답 하나가 표시돼요. 맨 앞에 보이는 MEDV가 입력 칸인지 정답 칸인지 헷갈린다면 File의 Role을 다시 확인해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "File",
+              "MEDV",
+              "Target",
+              "Feature",
+              "CAT. MEDV",
+              "Skip"
+            ]
+          },
+          "example": {
+            "label": "강의 화면의 File 설정",
+            "text": "MEDV       → Numeric / Target\nCAT. MEDV  → Skip\n나머지 13개 → Feature\n\nFile → Data Table"
+          }
+        },
+        {
+          "title": "세 모델이 같은 집값을 다르게 예상해요",
+          "p": [
+            "학습 자료를 모델 위젯에 넣고, 모델이 내놓은 답은 Predictions에서 비교해요. 위젯마다 자료에서 규칙을 찾는 방법이 달라서 같은 입력을 받더라도 예상한 가격이 조금씩 달라져요.",
+            "강의 화면에는 CN2 Rule Induction도 보이지만, 이 위젯은 범주를 고르는 분류에 쓰여요. 숫자 가격인 MEDV를 그대로 맞히는 비교 표에는 Linear Regression, Neural Network, AdaBoost 세 모델이 나와요."
+          ],
+          "steps": [
+            {
+              "title": "Linear Regression · 선형 회귀",
+              "body": "각 특징에 가중치를 곱하고 더해 가격을 예상해요. 세 모델을 비교할 때 기준으로 삼기 쉬워요."
+            },
+            {
+              "title": "Neural Network · 인공신경망",
+              "body": "여러 단계의 계산을 거쳐 특징과 가격의 관계를 배워요. 강의 화면의 예시는 은닉층을 13, 13, 13으로 두고 최대 반복을 1,000회로 설정했어요."
+            },
+            {
+              "title": "AdaBoost · 부스팅 모델",
+              "body": "앞에서 크게 틀린 사례에 더 주의를 기울이며 여러 작은 모델을 차례로 학습해요. 모델들의 결과를 합쳐 숫자를 예상할 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Predictions",
+              "CN2 Rule Induction"
+            ]
+          }
+        },
+        {
+          "title": "예상값이 실제 값과 얼마나 차이 나는지 봐요",
+          "p": [
+            "Predictions에서는 각 모델의 가격과 실제 MEDV를 같은 행에서 볼 수 있어요. 예를 들어 강의의 첫 행에서 실제 값은 24.0이고 선형 회귀 예상은 30.0이에요. 6.0만큼 높게 예상했으니, 이 행의 오차 크기는 6천 달러예요.",
+            "모든 행의 오차 크기를 평균 내면 MAE를 구할 수 있어요. RMSE는 큰 오차의 영향을 더 크게 받는 수치예요. R²는 평균 가격만 예측하는 경우를 기준으로 모델이 제곱오차를 얼마나 줄였는지 보여 줘요.",
+            "강의 화면에서 AdaBoost의 R²는 1.000으로 표시되지만 MAE는 0.054로 0보다 커요. 자리수를 줄여 표시한 숫자이므로 각 행의 예상이 실제 값과 모두 같았다고 읽으면 안 돼요."
+          ],
+          "illustration": "data-analysis-week-fourteen-boston-training-mae",
+          "illustrationAlt": "학습에 사용한 506행을 다시 예측한 경우의 평균 절대 오차. 선형 회귀 3.271천 달러, 인공신경망 1.852천 달러, AdaBoost 0.054천 달러.",
+          "illustrationCaption": "강의 화면에 나온 MAE를 옮겨 그렸어요. 낮을수록 이 506행에서 예측값과 실제값이 가깝다는 뜻이에요.",
+          "emphasis": {
+            "strong": [
+              "MAE",
+              "RMSE",
+              "R²"
+            ]
+          },
+          "example": {
+            "label": "강의의 Predictions 표 · 학습에 사용한 506행",
+            "text": "모델                 RMSE    MAE     R²\nLinear Regression    4.679   3.271   0.741\nNeural Network       2.554   1.852   0.923\nAdaBoost             0.195   0.054   1.000"
+          }
+        },
+        {
+          "title": "처음 보는 자료를 따로 빼 두고 다시 비교해요",
+          "p": [
+            "강의의 연결 그림에서는 File이 세 모델에 자료를 보내고 같은 자료를 Predictions에도 보내요. 이미 풀어 본 문제를 다시 푸는 셈이에요. 이 화면에서 AdaBoost의 오차가 가장 작았어도 새 지역의 집값에서도 가장 잘 맞힐지는 별도의 평가로 확인해야 해요.",
+            "12주차 전복 실습처럼 Data Sampler로 먼저 나눌 수 있어요. 모델에는 Data Sample만 보내고, Predictions의 Data에는 Remaining Data를 보내요. 각각의 모델이 내놓는 답을 같은 테스트 행에서 비교하면 돼요."
+          ],
+          "emphasis": {
+            "strong": [
+              "Data Sampler",
+              "Data Sample",
+              "Remaining Data"
+            ]
+          },
+          "example": {
+            "label": "새 자료에서 비교해 보는 위젯 연결",
+            "text": "File → Data Sampler\nData Sample → 각 회귀 모델 → Predictions의 Predictors\nRemaining Data → Predictions의 Data"
+          }
+        },
+        {
+          "title": "오래된 데이터는 어떤 가정으로 만들었을까요?",
+          "p": [
+            "보스턴 주택 데이터는 오래된 지역 자료예요. 예측 오차를 계산하는 방법을 공부할 때도, 어떤 정보가 입력으로 들어갔고 언제 수집된 자료인지 살펴봐야 해요.",
+            "이 자료의 B 열에는 지역의 인종 구성과 집값에 관한 가정이 들어 있어요. scikit-learn 문서는 그 가정에 문제가 있음을 설명하고 이 데이터를 윤리 문제를 공부하는 용도 외에는 권하지 않아요. 실제 가격 예측을 연습할 때는 데이터가 만들어진 목적과 열의 뜻을 확인하고, 과제에 맞는 다른 자료를 선택할 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "B 열",
+              "scikit-learn"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Orange 공식 문서 · Linear Regression",
+          "href": "https://orangedatamining.com/widget-catalog/model/linearregression/"
+        },
+        {
+          "label": "Orange 공식 문서 · AdaBoost",
+          "href": "https://orangedatamining.com/widget-catalog/model/adaboost/"
+        },
+        {
+          "label": "Orange 공식 문서 · CN2 Rule Induction",
+          "href": "https://orangedatamining.com/widget-catalog/model/cn2ruleinduction/"
+        },
+        {
+          "label": "Orange 공식 문서 · Data Sampler",
+          "href": "https://orangedatamining.com/widget-catalog/transform/datasampler/"
+        },
+        {
+          "label": "scikit-learn 문서 · 보스턴 주택 데이터와 한계",
+          "href": "https://scikit-learn.org/1.0/modules/generated/sklearn.datasets.load_boston.html"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "MEDV가 24.0이면 얼마를 뜻하나요?",
+          "answer": "24,000달러예요.",
+          "explanation": "MEDV의 단위는 천 달러예요. 값 24.0에 1,000을 곱해 읽어요."
+        },
+        {
+          "question": "실제 MEDV가 24.0이고 예측이 30.0이면 오차 크기는 얼마인가요?",
+          "answer": "6천 달러예요.",
+          "explanation": "30.0에서 24.0을 빼면 6.0이고, MEDV는 천 달러 단위예요."
+        },
+        {
+          "question": "연속적인 가격이 답일 때 CN2 Rule Induction을 그대로 쓰기 어려운 이유는 무엇인가요?",
+          "answer": "CN2는 정해진 범주 중 하나를 고르는 분류 위젯이에요.",
+          "explanation": "연속적인 MEDV를 맞히려면 숫자를 답으로 내는 회귀 모델이 필요해요."
+        },
+        {
+          "question": "강의 화면에서 AdaBoost의 R²가 1.000으로 보이면 실제 가격을 전부 정확히 맞힌 건가요?",
+          "answer": "MAE도 함께 확인해야 해요. 강의 화면의 MAE는 0.054예요.",
+          "explanation": "R²는 소수점 셋째 자리까지만 표시됐어요. MAE가 0보다 크므로 예측과 실제가 다른 행이 있어요."
+        },
+        {
+          "question": "보지 않은 자료로 세 모델을 비교하려면 Data Sampler의 어느 출력을 Predictions에 연결하나요?",
+          "answer": "Remaining Data를 Predictions의 Data에 연결해요.",
+          "explanation": "Data Sample은 세 모델을 가르치는 데 사용하고, 남은 자료는 같은 조건에서 모델의 오차를 비교하는 데 사용해요."
+        }
+      ]
     },
     {
       "slug": "cloud-and-ai",
@@ -5127,17 +6939,2005 @@
     },
     {
       "slug": "service-technology-evolution",
-      "createdAt": "2026-11-23T00:20:36+09:00",
+      "createdAt": "2026-12-12T17:01:01+09:00",
       "kind": "tech",
       "group": "ai-masters",
       "parentSlug": "full-stack-service-development",
-      "seriesOrder": 1,
-      "title": "서비스 기술 변화",
-      "category": "AI MASTERS · FULL-STACK DEVELOPMENT",
-      "excerpt": "",
+      "seriesOrder": 2,
+      "title": "2. 서비스 기술 변화와 React Server Components",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 2주차",
+      "excerpt": "도서관 사이트에서 책을 찾고 ‘찜하기’를 눌러 봐요. 웹 화면이 만들어지는 곳과 버튼이 반응하는 곳을 살펴보고, Next.js로 작은 도서관 페이지를 만들어 봐요.",
       "meta": "풀스택서비스구축",
-      "status": "planned",
-      "sections": []
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "책을 검색하면 누가 일할까요?",
+          "p": [
+            "학교 도서관 사이트에서 ‘우주’를 검색했다고 해 봐요. 내가 입력하는 검색창과 책 목록 화면은 프론트엔드예요. 실제로 어떤 책이 있는지 찾아 결과를 보내 주는 프로그램은 백엔드예요. 책 제목과 대출 상태를 차곡차곡 저장해 두는 곳은 데이터베이스예요.",
+            "브라우저가 백엔드에 검색을 부탁할 때는 서로 약속한 방법으로 이야기해요. 예를 들어 검색어를 보내면 책 제목과 대출 상태를 돌려주기로 정할 수 있어요. 이처럼 프로그램끼리 요청하고 답을 주고받는 약속을 API라고 해요. 화면에서부터 서버와 데이터베이스까지 이어서 서비스를 만드는 일을 풀스택 개발이라고 불러요."
+          ],
+          "illustration": "full-stack-week-two-library-request",
+          "illustrationAlt": "브라우저가 검색어를 서버로 보낸다. 서버는 데이터베이스에서 책을 찾고 결과를 브라우저에 돌려준다.",
+          "illustrationCaption": "검색창에 한 단어를 입력하면 브라우저, 서버, 데이터베이스가 차례로 일을 맡아요.",
+          "emphasis": {
+            "strong": [
+              "프론트엔드",
+              "백엔드",
+              "데이터베이스",
+              "API",
+              "풀스택 개발"
+            ]
+          }
+        },
+        {
+          "title": "웹 화면은 어떻게 달라졌을까요?",
+          "p": [
+            "웹 화면에는 오래전부터 세 가지 재료가 쓰여요. HTML은 ‘여기는 제목, 여기는 책 목록’처럼 구조를 정해요. CSS는 글자 크기나 색깔을 정해요. JavaScript는 버튼을 누르거나 검색어를 바꿨을 때 화면이 반응하게 해요.",
+            "검색할 때마다 새 페이지를 통째로 받는 방식도 있어요. JavaScript로 책 목록에 필요한 데이터만 다시 받아 그 부분을 바꿀 수도 있어요. AJAX라는 이름으로 널리 알려진 방식이에요. 또 React에서는 검색창과 책 카드처럼 화면을 작은 조각으로 만들어 조합해요. 이런 화면 조각을 컴포넌트라고 해요. 같은 책 카드를 여러 권에 반복해서 쓸 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "HTML",
+              "CSS",
+              "JavaScript",
+              "AJAX",
+              "컴포넌트"
+            ]
+          }
+        },
+        {
+          "title": "서버의 일도 나눠 맡아요",
+          "p": [
+            "처음에는 한 서버 프로그램이 책 찾기, 대출하기, 알림 보내기를 모두 맡을 수 있어요. 서비스가 커지면 기능별로 프로그램을 나누고 각자 배포하거나 운영하는 방법도 있어요. 이렇게 작은 서비스들이 함께 일하는 방식을 마이크로서비스라고 해요.",
+            "프로그램이 먼저 ‘반납이 끝났어요’라는 소식을 보내고, 그 소식을 받은 다른 프로그램이 예약자에게 알림을 보낼 수도 있어요. ‘반납 완료’처럼 일어난 일을 이벤트라고 부르고, 그 이벤트가 다음 작업을 시작하게 하는 방식이 이벤트 기반 구조예요."
+          ],
+          "steps": [
+            {
+              "title": "클라우드",
+              "body": "도서관이 서버 장비를 직접 마련하는 대신, 필요한 컴퓨터와 저장 공간을 빌려 쓸 수 있어요."
+            },
+            {
+              "title": "컨테이너와 Kubernetes",
+              "body": "컨테이너는 프로그램과 실행에 필요한 환경을 묶어 실행하는 단위예요. Kubernetes는 이런 컨테이너를 여러 컴퓨터에 배치하고 운영하는 도구예요."
+            },
+            {
+              "title": "서버리스",
+              "body": "대출 기한이 다가오면 알림을 보내는 것처럼, 정해진 때에 실행할 일을 맡길 수 있어요. 실행에 필요한 서버는 클라우드 제공자가 관리해요."
+            },
+            {
+              "title": "오픈소스",
+              "body": "공개된 코드를 살펴보고 가져다 쓸 때는 라이선스를 확인해요. 라이선스가 코드 사용, 수정, 배포에 필요한 조건을 정해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "마이크로서비스",
+              "이벤트",
+              "이벤트 기반 구조"
+            ]
+          }
+        },
+        {
+          "title": "도서관 앱에 AI 사서를 넣는다면?",
+          "p": [
+            "‘초등학생이 읽기 좋은 우주 책을 골라 줘’라고 묻는다면, 문장을 만드는 AI에 질문만 전달할 수도 있어요. 여기에 도서관이 실제로 가진 책 목록과 읽기 수준을 찾아 함께 보내면, AI는 그 자료를 바탕으로 추천 문장을 만들 수 있어요.",
+            "이때 우리가 보낸 요청은 프롬프트, 함께 건넨 책 정보는 참고 자료예요. 필요한 자료를 찾아 AI에 건넨 뒤 답을 만드는 방법을 검색 증강 생성(RAG)이라고 해요. 모델이 만든 추천에 실제 소장 여부가 맞게 들어갔는지는 도서관 기록으로 확인할 수 있어요."
+          ],
+          "example": {
+            "label": "AI가 책을 추천하는 순서",
+            "text": "질문 받기 → 도서관에서 책 자료 찾기\n→ 질문과 자료를 AI 모델에 전달하기 → 추천 문장 받기"
+          },
+          "emphasis": {
+            "strong": [
+              "프롬프트",
+              "검색 증강 생성(RAG)"
+            ]
+          }
+        },
+        {
+          "title": "화면은 어디에서 만들어질까요?",
+          "p": [
+            "책 목록을 사람이 볼 수 있는 화면으로 만드는 일을 렌더링이라고 해요. 어떤 방식인지 헷갈리면 ‘첫 화면을 누가 준비할까?’와 ‘이 화면 조각의 코드는 어디서 실행될까?’를 차례로 물어보세요."
+          ],
+          "steps": [
+            {
+              "title": "CSR · 브라우저가 화면 만들기",
+              "body": "브라우저가 JavaScript를 받아 실행하고 책 목록을 화면에 그려요. 필요하면 서버에서 목록 데이터도 요청해요."
+            },
+            {
+              "title": "SSR · 서버가 첫 화면의 HTML 만들기",
+              "body": "서버가 목록이 들어 있는 HTML을 먼저 보내 줘요. 브라우저는 내용을 표시하고, 상호작용이 필요하면 JavaScript로 클릭 같은 동작을 연결해요."
+            },
+            {
+              "title": "RSC · 서버에서 실행할 React 조각 정하기",
+              "body": "서버 컴포넌트가 책 자료를 읽어 목록을 만들어요. React는 그 결과와 버튼 코드가 필요한 위치 등을 담은 RSC 데이터를 전달해요. 서버 컴포넌트 자체의 코드는 브라우저용 JavaScript에 담기지 않아요."
+            }
+          ],
+          "example": {
+            "label": "SSR과 RSC를 함께 쓰는 경우",
+            "text": "Next.js는 RSC 결과와 클라이언트 컴포넌트를 이용해 첫 HTML을 준비할 수 있어요.\nSSR은 첫 HTML을 어디서 만드는지, RSC는 어떤 React 조각을 서버 환경에서 실행하는지에 관한 설명이에요."
+          }
+        },
+        {
+          "title": "책 목록과 버튼의 일을 나눠요",
+          "p": [
+            "Next.js의 App Router에서 페이지는 기본적으로 서버 컴포넌트예요. 서버에서 책 목록을 가져오고, 필요하면 데이터베이스나 외부 API에 요청해요. 책 제목처럼 화면에 필요한 결과만 버튼 쪽에 전달하고, 데이터베이스 비밀번호 같은 값은 서버에 두어요.",
+            "‘찜하기’를 누르면 버튼 글자가 바로 바뀌지요. 클릭을 듣고 현재 상태를 기억할 조각은 클라이언트 컴포넌트로 만들어요. 이 파일 첫 줄에 ‘use client’를 넣고, useState로 눌렀는지 기억하고, onClick으로 누를 때의 일을 정해요.",
+            "서버에서 처리한 코드가 브라우저로 갈 필요가 줄어요. 느린 책 추천이 있다면 Suspense로 기다리는 부분을 나눠, 준비된 화면부터 보낼 수도 있어요. 이를 스트리밍이라고 해요. 문제가 생기면 서버 프로그램의 기록과 브라우저의 기록 중 어디를 먼저 확인할지도 이 역할을 보고 판단해요.",
+            "책 소개처럼 미리 만들 수 있는 페이지는 사이트를 만드는 시점에 서버 컴포넌트를 실행해 파일로 내보낼 수 있어요. 오늘의 대출 상태처럼 접속할 때마다 최신 기록이 필요한 경우에는 요청을 처리할 서버 환경이 필요해요."
+          ],
+          "illustration": "full-stack-week-two-component-roles",
+          "illustrationAlt": "서버 컴포넌트가 책 자료를 가져와 목록을 만들고, 클라이언트 컴포넌트가 찜하기 버튼의 클릭을 처리한다.",
+          "illustrationCaption": "같은 책 카드 안에서 목록은 서버가 준비하고 클릭은 브라우저가 처리할 수 있어요.",
+          "emphasis": {
+            "strong": [
+              "App Router",
+              "서버 컴포넌트",
+              "클라이언트 컴포넌트",
+              "use client",
+              "useState",
+              "onClick",
+              "Suspense",
+              "스트리밍"
+            ]
+          }
+        },
+        {
+          "title": "내 컴퓨터에서 도서관 페이지를 열어요",
+          "p": [
+            "Node.js는 내 컴퓨터에서 JavaScript와 개발 도구를 실행하는 환경이에요. Windows에 Next.js가 지원하는 Node.js LTS를 설치한 뒤, 프로젝트를 만들고 개발 서버를 켜요. 예시는 JavaScript와 App Router를 쓰고 src 폴더 없이 만들어요.",
+            "PowerShell에 아래 명령을 한 줄씩 입력해요. 명령에 JavaScript와 App Router를 선택하는 옵션을 넣었어요. 추가 질문이 나오면 안내에 따라 선택해요. 개발 서버가 켜지면 브라우저에서 http://localhost:3000을 열어요. 터미널에 다른 포트가 표시되면 그 주소를 열면 돼요. localhost는 지금 쓰고 있는 내 컴퓨터를 가리켜요."
+          ],
+          "example": {
+            "label": "Windows PowerShell에서 실행할 명령",
+            "text": "node --version\nnpx.cmd create-next-app@latest my-js-rsc-app --js --app --no-src-dir --no-tailwind\ncd my-js-rsc-app\nnpm.cmd run dev"
+          },
+          "emphasis": {
+            "strong": [
+              "Node.js",
+              "개발 서버",
+              "localhost"
+            ]
+          }
+        },
+        {
+          "title": "책 목록과 버튼을 직접 붙여 봐요",
+          "p": [
+            "만든 프로젝트에서 app/page.js의 내용을 첫 번째 예제로 바꾸고, app/like-button.js를 만들어 두 번째 예제를 넣어요. 실습에서는 책 두 권을 파일에 적어 두고, 실제 서비스를 만들 때는 이 자리에 데이터베이스에서 가져온 목록을 쓸 수 있어요.",
+            "브라우저에서 ‘찜하기’를 누르면 그 책의 버튼이 ‘찜했어요’로 바뀌어요. 한 번 더 누르면 되돌아가요. 지금 실습은 useState로 현재 화면에만 기억하므로 새로고침하면 찜 상태가 초기화돼요. 파일을 바꾼 후 서버와 브라우저가 각각 어떤 일을 맡았는지 말해 보세요."
+          ],
+          "example": {
+            "label": "app 폴더에 저장할 두 JavaScript 파일",
+            "text": "// app/page.js\nimport LikeButton from './like-button'\n\nconst books = ['별빛 여행', '달 토끼의 책장']\n\nexport default function Page() {\n  return (\n    <main>\n      <h1>우리 학교 도서관</h1>\n      <ul>\n        {books.map((book) => (\n          <li key={book}>\n            {book} <LikeButton book={book} />\n          </li>\n        ))}\n      </ul>\n    </main>\n  )\n}\n\n// app/like-button.js\n'use client'\n\nimport { useState } from 'react'\n\nexport default function LikeButton({ book }) {\n  const [liked, setLiked] = useState(false)\n  return (\n    <button\n      type=\"button\"\n      aria-label={`${book} 찜하기`}\n      aria-pressed={liked}\n      onClick={() => setLiked((previous) => !previous)}\n    >\n      {liked ? '찜했어요' : '찜하기'}\n    </button>\n  )\n}"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "MDN · 브라우저에서 자료 요청하기",
+          "href": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API"
+        },
+        {
+          "label": "CNCF 용어집 · 마이크로서비스 구조",
+          "href": "https://glossary.cncf.io/microservices-architecture/"
+        },
+        {
+          "label": "React 공식 문서 · Server Components",
+          "href": "https://react.dev/reference/rsc/server-components"
+        },
+        {
+          "label": "Next.js 공식 문서 · 서버와 클라이언트 컴포넌트",
+          "href": "https://nextjs.org/docs/app/getting-started/server-and-client-components"
+        },
+        {
+          "label": "Next.js 공식 문서 · 설치와 개발 서버 시작",
+          "href": "https://nextjs.org/docs/app/getting-started/installation"
+        },
+        {
+          "label": "Next.js 공식 문서 · 미리 만들어 파일로 내보내기",
+          "href": "https://nextjs.org/docs/app/guides/static-exports"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "도서관 검색 결과를 보여 주는 화면과 책을 찾아 주는 프로그램은 각각 무엇인가요?",
+          "answer": "앞은 프론트엔드, 뒤는 백엔드예요.",
+          "explanation": "브라우저는 화면을 보여 줘요. 백엔드는 요청을 받아 책 기록을 찾아 결과를 돌려줘요."
+        },
+        {
+          "question": "책을 반납한다는 기록이 생기자 기다리던 학생에게 자동으로 알림이 갔어요. 이때 이벤트는 무엇인가요?",
+          "answer": "‘책이 반납됐어요’라는 일이 이벤트예요.",
+          "explanation": "반납했다는 소식을 받은 알림 프로그램이 다음 일을 시작할 수 있어요."
+        },
+        {
+          "question": "도서관의 소장 책 목록을 찾아 질문과 함께 AI에 전달했어요. 어떤 방법을 쓴 걸까요?",
+          "answer": "검색 증강 생성(RAG)이에요.",
+          "explanation": "먼저 필요한 기록을 검색하고, 찾은 정보를 AI가 답을 만들 때 참고하도록 전달해요."
+        },
+        {
+          "question": "SSR과 RSC를 한 Next.js 페이지에서 함께 사용할 수 있을까요?",
+          "answer": "네. 서버 컴포넌트의 결과를 이용해 첫 HTML을 준비할 수 있어요.",
+          "explanation": "SSR은 첫 HTML을 만드는 곳을, RSC는 서버 환경에서 실행할 React 조각을 설명해요."
+        },
+        {
+          "question": "목록을 보여 주는 부분과 클릭할 때 찜 표시를 바꾸는 부분은 각각 어느 컴포넌트에 둘까요?",
+          "answer": "목록은 서버 컴포넌트에, 찜하기 버튼은 클라이언트 컴포넌트에 둘 수 있어요.",
+          "explanation": "서버가 책 자료를 읽고 목록을 준비하고, 브라우저가 클릭을 듣고 버튼 상태를 바꿔요."
+        }
+      ]
+    },
+    {
+      "slug": "fastapi-first-api",
+      "createdAt": "2026-12-12T17:06:37+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 3,
+      "title": "3. FastAPI로 첫 API 만들기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 3주차",
+      "excerpt": "도서관 서버에 인사를 건네고 JSON 답장을 받아 봐요. REST에서 주소와 요청이 맡는 일을 살펴본 뒤, Python으로 첫 API를 만들고 브라우저에서 직접 실행해요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "주소를 열면 누가 답해 줄까요?",
+          "p": [
+            "2주차에 만든 도서관 화면에서는 책 이름을 볼 수 있었어요. 이번에는 그 화면이 책 정보를 부탁할 때 답을 보내 주는 쪽을 만들어 봐요. 먼저 책 목록보다 간단한 인사 한 줄부터 시작해요.",
+            "브라우저가 서버 주소를 열면 HTTP 요청이 가요. 서버는 이 요청에 해당하는 파이썬 함수를 찾아 실행하고, 결과와 상태 코드를 돌려줘요. 예를 들어 200은 요청에 정상적으로 답했다는 뜻이에요. 브라우저가 어떤 주소에 무엇을 보내고, 어떤 답을 받게 되는지 정해 둔 약속이 API예요."
+          ],
+          "illustration": "full-stack-week-three-fastapi-request",
+          "illustrationAlt": "브라우저가 GET 요청을 슬래시 주소로 보내면 FastAPI가 200 상태 코드와 Hello 도서관을 담은 JSON을 돌려준다.",
+          "illustrationCaption": "브라우저가 첫 주소를 열면 FastAPI는 HTTP 200과 함께 인사말이 든 JSON을 돌려줘요.",
+          "emphasis": {
+            "strong": [
+              "HTTP 요청",
+              "상태 코드",
+              "API"
+            ]
+          }
+        },
+        {
+          "title": "REST는 책장에 이름표를 붙이는 방식이에요",
+          "p": [
+            "REST 방식의 API에서는 책처럼 다룰 대상을 자원이라고 불러요. 책 목록의 주소를 /books, 7번 책의 주소를 /books/7이라고 정할 수 있어요. 주소에는 대상을 적고, 어떤 일을 할지는 GET 같은 HTTP 메서드로 구분해요.",
+            "요청에는 서버가 그 요청을 이해하는 데 필요한 정보를 함께 담아요. 7번 책을 보고 싶다면 아까 무엇을 검색했는지에 기대지 않고 이번 요청에 /books/7을 넣어요. 이렇게 요청을 해석하는 데 이전 요청에 대한 서버의 기억을 요구하지 않는 성질을 무상태성이라고 해요. 책이나 대출 기록은 데이터베이스에 저장할 수 있어요.",
+            "자원에 대한 자료를 주고받는 형식으로는 JSON이나 XML을 쓸 수 있어요. 이번 실습에서는 JSON을 써요. 아래 예에서 title은 정보의 이름, ‘별빛 여행’은 그 정보에 담긴 값이에요."
+          ],
+          "example": {
+            "label": "7번 책을 나타내는 JSON 예시",
+            "text": "{\n  \"id\": 7,\n  \"title\": \"별빛 여행\",\n  \"available\": true\n}"
+          },
+          "emphasis": {
+            "strong": [
+              "REST",
+              "자원",
+              "HTTP 메서드",
+              "무상태성",
+              "JSON"
+            ]
+          }
+        },
+        {
+          "title": "같은 책에도 여러 가지 부탁을 할 수 있어요",
+          "p": [
+            "7번 책을 보고 싶을 때와 7번 책의 제목을 바꿀 때는 주소가 같아도 부탁하는 일이 달라요. 도서관 API를 설계한다면 다음과 같이 메서드를 골라 쓸 수 있어요.",
+            "똑같은 요청을 한 번 보냈을 때와 여러 번 보냈을 때 의도한 서버 상태가 같으면 멱등성이 있다고 해요. 7번 책을 두 번 삭제하더라도 최종적으로 그 책은 목록에 없어요. 첫 삭제는 성공하고 두 번째는 404를 받을 수 있어도 최종 상태는 같아요. GET, PUT, DELETE에는 이 성질이 있고, POST와 PATCH는 같은 효과를 보장하지 않아요."
+          ],
+          "steps": [
+            {
+              "title": "GET /books · 목록 읽기",
+              "body": "책 목록을 가져와요. 7번 책 한 권을 읽으려면 GET /books/7을 요청해요."
+            },
+            {
+              "title": "POST /books · 새 책 등록",
+              "body": "서버에 새 책을 추가해 달라고 요청해요. 같은 요청을 두 번 처리하면 새 책이 두 건으로 생길 수 있어요."
+            },
+            {
+              "title": "PUT /books/7 · 책 정보 전체 바꾸기",
+              "body": "7번 책의 정보를 새로 보낸 내용으로 교체해요. 같은 내용을 다시 보내도 의도한 결과는 같아요."
+            },
+            {
+              "title": "PATCH /books/7 · 책 정보 일부 바꾸기",
+              "body": "제목만 고치거나 비고만 수정해요. 제목을 같은 값으로 바꾸는 요청은 반복해도 결과가 같지만, 비고에 한 줄을 덧붙이는 요청은 반복할수록 내용이 늘어요."
+            },
+            {
+              "title": "DELETE /books/7 · 책 지우기",
+              "body": "7번 책을 목록에서 지워 달라고 요청해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "멱등성",
+              "404"
+            ]
+          }
+        },
+        {
+          "title": "FastAPI와 함께 일하는 도구를 알아봐요",
+          "p": [
+            "FastAPI는 Python으로 API를 만들 수 있게 도와주는 웹 프레임워크예요. 예를 들어 book_id가 정수라고 타입 힌트로 적으면, FastAPI는 요청에서 그 값을 읽어 정수로 바꿀 수 있는지 검사해요. 책 번호 자리에 글자가 들어오면 어떤 입력이 잘못되었는지 알려줄 수 있어요.",
+            "웹 요청 처리는 Starlette가, 데이터 형식 검사는 Pydantic이 도와줘요. Uvicorn은 연결을 받아 FastAPI 앱에 HTTP 요청을 넘겨주는 서버 프로그램이에요. FastAPI는 우리가 정한 주소와 자료 형식을 모아 OpenAPI 문서도 만들어요.",
+            "처음에는 보통의 def 함수로 시작해도 충분해요. 외부 서비스에 답을 기다리는 일이 많아지면 async와 await를 배울 수 있어요. 앱이 커지면 여러 요청에서 쓰는 데이터베이스 연결 같은 준비물을 의존성 주입으로 전달하고, 테스트에서는 가짜 데이터로 바꾸는 방법도 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "타입 힌트",
+              "Starlette",
+              "Pydantic",
+              "Uvicorn",
+              "OpenAPI",
+              "의존성 주입"
+            ]
+          }
+        },
+        {
+          "title": "Windows에서 실습 폴더를 준비해요",
+          "p": [
+            "Python을 설치하고 PowerShell에서 버전을 확인해요. 그다음 실습 폴더에 가상 환경을 만들어요. 가상 환경은 이 실습에 필요한 파이썬 도구만 넣어 두는 별도의 상자예요.",
+            "아래에서 .venv 안의 python.exe를 직접 실행하면 새로 만든 환경에 FastAPI와 실행 도구가 설치돼요. py 명령이 없는 환경에서는 같은 Python 설치를 가리키는 python 명령을 쓸 수 있어요. 이번 인사 예제에서는 책을 저장할 데이터베이스가 필요 없어서, 자료에 나온 SQLAlchemy는 데이터베이스를 연결할 때 설치하면 돼요."
+          ],
+          "example": {
+            "label": "PowerShell에서 실습 환경 준비",
+            "text": "py --version\nmkdir fastapi-library\ncd fastapi-library\npy -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install \"fastapi[standard]\""
+          },
+          "emphasis": {
+            "strong": [
+              "가상 환경",
+              "SQLAlchemy"
+            ]
+          }
+        },
+        {
+          "title": "인사를 돌려주는 첫 API를 만들어요",
+          "p": [
+            "방금 만든 fastapi-library 폴더 안에 main.py 파일을 만들어요. @app.get(\"/\")는 ‘/ 주소에 GET 요청이 오면 바로 아래 함수를 실행해요’라는 표시예요. 함수가 돌려주는 파이썬 딕셔너리를 FastAPI가 JSON으로 바꿔 보내 줘요.",
+            "파일을 저장한 뒤 같은 폴더의 PowerShell에서 .\\.venv\\Scripts\\python.exe -m uvicorn main:app --reload를 실행해요. main:app은 main.py 파일에 있는 app을 뜻해요. --reload를 붙이면 코드를 고쳐 저장할 때 개발 서버가 변경 내용을 다시 불러와요. FastAPI CLI로 실행할 때는 .\\.venv\\Scripts\\fastapi.exe dev main.py를 대신 쓸 수 있어요. 실습이 끝나면 Ctrl+C로 서버를 멈춰요."
+          ],
+          "example": {
+            "label": "main.py · Hello 도서관",
+            "text": "from fastapi import FastAPI\n\napp = FastAPI()\n\n\n@app.get(\"/\")\ndef read_root():\n    return {\"message\": \"Hello 도서관\"}"
+          },
+          "emphasis": {
+            "strong": [
+              "main.py",
+              "main:app",
+              "--reload",
+              "Ctrl+C"
+            ]
+          }
+        },
+        {
+          "title": "브라우저에서 실제 답과 설명서를 확인해요",
+          "p": [
+            "서버를 켠 채 http://127.0.0.1:8000/을 열면 화면에 {\"message\":\"Hello 도서관\"}이 표시돼요. 127.0.0.1은 지금 쓰고 있는 컴퓨터이고, 8000은 이 서버가 요청을 받는 포트 번호예요. 서버가 다른 포트에서 시작했다면 터미널에 표시된 주소로 열어요.",
+            "같은 주소의 /docs에 들어가면 요청을 직접 시험할 수 있는 Swagger UI가 열려요. 별도로 설명서를 적기 전에 FastAPI가 코드에서 주소와 메서드를 읽어 이 화면을 만들어 줘요. /redoc에서는 같은 API 설명을 읽기 편한 형식으로 볼 수 있고, /openapi.json에서는 설명의 원본 JSON을 볼 수 있어요."
+          ],
+          "example": {
+            "label": "Swagger UI에서 첫 요청 보내기",
+            "text": "/docs 열기 → GET / 펼치기\n→ Try it out 누르기 → Execute 누르기\n→ Code가 200인지, Response body에 인사말이 있는지 확인하기"
+          },
+          "emphasis": {
+            "strong": [
+              "127.0.0.1",
+              "Swagger UI",
+              "Try it out",
+              "Execute"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "FastAPI 공식 문서 · 첫 API와 자동 문서",
+          "href": "https://fastapi.tiangolo.com/tutorial/first-steps/"
+        },
+        {
+          "label": "FastAPI 공식 문서 · 경로 값과 타입 검사",
+          "href": "https://fastapi.tiangolo.com/tutorial/path-params/"
+        },
+        {
+          "label": "FastAPI 공식 문서 · CLI",
+          "href": "https://fastapi.tiangolo.com/fastapi-cli/"
+        },
+        {
+          "label": "Python 공식 문서 · venv 가상 환경",
+          "href": "https://docs.python.org/3/library/venv.html"
+        },
+        {
+          "label": "HTTP 표준 · 멱등성",
+          "href": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2"
+        },
+        {
+          "label": "HTTP 표준 · PATCH",
+          "href": "https://www.rfc-editor.org/rfc/rfc5789.html#section-2"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "7번 책을 화면에 보여 주려면 어떤 메서드와 주소를 쓰면 좋을까요?",
+          "answer": "GET /books/7을 써요.",
+          "explanation": "/books/7은 대상을 가리키는 주소이고, GET은 정보를 읽겠다는 뜻이에요."
+        },
+        {
+          "question": "책을 처음 등록하는 일과 이미 등록된 책의 제목만 고치는 일에 각각 어떤 메서드가 어울릴까요?",
+          "answer": "새 책 등록은 POST, 제목만 수정하는 일은 PATCH가 어울려요.",
+          "explanation": "새 자원을 추가하는 일과 기존 자원의 일부를 고치는 일은 서로 다른 요청이에요."
+        },
+        {
+          "question": "7번 책을 지운 뒤 같은 삭제 요청을 보내니 404가 왔어요. 그래도 DELETE는 멱등적일까요?",
+          "answer": "네. 한 번을 보내든 두 번을 보내든 그 책이 목록에서 사라진 상태는 같아요.",
+          "explanation": "멱등성은 응답 코드의 일치보다 반복 요청 이후에 서버에 남는 의도한 효과를 봐요."
+        },
+        {
+          "question": "실행 명령의 main:app은 각각 무엇을 가리키나요?",
+          "answer": "main.py 파일과 그 안에 있는 FastAPI 객체 app이에요.",
+          "explanation": "Uvicorn은 이 이름을 보고 어느 파일에서 실행할 앱을 가져올지 찾아요."
+        },
+        {
+          "question": "브라우저에서 GET 요청을 직접 보내 보고 200과 JSON을 확인하려면 어느 주소를 열까요?",
+          "answer": "/docs를 열고 Swagger UI에서 GET /를 실행해요.",
+          "explanation": "GET /를 펼친 뒤 Try it out과 Execute를 누르면 응답 코드와 본문을 확인할 수 있어요."
+        }
+      ]
+    },
+    {
+      "slug": "pydantic-orm-sqlalchemy",
+      "createdAt": "2026-12-12T17:11:55+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 4,
+      "title": "4. Pydantic으로 검사하고 SQLAlchemy로 저장하기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 4주차",
+      "excerpt": "도서관 가입 신청서에 빈칸이나 잘못된 값이 있으면 어떻게 알려줄까요? Pydantic으로 입력과 응답의 규칙을 정하고, SQLAlchemy로 책 한 권을 SQLite에 저장해 봐요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "도서관 가입 신청서는 누가 확인할까요?",
+          "p": [
+            "3주차에는 FastAPI가 인사말을 JSON으로 보내 줬어요. 이번에는 반대로 브라우저가 회원 이름과 나이, 이메일을 담은 가입 신청서를 보내요. 나이 칸에 ‘열두 살’이 적혀 있거나 이름 칸이 비어 있다면, 신청서를 처리하기 전에 무엇이 잘못됐는지 알려 줘야 해요.",
+            "Pydantic은 신청서가 정해 둔 규칙에 맞는지 확인해요. 서버가 처리한 뒤에는 어떤 칸을 답장에 넣을지도 따로 정할 수 있어요. SQLAlchemy는 서비스가 책이나 회원 기록을 관계형 데이터베이스에 저장하고 다시 읽을 때 쓰는 도구예요."
+          ],
+          "illustration": "full-stack-week-four-validation-flow",
+          "illustrationAlt": "가입 신청서가 들어오면 UserIn으로 입력을 검사하고 서버가 요청을 처리한 뒤 UserOut에 정한 항목을 응답에 담는다.",
+          "illustrationCaption": "같은 가입 요청에서도 들어오는 신청서와 나가는 답장은 서로 다른 양식을 써요.",
+          "emphasis": {
+            "strong": [
+              "Pydantic",
+              "SQLAlchemy",
+              "관계형 데이터베이스"
+            ]
+          }
+        },
+        {
+          "title": "Windows에서 4주차 실습 폴더를 준비해요",
+          "p": [
+            "PowerShell에 아래 명령을 한 줄씩 입력해요. 새 폴더에 가상 환경을 만들고, 필요한 도구를 그 안에 설치해요. EmailStr로 이메일 형식을 검사하는 데 필요한 도구도 pydantic[email]을 통해 함께 설치해요.",
+            "코드 예제는 Pydantic 2와 SQLAlchemy 2.0 방식으로 작성했어요. py 명령이 설치되어 있지 않다면 같은 Python을 가리키는 python 명령으로 바꿔 실행해요."
+          ],
+          "example": {
+            "label": "PowerShell · 프로젝트와 패키지 준비",
+            "text": "mkdir pydantic-library\ncd pydantic-library\npy -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install fastapi \"uvicorn[standard]\"\n.\\.venv\\Scripts\\python.exe -m pip install \"pydantic[email]>=2,<3\" \"SQLAlchemy>=2,<2.1\""
+          }
+        },
+        {
+          "title": "자료형과 기본값부터 정해요",
+          "p": [
+            "BaseModel로 신청서 양식을 만들어요. username: str는 이름을 문자열로 받겠다는 뜻이에요. age: int | None = None은 나이로 정수나 None을 받을 수 있고, 나이 칸이 빠지면 기본값으로 None을 넣는다는 뜻이에요. Pydantic 2에서는 None을 허용하는 타입과 생략할 때 쓰는 기본값을 각각 적어요.",
+            "기본 설정에서는 숫자로 바꿀 수 있는 문자열 '12'를 정수 12로 바꿔 줘요. '열두 살'처럼 바로 바꿀 수 없는 값이 들어오면 ValidationError가 나요. 검사를 마친 모델에 model_dump()를 붙이면 Python 딕셔너리로 꺼낼 수 있어요."
+          ],
+          "example": {
+            "label": "user_in.py · 나이가 빠졌을 때와 글자로 들어왔을 때",
+            "text": "from pydantic import BaseModel, ValidationError\n\n\nclass UserIn(BaseModel):\n    username: str\n    age: int | None = None\n\n\nprint(UserIn(username=\"reader\").model_dump())\nprint(UserIn(username=\"reader\", age=\"12\").model_dump())\n\ntry:\n    UserIn(username=\"reader\", age=\"열두 살\")\nexcept ValidationError as error:\n    print(error.errors()[0][\"loc\"])\n"
+          },
+          "emphasis": {
+            "strong": [
+              "BaseModel",
+              "기본값",
+              "None",
+              "ValidationError",
+              "model_dump()"
+            ]
+          }
+        },
+        {
+          "title": "Field로 글자 수와 범위를 검사해요",
+          "p": [
+            "자료형을 정했으면 더 구체적인 규칙을 붙일 수 있어요. 이름은 문자열이면서 3~20자, 나이는 정수이면서 0~120이어야 한다고 정해 봐요. 이런 규칙을 Field에 적으면 FastAPI가 입력을 검사할 때 함께 적용해요."
+          ],
+          "steps": [
+            {
+              "title": "길이와 범위",
+              "body": "min_length=3은 최소 3글자예요. ge=0과 le=120은 0 이상, 120 이하예요. gt=0은 0을 빼고 그보다 큰 값을 받는 조건이에요."
+            },
+            {
+              "title": "우편번호와 이메일",
+              "body": "Address는 신청서 안에 들어가는 작은 주소 양식이에요. pattern으로 우편번호를 숫자 다섯 자리로 정하고, EmailStr로 이메일 형식을 확인해요."
+            },
+            {
+              "title": "양식 여러 장과 추가 규칙",
+              "body": "주소가 여러 개면 list[Address]처럼 양식의 목록을 만들 수 있어요. Field에서 정하기 어려운 조건은 Pydantic 2의 field_validator나 model_validator로 한 칸 또는 여러 칸을 함께 검사할 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Field",
+              "Address",
+              "EmailStr",
+              "field_validator",
+              "model_validator"
+            ]
+          }
+        },
+        {
+          "title": "받을 정보와 돌려줄 정보를 따로 적어요",
+          "p": [
+            "실습의 POST /users는 UserIn으로 요청 본문을 확인해요. 검사를 통과하면 UserOut에 정해 둔 회원 번호, 이름, 이메일, 가입 시각을 201 응답으로 돌려줘요. 가입 신청에 쓰인 password는 성공 응답에 포함되지 않아요. 응답에 사용할 양식은 response_model로 지정해요.",
+            "GET /users/7?limit=30에서는 주소에 들어 있는 7과 물음표 뒤에 있는 30을 따로 읽어요. Path는 회원 번호가 0보다 큰지, Query는 limit가 1~100인지 확인해요. 이 예제는 입력 검사 연습이라 POST는 번호 1을 예시로 돌려주고, GET은 전달받은 번호와 정해 둔 예시 회원 정보를 보여 줘요."
+          ],
+          "example": {
+            "label": "main.py · FastAPI에 입력 모델과 응답 모델 연결",
+            "text": "from datetime import datetime, timezone\nfrom typing import Annotated\n\nfrom fastapi import FastAPI, Path, Query\nfrom pydantic import BaseModel, EmailStr, Field\n\napp = FastAPI()\n\n\nclass Address(BaseModel):\n    city: str\n    zip_code: str = Field(pattern=r\"^[0-9]{5}$\")\n\n\nclass UserIn(BaseModel):\n    username: str = Field(min_length=3, max_length=20)\n    age: int = Field(ge=0, le=120)\n    email: EmailStr\n    password: str = Field(min_length=8)\n    address: Address | None = None\n\n\nclass UserOut(BaseModel):\n    id: int\n    username: str\n    email: EmailStr\n    joined_at: datetime\n\n\n@app.post(\"/users\", response_model=UserOut, status_code=201)\ndef create_user(user: UserIn):\n    return UserOut(\n        id=1,\n        username=user.username,\n        email=user.email,\n        joined_at=datetime.now(timezone.utc),\n    )\n\n\n@app.get(\"/users/{user_id}\", response_model=UserOut)\ndef get_user(\n    user_id: Annotated[int, Path(gt=0)],\n    limit: Annotated[int, Query(ge=1, le=100)] = 10,\n):\n    return UserOut(\n        id=user_id,\n        username=\"reader\",\n        email=\"reader@example.com\",\n        joined_at=datetime.now(timezone.utc),\n    )"
+          },
+          "emphasis": {
+            "strong": [
+              "POST /users",
+              "UserIn",
+              "UserOut",
+              "response_model",
+              "Path",
+              "Query"
+            ]
+          }
+        },
+        {
+          "title": "Swagger UI에서 201과 422를 비교해요",
+          "p": [
+            "같은 폴더에서 .\\.venv\\Scripts\\python.exe -m uvicorn main:app --reload를 실행한 뒤 http://127.0.0.1:8000/docs를 열어요. POST /users를 펼치고 Try it out을 누른 다음 아래 예시를 넣고 Execute를 눌러요. Code에는 201, 응답 본문에는 회원 번호와 이름 등 UserOut에 있는 항목이 나와요.",
+            "강의 PDF 본문에 적힌 예시 비밀번호는 6자예요. 코드의 최소 8자 규칙을 적용하면 422가 나와요. 아래의 성공 예시에서 password를 'short'로 바꿔 같은 요청을 보내 보세요. 오류 응답의 detail에는 어느 칸이 어떤 규칙을 어겼는지 나와요. 이 실습에서 비밀번호와 이메일은 예시 값을 사용해요."
+          ],
+          "example": {
+            "label": "POST /users · 성공 응답을 확인할 예시 JSON",
+            "text": "{\n  \"username\": \"reader\",\n  \"age\": 12,\n  \"email\": \"reader@example.com\",\n  \"password\": \"library-demo-42\",\n  \"address\": {\n    \"city\": \"Seoul\",\n    \"zip_code\": \"02830\"\n  }\n}"
+          },
+          "emphasis": {
+            "strong": [
+              "201",
+              "422",
+              "Try it out",
+              "Execute",
+              "detail"
+            ]
+          }
+        },
+        {
+          "title": "ORM은 파이썬 객체와 데이터베이스 표를 연결해요",
+          "p": [
+            "도서관이 소장한 책을 엑셀처럼 열과 행으로 정리한다고 생각해 봐요. SQLite나 PostgreSQL 같은 관계형 데이터베이스에서는 테이블에 자료를 담고 SQL로 필요한 행을 찾아요. NoSQL에는 JSON과 비슷한 문서로 저장하는 방식도 있어요. 수업의 SQLAlchemy ORM은 관계형 테이블을 다뤄요.",
+            "ORM은 객체-관계 매핑이라는 뜻이에요. 예를 들어 Python의 BookRow 객체 한 개를 books 테이블의 한 행에 연결해요. Python에서 객체를 만들고 읽는 코드를 쓰면 SQLAlchemy가 필요한 SQL을 만들어 줘요. 조회가 복잡하거나 느려지면 실제로 어떤 SQL이 실행되는지도 살펴봐야 해요.",
+            "저장하는 모델과 응답하는 모델은 역할이 달라요. ORM 모델은 데이터베이스 열을 정하고, Pydantic 응답 모델은 돌려줄 항목을 정해요. 응답 모델에 ConfigDict(from_attributes=True)를 설정하면 ORM 객체의 속성에서 필요한 값만 읽어 양식에 맞출 수 있어요."
+          ],
+          "steps": [
+            {
+              "title": "Engine · 데이터베이스에 연결하기",
+              "body": "create_engine()에 SQLite 파일 주소를 알려 주면 그 데이터베이스에 연결할 준비를 해요."
+            },
+            {
+              "title": "ORM 모델 · 표와 열 정하기",
+              "body": "DeclarativeBase에서 만든 모델에 테이블 이름과 id, title 같은 열을 적어요. 기본 키인 id는 행을 구분하는 번호예요."
+            },
+            {
+              "title": "Session · 변경을 확정하고 자료 읽기",
+              "body": "add()로 저장할 객체를 등록하고 commit()으로 변경을 확정해요. Session에서 select()와 scalars()를 함께 쓰면 조회한 모델 객체를 얻을 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "ORM",
+              "SQLAlchemy ORM",
+              "ConfigDict(from_attributes=True)",
+              "관계형 데이터베이스"
+            ]
+          }
+        },
+        {
+          "title": "SQLite에 책을 저장하고 새 세션에서 읽어요",
+          "p": [
+            "아래 예제를 orm_demo.py로 저장하고 .\\.venv\\Scripts\\python.exe orm_demo.py로 실행해요. 이 예제는 가입 API와 별도로 실행하고, 현재 폴더에 library_week4.db 파일을 만들어요. 처음 실행하면 ‘1 별빛 여행’이 표시돼요.",
+            "첫 번째 세션에서 책을 추가하고 commit()을 호출해 저장해요. 두 번째 세션을 새로 열어도 그 책을 읽을 수 있어요. 다시 실행하면 예제 책을 한 권 더 추가하기 때문에 출력되는 행도 하나씩 늘어요."
+          ],
+          "example": {
+            "label": "orm_demo.py · 책 저장과 조회",
+            "text": "from sqlalchemy import create_engine, select\nfrom sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column\n\n\nclass Base(DeclarativeBase):\n    pass\n\n\nclass BookRow(Base):\n    __tablename__ = \"books\"\n\n    id: Mapped[int] = mapped_column(primary_key=True)\n    title: Mapped[str]\n\n\nengine = create_engine(\"sqlite:///library_week4.db\")\nBase.metadata.create_all(engine)\n\nwith Session(engine) as session:\n    session.add(BookRow(title=\"별빛 여행\"))\n    session.commit()\n\nwith Session(engine) as session:\n    for book in session.scalars(select(BookRow).order_by(BookRow.id)):\n        print(book.id, book.title)"
+          },
+          "emphasis": {
+            "strong": [
+              "SQLite",
+              "commit()",
+              "세션"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Pydantic 공식 문서 · 모델과 기본값",
+          "href": "https://pydantic.dev/docs/validation/latest/concepts/models/"
+        },
+        {
+          "label": "Pydantic 공식 문서 · Field 제약조건",
+          "href": "https://pydantic.dev/docs/validation/latest/concepts/fields/"
+        },
+        {
+          "label": "Pydantic 공식 문서 · 검증기",
+          "href": "https://pydantic.dev/docs/validation/latest/concepts/validators/"
+        },
+        {
+          "label": "FastAPI 공식 문서 · 응답 모델",
+          "href": "https://fastapi.tiangolo.com/tutorial/response-model/"
+        },
+        {
+          "label": "SQLAlchemy 2.0 공식 문서 · ORM으로 저장하고 읽기",
+          "href": "https://docs.sqlalchemy.org/en/20/tutorial/orm_data_manipulation.html"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "age: int | None = None이 있는 신청서에서 나이 칸을 빼고 보내면 어떻게 되나요?",
+          "answer": "기본값인 None이 들어가요.",
+          "explanation": "이 선언에서는 None을 값으로 허용하고, 나이 칸을 생략했을 때도 None을 넣기로 했어요."
+        },
+        {
+          "question": "Field(min_length=8)인 비밀번호 칸에 'short'를 넣어 POST /users로 보내면 어떤 결과가 나올까요?",
+          "answer": "입력 검사에 실패해서 422 응답을 받아요.",
+          "explanation": "'short'는 다섯 글자예요. 오류 응답에서 password 항목을 찾아 이유를 확인할 수 있어요."
+        },
+        {
+          "question": "GET /users/7?limit=30에서 7과 30은 각각 어떤 값인가요?",
+          "answer": "7은 경로에 들어 있는 회원 번호이고, 30은 물음표 뒤의 쿼리 값이에요.",
+          "explanation": "예제에서는 Path가 회원 번호를, Query가 limit 값을 검사해요."
+        },
+        {
+          "question": "가입 신청에 받은 password를 성공 응답에서 빼려면 어느 모델을 확인할까요?",
+          "answer": "response_model로 사용하는 UserOut을 확인해요.",
+          "explanation": "UserIn은 받을 항목을, UserOut은 성공 응답에 담을 항목을 정해요."
+        },
+        {
+          "question": "책을 저장한 뒤 새 세션에서도 읽을 수 있게 변경을 확정하는 명령은 무엇인가요?",
+          "answer": "session.commit()이에요.",
+          "explanation": "add()로 등록한 변경을 commit()이 확정해요. 조회는 새 세션에서 select()와 scalars()로 할 수 있어요."
+        }
+      ]
+    },
+    {
+      "slug": "bentoml-model-serving",
+      "createdAt": "2026-12-12T17:18:09+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 6,
+      "title": "6. BentoML로 AI 모델을 API로 열기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 6주차",
+      "excerpt": "학습이 끝난 AI 모델을 다른 앱에서도 쓰려면 어떻게 할까요? BentoML로 영어 글을 요약하고, 붓꽃의 네 가지 길이로 종류를 예측하는 API를 만들어 봐요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "연습을 마친 모델을 다른 앱에서 써요",
+          "p": [
+            "학교에서 꽃의 이름을 알려 주는 앱을 만든다고 해 봐요. 이미 꽃 사진이나 측정값으로 종류를 구분하는 모델을 가르쳐 두었어요. 친구가 앱에서 꽃잎과 꽃받침의 길이를 보내면, 서버는 학습된 모델로 꽃의 종류를 예상하고 답을 돌려줘요.",
+            "모델을 가르치는 일을 학습, 배운 모델로 새 입력에 답하는 일을 추론이라고 해요. 이렇게 앱이나 다른 프로그램이 모델의 답을 받을 수 있도록 운영하는 일이 모델 서빙이에요. 3주차에는 FastAPI로 인사말을 돌려줬죠. 이번에는 BentoML로 모델이 계산한 결과를 API 응답에 담아요."
+          ],
+          "illustration": "full-stack-week-six-serving-flow",
+          "illustrationAlt": "앱이 붓꽃의 길이와 너비를 BentoML 서비스로 보내면 서비스가 학습한 모델로 꽃의 종류를 예측해 앱에 돌려준다.",
+          "illustrationCaption": "학습이 끝난 모델을 서비스에 올리면, 앱은 필요한 값을 보내고 모델이 계산한 답을 받아요.",
+          "emphasis": {
+            "strong": [
+              "학습",
+              "추론",
+              "모델 서빙",
+              "BentoML"
+            ]
+          }
+        },
+        {
+          "title": "바로 답할지, 모아 처리할지 정해요",
+          "p": [
+            "사용자가 버튼을 눌렀다면 화면에서 바로 답을 기다려요. 이런 요청은 온라인 서빙이 어울려요. 하루 동안 모인 꽃 관찰 기록을 밤에 한 번에 분류하는 작업은 배치 서빙이 어울려요. 이번 실습에서는 브라우저에서 요청을 하나씩 보내므로 온라인 방식으로 확인해요.",
+            "온라인 서비스에서도 짧은 시간에 들어온 요청을 모아 모델에 한 번에 보낼 수 있어요. 이를 적응형 배칭이라고 해요. 모델을 효율적으로 쓸 수 있지만, 요청을 모으는 동안 기다리는 시간도 고려해야 해요."
+          ],
+          "steps": [
+            {
+              "title": "온라인 서빙",
+              "body": "관찰 앱에서 ‘분류하기’를 누르면 그 요청의 결과를 바로 돌려줘요."
+            },
+            {
+              "title": "배치 서빙",
+              "body": "하루 동안 모은 관찰 기록을 한 파일로 넘겨 한꺼번에 처리해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "온라인 서빙",
+              "배치 서빙",
+              "적응형 배칭"
+            ]
+          }
+        },
+        {
+          "title": "BentoML에서 모델과 API를 연결해요",
+          "p": [
+            "학습이 끝나면 모델의 설정과 학습한 값이 저장 파일로 남아요. 이런 결과물을 모델 아티팩트라고 해요. BentoML의 모델 저장소에서는 모델에 이름과 버전을 붙여 꺼내 쓸 수 있어요.",
+            "서비스 클래스에는 어떤 모델을 꺼내고, 들어온 값을 어떻게 바꾸고, 어떤 답을 줄지 적어요. @bentoml.service는 이 클래스가 서비스라는 표시이고, @bentoml.api는 그 안의 함수를 HTTP로 부를 수 있다는 표시예요.",
+            "다른 컴퓨터에서도 서비스를 실행할 수 있게 코드와 필요한 패키지, 모델 참조 정보를 정리해 Bento로 묶을 수 있어요. 강의에 나온 BentoService는 이런 서비스를 설명하는 이전 명칭이고, Yatai는 Kubernetes 배포를 돕던 프로젝트예요. 아래 로컬 실습은 서비스 클래스와 모델 저장소를 사용해요."
+          ],
+          "emphasis": {
+            "strong": [
+              "모델 아티팩트",
+              "모델 저장소",
+              "@bentoml.service",
+              "@bentoml.api",
+              "Bento",
+              "Yatai"
+            ]
+          }
+        },
+        {
+          "title": "Windows에서 두 실습을 준비해요",
+          "p": [
+            "아래는 Python 3.12를 사용하는 PowerShell 예시예요. 한 가상 환경에서 두 실습을 할 수 있어요. 요약 모델을 처음 열면 Hugging Face에서 모델 파일을 내려받기 때문에 인터넷 연결과 여유 공간이 필요해요.",
+            "강의에서 쓰는 pipeline(\"summarization\")은 Transformers 4 방식이에요. Transformers 5에서는 이 기능이 제거되어 실습 명령에서 4 버전을 지정했어요. 요약 실습은 강의에서 자동으로 고른 모델 대신, 가볍게 시작할 수 있도록 사용할 모델을 T5-small로 코드에 적었어요."
+          ],
+          "example": {
+            "label": "PowerShell · 설치",
+            "text": "mkdir bentoml-week6\ncd bentoml-week6\npy -3.12 -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install \"bentoml>=1.4,<1.5\" scikit-learn\n.\\.venv\\Scripts\\python.exe -m pip install \"torch>=2.6\" \"transformers>=4.51,<5\""
+          },
+          "emphasis": {
+            "strong": [
+              "Python 3.12",
+              "Transformers 4",
+              "T5-small"
+            ]
+          }
+        },
+        {
+          "title": "실습 1 · 영어 글을 줄이는 API를 열어요",
+          "p": [
+            "다른 사람이 미리 학습해 공개한 요약 모델을 써 봐요. summary_service.py를 만들고 아래 코드를 넣어요. 서버가 시작될 때 모델을 한 번 불러오고, summarize 함수에 영어 글이 들어올 때마다 모델이 짧은 요약을 만들어요.",
+            "같은 폴더에서 .\\.venv\\Scripts\\bentoml.exe serve summary_service:Summarization --host 127.0.0.1을 실행해요. 모델이 준비되면 http://localhost:3000을 열고 Service APIs에서 POST /summarize를 찾아요. Try it out에 다음 절의 JSON을 넣고 Execute를 누르면 답을 볼 수 있어요."
+          ],
+          "example": {
+            "label": "summary_service.py · 요약 서비스",
+            "text": "import bentoml\n\nwith bentoml.importing():\n    from transformers import pipeline\n\n\n@bentoml.service\nclass Summarization:\n    def __init__(self):\n        self.summarizer = pipeline(\n            \"summarization\",\n            model=\"google-t5/t5-small\",\n            model_kwargs={\"use_safetensors\": True},\n            device=-1,\n        )\n\n    @bentoml.api\n    def summarize(self, text: str) -> str:\n        result = self.summarizer(\n            text, max_new_tokens=48, truncation=True, do_sample=False\n        )\n        return result[0][\"summary_text\"]"
+          },
+          "emphasis": {
+            "strong": [
+              "POST /summarize",
+              "Try it out",
+              "Execute"
+            ]
+          }
+        },
+        {
+          "title": "요약 요청을 보내고 원문과 비교해요",
+          "p": [
+            "학교 도서관의 토요일 운영 시간과 새 코너를 소개하는 글을 보내 봐요. HTTP 200이 보이면 요청을 정상적으로 처리했다는 뜻이에요. 응답을 읽고 토요일 운영과 새 독서 코너처럼 중요한 내용이 남아 있는지 원문과 비교해요.",
+            "모델이 쓴 요약은 일부 정보를 빼거나 내용을 다르게 표현할 수 있어요. 결과를 확인한 뒤 PowerShell에서 Ctrl+C를 눌러 요약 서버를 멈추면, 다음 실습에서 같은 3000번 포트를 쓸 수 있어요."
+          ],
+          "example": {
+            "label": "POST /summarize · 영어 원문",
+            "text": "{\n  \"text\": \"The school library will open on Saturday mornings this month. Students can borrow books and read in a new quiet corner near the window. Two volunteers will help visitors find books, and the library will post its opening hours on the school website.\"\n}"
+          },
+          "emphasis": {
+            "strong": [
+              "HTTP 200",
+              "Ctrl+C"
+            ]
+          }
+        },
+        {
+          "title": "실습 2 · 붓꽃 모델을 직접 학습하고 저장해요",
+          "p": [
+            "이번에는 scikit-learn의 Iris 데이터로 붓꽃을 구분하는 모델을 직접 학습해요. 자료에는 꽃받침의 길이와 너비, 꽃잎의 길이와 너비가 센티미터로 들어 있고, 정답은 세 종류 중 하나예요.",
+            "자료를 학습용과 확인용으로 나눠요. RandomForestClassifier는 여러 결정 나무에게 꽃의 종류를 물어보고 그 답을 모아요. fit()으로 학습하고, 따로 빼 둔 자료로 정확도를 확인한 뒤 모델을 iris_rf_model이라는 이름으로 저장해요. 아래 파일을 train_model.py로 저장하고 .\\.venv\\Scripts\\python.exe train_model.py를 실행해요."
+          ],
+          "example": {
+            "label": "train_model.py · 학습하고 모델 저장",
+            "text": "import bentoml.sklearn\nfrom sklearn.datasets import load_iris\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.model_selection import train_test_split\n\niris = load_iris()\nx_train, x_test, y_train, y_test = train_test_split(\n    iris.data, iris.target, test_size=0.2, random_state=42,\n    stratify=iris.target,\n)\n\nmodel = RandomForestClassifier(random_state=42)\nmodel.fit(x_train, y_train)\nprint(f\"확인용 정확도: {model.score(x_test, y_test):.1%}\")\n\nsaved_model = bentoml.sklearn.save_model(\"iris_rf_model\", model)\nprint(saved_model.tag)"
+          },
+          "emphasis": {
+            "strong": [
+              "Iris",
+              "RandomForestClassifier",
+              "확인용",
+              "iris_rf_model"
+            ]
+          }
+        },
+        {
+          "title": "저장된 붓꽃 모델을 예측 API에 연결해요",
+          "p": [
+            "서버는 저장소에서 학습된 모델을 불러와요. IrisInput은 API가 받는 네 칸의 숫자 양식이고, IrisOutput은 돌려줄 양식이에요. 4주차 Pydantic 실습처럼 받을 값과 돌려줄 값을 따로 정했어요.",
+            "모델에 넘길 때는 학습 데이터와 같은 순서로 숫자를 나열해요. 꽃받침 길이, 꽃받침 너비, 꽃잎 길이, 꽃잎 너비 순서예요. 모델의 predict()에는 꽃 한 송이의 숫자 네 개를 행 하나로 넣어요."
+          ],
+          "example": {
+            "label": "iris_service.py · 분류 서비스",
+            "text": "import bentoml\nfrom bentoml.models import BentoModel\nfrom pydantic import BaseModel\n\nwith bentoml.importing():\n    import bentoml.sklearn\n\n\nclass IrisInput(BaseModel):\n    sepal_length: float\n    sepal_width: float\n    petal_length: float\n    petal_width: float\n\n\nclass IrisOutput(BaseModel):\n    prediction: int\n\n\n@bentoml.service(name=\"iris_classifier\")\nclass IrisService:\n    model_ref = BentoModel(\"iris_rf_model:latest\")\n\n    def __init__(self):\n        self.model = bentoml.sklearn.load_model(self.model_ref)\n\n    @bentoml.api\n    def predict(self, data: IrisInput) -> IrisOutput:\n        row = [\n            data.sepal_length,\n            data.sepal_width,\n            data.petal_length,\n            data.petal_width,\n        ]\n        prediction = self.model.predict([row])[0]\n        return IrisOutput(prediction=int(prediction))"
+          },
+          "emphasis": {
+            "strong": [
+              "IrisInput",
+              "IrisOutput",
+              "predict()"
+            ]
+          }
+        },
+        {
+          "title": "예측한 번호를 꽃 이름으로 읽어요",
+          "p": [
+            "같은 폴더에서 .\\.venv\\Scripts\\bentoml.exe serve iris_service:IrisService --host 127.0.0.1을 실행해요. http://localhost:3000에서 POST /predict에 아래 JSON을 보내면 예제로는 {\"prediction\":0}이 나와요. 가장 바깥의 data는 predict 함수에서 입력을 받는 매개변수 이름이에요.",
+            "0은 세토사(setosa), 1은 버시컬러(versicolor), 2는 버지니카(virginica)예요. 한 번 요청해서 예상 번호를 받으면 앱과 모델이 연결됐다는 걸 확인할 수 있어요. 모델이 새 자료에서 얼마나 자주 맞히는지는 학습에 쓰지 않은 여러 행으로 따로 평가해요."
+          ],
+          "example": {
+            "label": "POST /predict · 꽃 한 송이의 측정값(cm)",
+            "text": "{\n  \"data\": {\n    \"sepal_length\": 5.1,\n    \"sepal_width\": 3.5,\n    \"petal_length\": 1.4,\n    \"petal_width\": 0.2\n  }\n}"
+          },
+          "emphasis": {
+            "strong": [
+              "POST /predict",
+              "세토사",
+              "버시컬러",
+              "버지니카"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "BentoML 공식 문서 · 첫 모델 API와 Swagger UI",
+          "href": "https://docs.bentoml.com/en/latest/get-started/hello-world.html"
+        },
+        {
+          "label": "BentoML 공식 문서 · 서비스 만들기",
+          "href": "https://docs.bentoml.com/en/latest/build-with-bentoml/services.html"
+        },
+        {
+          "label": "BentoML 공식 문서 · scikit-learn 모델 저장과 불러오기",
+          "href": "https://docs.bentoml.com/en/latest/reference/bentoml/frameworks/sklearn.html"
+        },
+        {
+          "label": "BentoML 공식 문서 · 적응형 배칭",
+          "href": "https://docs.bentoml.com/en/latest/get-started/adaptive-batching.html"
+        },
+        {
+          "label": "Hugging Face · T5-small 모델 카드",
+          "href": "https://huggingface.co/google-t5/t5-small"
+        },
+        {
+          "label": "Hugging Face · Transformers 5 변경 사항",
+          "href": "https://github.com/huggingface/transformers/blob/main/MIGRATION_GUIDE_V5.md#pipelines"
+        },
+        {
+          "label": "scikit-learn 공식 문서 · Iris 데이터",
+          "href": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "꽃 관찰 앱에서 지금 눌러 바로 답을 받고 싶다면 온라인과 배치 중 어떤 방식이 어울릴까요?",
+          "answer": "온라인 서빙이 어울려요.",
+          "explanation": "앱이 지금 보낸 요청에 바로 예측을 돌려주는 경우예요."
+        },
+        {
+          "question": "앱이 학습된 모델에 새 꽃을 보냈어요. 서버가 꽃의 종류를 예상한 일은 학습과 추론 중 무엇인가요?",
+          "answer": "추론이에요.",
+          "explanation": "학습은 모델이 예시에서 규칙을 익히는 일이고, 추론은 배운 규칙으로 새 입력에 답하는 일이에요."
+        },
+        {
+          "question": "클래스의 summarize 함수를 브라우저에서 호출할 수 있게 표시한 것은 무엇인가요?",
+          "answer": "@bentoml.api예요.",
+          "explanation": "@bentoml.service는 서비스 클래스를, @bentoml.api는 그 안에서 HTTP 요청을 받는 함수를 표시해요."
+        },
+        {
+          "question": "붓꽃 예측에 네 개의 숫자를 보낼 때 모델이 학습한 순서가 중요한 이유는 무엇인가요?",
+          "answer": "각 칸의 숫자가 어떤 길이와 너비인지 모델이 순서로 구분하기 때문이에요.",
+          "explanation": "예를 들어 첫 칸에 꽃받침 길이 대신 꽃잎 길이를 넣으면 모델은 값을 다른 뜻으로 읽어요."
+        },
+        {
+          "question": "POST /predict의 응답이 {\"prediction\":0}이라면 무슨 뜻인가요?",
+          "answer": "모델이 세토사로 예상했어요.",
+          "explanation": "예제에서 0은 세토사, 1은 버시컬러, 2는 버지니카를 뜻해요."
+        }
+      ]
+    },
+    {
+      "slug": "web-crawling-chrome-devtools",
+      "createdAt": "2026-12-12T17:25:31+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 9,
+      "title": "9. 웹 크롤링과 Chrome 개발자 도구",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 9주차",
+      "excerpt": "도서관 웹페이지에서 원하는 책 제목만 찾아볼까요? Chrome 개발자 도구로 화면과 HTML을 살펴보고, Node.js로 제목을 모아 JSON으로 출력해 봐요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "도서관 페이지에서 책 제목만 골라 봐요",
+          "p": [
+            "도서관 웹페이지에는 도서관 이름, 새로 들어온 책, 운영 시간처럼 여러 정보가 있어요. 책 이름 두 개는 눈으로 보고 적을 수 있지만, 페이지가 많아지면 컴퓨터에 반복해서 찾아 달라고 부탁할 수 있어요. 프로그램이 웹페이지를 방문해 자료를 모으는 일을 웹 크롤링이라고 해요.",
+            "먼저 사람이 화면에서 원하는 정보를 찾고, 프로그램도 같은 위치를 찾을 수 있도록 규칙을 정해요. 이번 실습에서는 직접 만든 도서관 페이지에서 책 제목만 골라 JSON 목록을 만들어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "웹 크롤링",
+              "JSON"
+            ]
+          }
+        },
+        {
+          "title": "Chrome 개발자 도구로 화면의 재료를 살펴봐요",
+          "p": [
+            "Chrome에서 F12를 누르거나 화면을 오른쪽 클릭하고 검사를 눌러 개발자 도구를 열어요. 왼쪽 위 요소 선택 화살표를 누른 뒤 화면의 책 제목을 클릭하면, Elements 탭이 제목을 나타내는 HTML 요소를 찾아 줘요. 강의의 Device Toolbar는 화면 너비를 휴대폰처럼 바꿔 보는 도구예요."
+          ],
+          "steps": [
+            {
+              "title": "Elements · 화면의 현재 구조 보기",
+              "body": "화면에 표시된 제목이 어떤 태그와 클래스에 담겼는지 살펴봐요. 옆의 Styles에서는 해당 요소에 적용된 CSS도 볼 수 있어요."
+            },
+            {
+              "title": "Console · 짧은 코드와 결과 확인하기",
+              "body": "직접 작성한 JavaScript를 실행해 제목을 읽어 보고, 페이지의 로그나 오류 메시지도 확인해요."
+            },
+            {
+              "title": "Sources · 스크립트가 실행되는 지점 살펴보기",
+              "body": "내가 만든 페이지의 JavaScript 파일을 열고 줄 번호를 눌러 브레이크포인트를 설정하면 그 줄에서 실행을 멈춰 볼 수 있어요. 용량을 줄이느라 공백이나 이름이 짧아진 코드는 Pretty print로 줄과 들여쓰기를 펼쳐 읽을 수 있어요."
+            },
+            {
+              "title": "Network · 서버에서 받은 내용 보기",
+              "body": "탭을 연 상태에서 새로고침해요. 문서 요청에서 상태 코드를 보고 Response를 열면 서버가 보낸 HTML을 볼 수 있어요. 페이지가 나중에 자료를 요청했다면 Fetch/XHR 요청과 응답도 확인할 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Device Toolbar",
+              "브레이크포인트",
+              "Response",
+              "Fetch/XHR"
+            ]
+          }
+        },
+        {
+          "title": "HTML을 펼치면 DOM이라는 나무가 돼요",
+          "p": [
+            "서버가 처음 보내는 HTML은 글자로 된 문서예요. 브라우저는 이 문서를 읽어 제목 아래에 어떤 목록이 있는지 찾아다닐 수 있는 나무 모양으로 바꿔요. 이 구조를 DOM이라고 해요. h2 같은 HTML 태그를 나타내는 가지는 요소라고 불러요.",
+            "같은 종류의 책 제목 여러 곳에 book-title이라는 class를 붙이면 한 번에 고를 수 있어요. id는 페이지 안에서 한 요소를 가리키는 이름표예요. 찾은 요소의 textContent로 그 안의 글자를 읽어요. 아래 코드는 뒤에서 만든 도서관 페이지의 Chrome Console에서 실행할 수 있어요."
+          ],
+          "example": {
+            "label": "Chrome Console · 새로 들어온 책 제목 찾기",
+            "text": "const headings = document.getElementsByTagName('h2')\nconsole.log(headings[0].textContent.trim())\n// 새로 들어온 책\n\nconst shelf = document.getElementById('new-books')\nconst titles = Array.from(\n  shelf.getElementsByClassName('book-title'),\n  (element) => element.textContent.trim()\n)\nconsole.log(titles)\n// ['별빛 여행', '달 토끼의 책장']"
+          },
+          "emphasis": {
+            "strong": [
+              "DOM",
+              "요소",
+              "class",
+              "id",
+              "textContent"
+            ]
+          }
+        },
+        {
+          "title": "찾는 자료가 어디에 있는지 먼저 확인해요",
+          "p": [
+            "화면의 Elements와 Network의 첫 문서 응답을 나란히 보면, 제목이 처음부터 들어왔는지 나중에 생겼는지 알 수 있어요. 강의의 크롤링 방식 선택도 이 질문에서 시작해요.",
+            "예를 들어 공개 데이터가 HTML 안의 JSON 전용 스크립트에 담겨 있다면, 그 부분을 찾아 JSON.parse()로 자료를 읽을 수 있어요. 내 페이지나 수집이 허용된 자료로 연습하고, 다른 사이트에서는 공식 API 안내와 운영 정책, robots.txt의 요청 규칙을 먼저 확인해요."
+          ],
+          "illustration": "full-stack-week-nine-crawling-sources",
+          "illustrationAlt": "책 제목이 처음 받은 HTML에 있다면 Axios와 Cheerio로, 이용 가능한 API 응답에 있다면 JSON에서, 실행 뒤 화면에 나타난다면 Puppeteer로 렌더링된 요소에서 읽을 수 있다.",
+          "illustrationCaption": "같은 제목이 화면에 보여도 어디에서 들어온 자료인지에 따라 읽는 방법이 달라져요.",
+          "steps": [
+            {
+              "title": "첫 HTML에 제목이 있어요",
+              "body": "Axios로 HTML을 받아 Cheerio의 CSS 선택자로 제목을 고를 수 있어요."
+            },
+            {
+              "title": "제목이 API 응답에 있어요",
+              "body": "이용이 허용된 공개 API라면 응답의 JSON에서 책 제목 필드를 바로 읽을 수 있어요."
+            },
+            {
+              "title": "JavaScript가 실행된 뒤 제목이 생겨요",
+              "body": "Puppeteer로 브라우저를 열고, 코드가 실행되어 요소가 생긴 뒤 DOM에서 자료를 읽을 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Axios",
+              "Cheerio",
+              "Puppeteer",
+              "JSON.parse()",
+              "robots.txt"
+            ]
+          }
+        },
+        {
+          "title": "Windows에서 연습용 도서관을 열어요",
+          "p": [
+            "Node.js 24가 설치된 Windows에서 PowerShell을 열고 아래의 설치 명령을 실행해요. 이번 예제에는 HTTP 요청을 보내는 Axios, HTML 구조를 읽는 Cheerio, 내 컴퓨터에서 HTML 파일을 제공하는 http-server가 필요해요.",
+            "강의에 함께 나온 lodash는 배열이나 객체를 정리할 때, date-fns와 date-fns-tz는 날짜 표시나 시간대 변환을 할 때 쓸 수 있어요. 이번 책 제목 예제에는 세 패키지만 있으면 돼요."
+          ],
+          "example": {
+            "label": "PowerShell · 실습 폴더와 패키지 준비",
+            "text": "node --version\nmkdir crawler-week9\ncd crawler-week9\nnpm.cmd init -y\nnpm.cmd install axios cheerio http-server"
+          }
+        },
+        {
+          "title": "책 두 권이 보이는 HTML 파일을 만들어요",
+          "p": [
+            "실습 폴더에 library.html을 아래처럼 저장해요. h2는 새로 들어온 책을 소개하는 제목이고, class가 book-title인 두 줄은 읽어올 책 이름이에요.",
+            "같은 폴더에서 npm.cmd exec -- http-server . -a 127.0.0.1 -p 8080 -c-1을 실행해요. 서버를 켜 둔 채 Chrome에서 http://127.0.0.1:8080/library.html을 열어요. Elements에서 책 제목의 클래스를 확인하고, Network에서 library.html의 Response에도 같은 이름이 있는지 찾아보세요."
+          ],
+          "example": {
+            "label": "library.html · 연습용 도서관 페이지",
+            "text": "<!doctype html>\n<html lang=\"ko\">\n  <head>\n    <meta charset=\"utf-8\">\n    <title>우리 학교 도서관</title>\n  </head>\n  <body>\n    <h1>우리 학교 도서관</h1>\n    <section id=\"new-books\">\n      <h2>새로 들어온 책</h2>\n      <ul>\n        <li class=\"book-title\">별빛 여행</li>\n        <li class=\"book-title\">달 토끼의 책장</li>\n      </ul>\n    </section>\n  </body>\n</html>"
+          }
+        },
+        {
+          "title": "Node.js로 제목을 모아 JSON을 만들어요",
+          "p": [
+            "아래 코드를 crawler.cjs로 저장해요. Axios가 연습 페이지에 GET을 보내 HTML을 받아요. cheerio.load()가 그 HTML을 읽고, CSS 선택자 #new-books .book-title이 새 책 구역 안의 제목을 골라요.",
+            "강의의 each()는 찾은 요소를 하나씩 처리할 때 쓰고, map()은 제목처럼 필요한 값들을 모을 때 써요. 여기서는 map()으로 글자를 읽고 toArray()로 JavaScript 배열을 만들어요. 배열을 JSON으로 출력하면 다른 프로그램도 같은 목록을 쉽게 읽을 수 있어요."
+          ],
+          "example": {
+            "label": "crawler.cjs · 새 책 제목 추출",
+            "text": "const axios = require('axios')\nconst cheerio = require('cheerio')\n\nasync function main() {\n  const url = 'http://127.0.0.1:8080/library.html'\n  const { data: html } = await axios.get(url, {\n    responseType: 'text',\n    timeout: 5000,\n  })\n\n  const $ = cheerio.load(html)\n  const titles = $('#new-books .book-title')\n    .map((_, element) => $(element).text().trim())\n    .toArray()\n\n  if (titles.length === 0) {\n    throw new Error('책 제목이 없어요. HTML의 선택자를 확인해 주세요.')\n  }\n  console.log(JSON.stringify(titles, null, 2))\n}\n\nmain().catch((error) => {\n  console.error(error.message)\n  process.exitCode = 1\n})"
+          },
+          "emphasis": {
+            "strong": [
+              "cheerio.load()",
+              "CSS 선택자",
+              "each()",
+              "map()",
+              "toArray()"
+            ]
+          }
+        },
+        {
+          "title": "출력한 목록을 브라우저와 비교해요",
+          "p": [
+            "서버는 켜 둔 채 새 PowerShell을 열고, 실습 폴더에서 node crawler.cjs를 실행해요. 터미널에 아래 JSON이 보이면 브라우저에서 살펴본 두 제목과 같은지 확인해요.",
+            "찾은 제목이 없다는 메시지가 뜨면 HTML의 id와 class가 선택자와 같은지 살펴봐요. 요청에 실패하면 브라우저로 같은 주소가 열리는지 확인해요. 끝나면 서버를 실행한 터미널에서 Ctrl+C를 눌러 종료해요."
+          ],
+          "example": {
+            "label": "node crawler.cjs · 예상 출력",
+            "text": "[\n  \"별빛 여행\",\n  \"달 토끼의 책장\"\n]"
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Chrome 공식 문서 · Elements와 DOM 보기",
+          "href": "https://developer.chrome.com/docs/devtools/dom/"
+        },
+        {
+          "label": "Chrome 공식 문서 · Network 요청과 응답 확인",
+          "href": "https://developer.chrome.com/docs/devtools/network/"
+        },
+        {
+          "label": "Cheerio 공식 문서 · HTML 읽기와 요소 선택",
+          "href": "https://cheerio.js.org/docs/intro/"
+        },
+        {
+          "label": "Axios 공식 문서 · 요청 시작하기",
+          "href": "https://axios.rest/pages/getting-started/first-steps"
+        },
+        {
+          "label": "Puppeteer 공식 문서 · 브라우저 자동화",
+          "href": "https://pptr.dev/"
+        },
+        {
+          "label": "IETF 표준 · robots.txt의 요청 규칙",
+          "href": "https://www.rfc-editor.org/rfc/rfc9309.html"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "지금 화면에서 제목의 태그와 클래스를 확인하려면 Chrome의 어느 탭을 볼까요?",
+          "answer": "Elements 탭에서 요소 선택 도구로 제목을 골라요.",
+          "explanation": "선택한 제목에 해당하는 DOM 요소와 클래스 이름을 볼 수 있어요."
+        },
+        {
+          "question": "제목이 처음 받은 HTML에 있었는지 확인하려면 어디를 볼까요?",
+          "answer": "Network에서 처음 받은 문서의 Response를 확인해요.",
+          "explanation": "Elements는 현재 DOM을 보여 주고, Network의 문서 응답은 서버가 처음 보낸 HTML을 보여 줘요."
+        },
+        {
+          "question": "Axios와 Cheerio는 이 실습에서 각각 어떤 일을 하나요?",
+          "answer": "Axios는 HTML을 받아오고, Cheerio는 그 안에서 제목을 골라요.",
+          "explanation": "HTTP로 문서를 받아오는 단계와 문서에서 원하는 요소를 찾는 단계가 이어져요."
+        },
+        {
+          "question": "선택자 #new-books .book-title은 어떤 요소를 찾아요?",
+          "answer": "id가 new-books인 요소 안에서 class가 book-title인 요소들을 찾아요.",
+          "explanation": "#은 id, 점은 class, 사이 공백은 안쪽에 있는 요소를 찾겠다는 뜻이에요."
+        },
+        {
+          "question": "처음 받은 HTML에는 없고, 페이지의 스크립트가 실행된 뒤에만 제목이 나타나요. 어떤 도구로 확인할 수 있나요?",
+          "answer": "Puppeteer로 브라우저를 실행하고 제목이 나타난 뒤 읽을 수 있어요.",
+          "explanation": "브라우저가 스크립트를 실행하면 나중에 추가된 요소도 현재 DOM에 나타나요."
+        }
+      ]
+    },
+    {
+      "slug": "google-sheets-api-json",
+      "createdAt": "2026-12-12T17:30:50+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 10,
+      "title": "10. 구글 시트 API로 표를 읽고 JSON으로 저장하기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 10주차",
+      "excerpt": "도서관 선생님이 구글 시트에 쓴 공지를 프로그램으로 가져와 봐요. 읽기 권한을 받아 표의 행을 가져오고, 첫 줄을 제목으로 삼아 JSON으로 저장해요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "도서관 공지를 표 한 장에서 관리해요",
+          "p": [
+            "도서관 선생님이 토요일 운영 시간과 새 독서 모임을 구글 시트에 적어 둔다고 해 봐요. 여러 사람이 같은 표를 보며 내용을 수정할 수 있고, 필요할 때 엑셀 파일을 가져오거나 엑셀 형식으로 저장할 수 있어요.",
+            "지난 9주차에는 웹페이지의 HTML에서 책 제목을 골랐어요. 이번에는 Google Sheets API에 어느 문서의 어느 칸을 달라고 요청해요. 행과 열이 있는 표를 받아 공지 목록으로 바꾸면, 웹사이트 같은 다른 프로그램에서도 사용할 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "구글 시트",
+              "Google Sheets API"
+            ]
+          }
+        },
+        {
+          "title": "OAuth는 앱에 읽을 권한을 건네요",
+          "p": [
+            "프로그램에서 내 구글 시트를 읽으려면, 먼저 내가 그 프로그램에 읽어도 좋다고 알려 줘야 해요. 구글 로그인과 동의 화면을 통해 앱에 필요한 권한을 건네는 방법을 OAuth라고 해요.",
+            "동의하면 앱은 액세스 토큰을 받아 API 요청에 함께 보내요. 액세스 토큰을 받은 프로그램도, 로그인한 계정이 읽을 수 있는 문서에서 동의한 범위의 작업만 할 수 있어요. 앱이 요청할 권한의 범위를 스코프라고 불러요. 이번에는 시트 읽기 전용 스코프인 spreadsheets.readonly를 요청해요.",
+            "credentials.json에는 내 실습 앱을 구글에 알려 주는 설정이 들어 있어요. 액세스 토큰은 사용자의 동의가 끝난 뒤에 발급돼요. 실습 파일은 로컬 폴더에 보관하고, 인증 설정과 토큰은 공개 저장소에 올리지 않아요."
+          ],
+          "emphasis": {
+            "strong": [
+              "OAuth",
+              "액세스 토큰",
+              "스코프",
+              "spreadsheets.readonly",
+              "credentials.json"
+            ]
+          }
+        },
+        {
+          "title": "Google Cloud에서 실습 앱을 준비해요",
+          "p": [
+            "구글 계정으로 실제 표를 읽으려면 브라우저를 열 수 있는 내 컴퓨터에서 준비해요. Google Cloud 콘솔에서 실습 프로젝트를 만든 뒤 아래 순서로 설정해요."
+          ],
+          "steps": [
+            {
+              "title": "Sheets API 켜기",
+              "body": "API 및 서비스의 라이브러리에서 Google Sheets API를 찾아 사용을 눌러요. 지금 실습할 프로젝트가 선택되어 있는지 확인해요."
+            },
+            {
+              "title": "동의 화면 설정하기",
+              "body": "Google Auth platform의 Branding에서 앱 이름과 연락처를 등록해요. Audience에서 앱을 사용할 계정을 정해요. 외부 앱을 테스트 상태로 실습한다면 시트에 접근할 내 계정을 테스트 사용자로 추가해요."
+            },
+            {
+              "title": "읽기 전용 권한 정하기",
+              "body": "Data Access에서 실습에 필요한 Google Sheets 읽기 전용 스코프를 확인해요. 코드에서도 같은 권한만 요청해요."
+            },
+            {
+              "title": "데스크톱 클라이언트 만들기",
+              "body": "Clients에서 유형을 Desktop app으로 골라 클라이언트를 만들어요. 다운로드한 설정을 credentials.json이라는 이름으로 실습 폴더에 두어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Google Cloud",
+              "Google Auth platform",
+              "Sheets API",
+              "Desktop app"
+            ]
+          }
+        },
+        {
+          "title": "문서 주소와 읽을 칸을 구분해요",
+          "p": [
+            "본인이 읽을 수 있는 빈 구글 시트 문서를 만들어 아래처럼 입력하고, 아래쪽 탭 이름을 notice로 바꿔요. 문서 URL에서 /d/와 /edit 사이의 글자가 스프레드시트 ID예요. 그 ID는 문서 전체를 가리켜요.",
+            "어느 칸을 읽을지는 범위로 지정해요. notice!A1:B100은 notice 탭의 A열과 B열에서 1행부터 100행까지 읽겠다는 뜻이에요. 범위 첫 줄인 A1, B1에 열 이름을 넣어요. B3의 TRUE는 논리값이고, B2는 비워 두어요."
+          ],
+          "example": {
+            "label": "연습용 notice 탭",
+            "text": "A1 = message       B1 = hidden\nA2 = 도서관 토요일 개방\nA3 = 독서 모임 준비 중  B3 = TRUE"
+          },
+          "emphasis": {
+            "strong": [
+              "스프레드시트 ID",
+              "범위",
+              "notice!A1:B100"
+            ]
+          }
+        },
+        {
+          "title": "표의 첫 줄을 JSON 항목 이름으로 써요",
+          "p": [
+            "spreadsheets.values.get()에 문서 ID와 범위를 보내면 data.values에서 표의 값을 받아요. 행 방향으로 받으면 ‘행들의 목록’이 오고, 각 행 안에 왼쪽부터 셀 값이 들어 있어요. 줄 끝의 빈칸은 배열에서 빠질 수 있어요.",
+            "첫 번째 행의 message와 hidden을 항목 이름으로 써요. 둘째 행의 첫 값은 message에 넣고, 둘째 값이 비어 있으면 hidden에 null을 넣어요. false와 0도 값이므로 그대로 둬요. 이렇게 해 두면 JSON을 읽는 프로그램이 각 값의 뜻을 바로 알 수 있어요."
+          ],
+          "illustration": "full-stack-week-ten-sheets-json-flow",
+          "illustrationAlt": "구글 시트의 첫 줄을 열 제목으로 읽고 API가 돌려준 행 배열을 이용해 각 공지에 항목 이름을 붙인 JSON을 만드는 흐름.",
+          "illustrationCaption": "표의 첫 줄을 제목표로 사용하면 각 행의 값을 JSON 객체로 옮길 수 있어요.",
+          "example": {
+            "label": "API에서 받은 행 배열의 예",
+            "text": "[\n  [\"message\", \"hidden\"],\n  [\"도서관 토요일 개방\"],\n  [\"독서 모임 준비 중\", true]\n]"
+          },
+          "emphasis": {
+            "strong": [
+              "spreadsheets.values.get()",
+              "data.values",
+              "null"
+            ]
+          }
+        },
+        {
+          "title": "Node.js로 공지 목록을 파일에 저장해요",
+          "p": [
+            "Node.js가 설치된 Windows PowerShell에서 새 실습 폴더를 만들고 npm.cmd init -y를 실행해요. 이어 npm.cmd install googleapis @google-cloud/local-auth@3을 실행해요. 아래 코드는 read-sheet.mjs로 저장해요.",
+            "Google의 Node.js 실습에서 사용하는 로컬 인증 도우미로 브라우저 동의를 진행해요. API에는 사용할 범위만 요청하고, UNFORMATTED_VALUE를 지정해서 논리값과 숫자 같은 값을 셀의 자료형에 맞게 읽어요. 변환이 끝나면 현재 폴더의 notice.json에 저장해요."
+          ],
+          "example": {
+            "label": "read-sheet.mjs · 시트 읽기와 JSON 저장",
+            "text": "import { writeFile } from 'node:fs/promises'\nimport { resolve } from 'node:path'\nimport { authenticate } from '@google-cloud/local-auth'\nimport { google } from 'googleapis'\n\nconst demoRows = [\n  ['message', 'hidden'],\n  ['도서관 토요일 개방'],\n  ['독서 모임 준비 중', true],\n]\n\nfunction rowsToObjects(rows) {\n  if (rows.length === 0) return []\n  const [firstRow, ...dataRows] = rows\n  const columns = firstRow.map((value) => String(value ?? '').trim())\n\n  if (columns.length === 0 ||\n      columns.some((column) => !column) ||\n      dataRows.some((row) => row.length > columns.length) ||\n      new Set(columns).size !== columns.length) {\n    throw new Error('첫 행의 열 이름을 빠짐없이 다르게 적어 주세요.')\n  }\n\n  return dataRows\n    .filter((row) => row.some((value) => value != null && value !== ''))\n    .map((row) => Object.fromEntries(\n      columns.map((key, i) => [\n        key, row[i] === '' ? null : row[i] ?? null,\n      ]),\n    ))\n}\n\nasync function readRows() {\n  if (process.argv.includes('--demo')) return demoRows\n\n  const spreadsheetId = process.env.SHEET_ID?.trim()\n  if (!spreadsheetId) throw new Error('SHEET_ID에 내 시트 ID를 설정해 주세요.')\n\n  const auth = await authenticate({\n    scopes: ['https://www.googleapis.com/auth/spreadsheets.readonly'],\n    keyfilePath: resolve('credentials.json'),\n  })\n  const sheets = google.sheets({ version: 'v4', auth })\n  const { data } = await sheets.spreadsheets.values.get({\n    spreadsheetId,\n    range: 'notice!A1:B100',\n    majorDimension: 'ROWS',\n    valueRenderOption: 'UNFORMATTED_VALUE',\n  })\n  return data.values ?? []\n}\n\ntry {\n  const notices = rowsToObjects(await readRows())\n  await writeFile('notice.json', JSON.stringify(notices, null, 2) + '\\n', 'utf8')\n  console.log('notice.json에 공지 ' + notices.length + '개 저장')\n} catch (error) {\n  console.error(error.message)\n  process.exitCode = 1\n}"
+          },
+          "emphasis": {
+            "strong": [
+              "Node.js",
+              "UNFORMATTED_VALUE",
+              "notice.json"
+            ]
+          }
+        },
+        {
+          "title": "연습용 배열과 내 시트로 실행해 봐요",
+          "p": [
+            "먼저 node read-sheet.mjs --demo를 실행해요. 프로그램 안에 들어 있는 연습용 행을 읽어서, 로그인 없이도 notice.json의 모양을 확인할 수 있어요.",
+            "실제 시트를 읽으려면 같은 폴더에 credentials.json을 준비하고, PowerShell에서 $env:SHEET_ID = '내 시트의 문서 ID'를 입력한 뒤 node read-sheet.mjs를 실행해요. 브라우저가 열리면 해당 문서를 읽을 수 있는 계정으로 동의해요. 두 실행 모두 같은 이름의 notice.json을 새 결과로 저장해요."
+          ],
+          "example": {
+            "label": "notice.json · 예상 결과",
+            "text": "[\n  { \"message\": \"도서관 토요일 개방\", \"hidden\": null },\n  { \"message\": \"독서 모임 준비 중\", \"hidden\": true }\n]"
+          },
+          "emphasis": {
+            "strong": [
+              "--demo",
+              "SHEET_ID",
+              "notice.json"
+            ]
+          }
+        },
+        {
+          "title": "표가 커지면 읽는 범위와 횟수를 확인해요",
+          "p": [
+            "예제는 A1부터 B100까지만 읽어요. 공지가 100행을 넘으면 읽을 범위를 조정해요. 여러 구역이 필요하면 batchGet으로 범위를 묶어 한 번에 읽을 수 있어요.",
+            "스프레드시트에는 파일이나 셀 수 한도가 있고, Sheets API는 일정 시간에 보낼 수 있는 요청 수를 제한해요. 요청이 몰려서 429가 오면 잠깐 기다렸다가 다시 시도하고, 같은 오류가 반복되면 간격을 늘려요."
+          ],
+          "emphasis": {
+            "strong": [
+              "batchGet",
+              "429"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Google 공식 문서 · Node.js로 Sheets API 시작하기",
+          "href": "https://developers.google.com/workspace/sheets/api/quickstart/nodejs"
+        },
+        {
+          "label": "Google 공식 문서 · OAuth 동의 화면과 스코프",
+          "href": "https://developers.google.com/workspace/guides/configure-oauth-consent"
+        },
+        {
+          "label": "Google 공식 문서 · 셀 범위 가져오기",
+          "href": "https://developers.google.com/workspace/sheets/api/reference/rest/v4/spreadsheets.values/get"
+        },
+        {
+          "label": "Google 공식 문서 · 셀 값 읽기와 쓰기",
+          "href": "https://developers.google.com/workspace/sheets/api/guides/values"
+        },
+        {
+          "label": "Google 공식 문서 · Sheets API 사용 한도",
+          "href": "https://developers.google.com/workspace/sheets/api/limits"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "구글 시트의 문서 ID와 notice!A1:B100은 각각 무엇을 가리키나요?",
+          "answer": "문서 ID는 스프레드시트 전체를, notice!A1:B100은 notice 탭의 읽을 구역을 가리켜요.",
+          "explanation": "API에 문서와 범위를 모두 알려 주면 해당 칸의 값을 받을 수 있어요."
+        },
+        {
+          "question": "이번 실습에서 앱에 주는 OAuth 권한은 무엇인가요?",
+          "answer": "구글 시트 읽기 전용 권한이에요.",
+          "explanation": "spreadsheets.readonly 스코프를 쓰면 이 앱은 접근할 수 있는 시트의 값을 읽을 수 있어요."
+        },
+        {
+          "question": "제목 행이 ['message', 'hidden']이고 첫 공지 줄에 값이 하나만 있으면 JSON의 hidden에는 무엇을 넣나요?",
+          "answer": "null을 넣어요.",
+          "explanation": "응답에서는 줄 끝의 빈 셀이 생략될 수 있어서 변환할 때 빈 값으로 표시해요."
+        },
+        {
+          "question": "내 구글 계정으로 로그인하기 전에 JSON 변환만 확인하려면 어떤 명령을 실행할까요?",
+          "answer": "node read-sheet.mjs --demo를 실행해요.",
+          "explanation": "코드에 있는 예제 행이 해당 시트의 응답을 대신해요."
+        },
+        {
+          "question": "서로 떨어진 여러 구역을 한 번의 요청으로 읽으려면 어떤 메서드를 쓸 수 있나요?",
+          "answer": "batchGet을 쓸 수 있어요.",
+          "explanation": "읽을 범위들을 한 요청에 묶을 수 있어요."
+        }
+      ]
+    },
+    {
+      "slug": "netlify-google-analytics",
+      "createdAt": "2026-12-12T17:35:59+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 11,
+      "title": "11. Netlify로 배포하고 GA4로 방문 기록 보기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 11주차",
+      "excerpt": "도서관 안내 페이지를 인터넷 주소로 열고, 누군가 공지 내용을 펼쳤을 때 어떤 기록이 남는지 알아봐요. Netlify 배포부터 Google 태그 관리자와 GA4 확인까지 따라가요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "내 컴퓨터의 페이지를 친구도 열 수 있게 해요",
+          "p": [
+            "10주차에는 구글 시트의 도서관 공지를 JSON으로 옮겼어요. 이번에는 공지 한 줄을 담은 안내 페이지를 인터넷에 올리고, 친구가 공지를 펼쳤는지 확인하는 방법을 배워요.",
+            "Netlify는 HTML 같은 사이트 파일을 올려두고 인터넷 주소로 열 수 있게 해줘요. 사이트에 넣은 분석 태그는 브라우저에서 실행되고, Google 애널리틱스 4(GA4)는 태그가 보낸 기록을 모아 보여 줘요. Google 태그 관리자(GTM)는 어떤 행동에서 어떤 태그를 실행할지 정하는 데 쓰여요."
+          ],
+          "illustration": "full-stack-week-eleven-netlify-analytics-flow",
+          "illustrationAlt": "방문자가 Netlify에 게시된 안내 사이트에서 공지를 펼친다. 브라우저에서는 태그 관리자가 설정된 태그를 실행하고 GA4 보고서에 이벤트가 도착한다.",
+          "illustrationCaption": "Netlify에 올린 사이트에서 일어난 행동을 브라우저의 태그가 GA4로 보내요.",
+          "emphasis": {
+            "strong": [
+              "Netlify",
+              "Google 애널리틱스 4(GA4)",
+              "Google 태그 관리자(GTM)"
+            ]
+          }
+        },
+        {
+          "title": "공지 한 줄이 있는 index.html을 만들어요",
+          "p": [
+            "새 실습 폴더를 만들고 아래 코드를 index.html로 저장해요. 제목은 자신의 영문 이름을 넣어 바꿔도 돼요. 먼저 Chrome에서 파일을 열고 ‘토요일 공지 보기’를 눌러 안내 문장이 펼쳐지는지 확인해요.",
+            "공지가 닫혀 있다가 열릴 때 notice_open이라는 기록을 dataLayer에 넣어요. dataLayer를 태그 관리자에게 읽힐 메모함이라고 생각해 보세요. 이 단계에서는 브라우저가 메모를 남기고, 뒤에서 GTM 태그를 연결하면 그 행동을 GA4로 보낼 수 있어요."
+          ],
+          "example": {
+            "label": "index.html · 도서관 안내 페이지",
+            "text": "<!doctype html>\n<html lang=\"ko\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n    <title>우리 학교 도서관</title>\n  </head>\n  <body>\n    <main>\n      <h1>우리 학교 도서관</h1>\n      <details id=\"library-notice\">\n        <summary>토요일 공지 보기</summary>\n        <p>이번 달 토요일에는 도서관을 오전 10시에 열어요.</p>\n      </details>\n    </main>\n    <script>\n      window.dataLayer = window.dataLayer || []\n      const notice = document.getElementById('library-notice')\n\n      notice.addEventListener('toggle', () => {\n        if (notice.open) {\n          window.dataLayer.push({ event: 'notice_open' })\n        }\n      })\n    </script>\n  </body>\n</html>"
+          },
+          "emphasis": {
+            "strong": [
+              "index.html",
+              "notice_open",
+              "dataLayer"
+            ]
+          }
+        },
+        {
+          "title": "Netlify에 실습 폴더를 올려요",
+          "p": [
+            "Netlify에 로그인해서 팀의 Projects에 있는 업로드 영역이나 Netlify Drop을 열어요. index.html이 바로 들어 있는 폴더를 끌어 놓으면, 처음 배포가 끝난 뒤 netlify.app으로 끝나는 사이트 주소를 받을 수 있어요.",
+            "강의처럼 영문 이름으로 주소를 만들고 싶다면 프로젝트 설정의 이름 관리에서 프로젝트 이름을 바꿔요. 기본 주소의 앞부분에도 바뀐 이름이 반영될 수 있으니 설정 화면에 표시된 최신 주소를 열어요. 주소를 정한 뒤 GA4에 등록하면 실습할 때 헷갈리기 쉬운 주소를 하나로 맞출 수 있어요."
+          ],
+          "steps": [
+            {
+              "title": "처음 올리기",
+              "body": "Netlify Drop에 실습 폴더를 올리고, 받은 주소에서 도서관 제목이 나타나는지 확인해요."
+            },
+            {
+              "title": "태그를 추가한 뒤 다시 올리기",
+              "body": "같은 프로젝트의 Deploys에서 수정한 실습 폴더를 다시 올려요. 그 프로젝트의 주소에서 새 파일을 확인해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Projects",
+              "Netlify Drop",
+              "Deploys",
+              "netlify.app"
+            ]
+          }
+        },
+        {
+          "title": "GA4에 방문 기록을 받을 곳을 만들어요",
+          "p": [
+            "Google 애널리틱스에서 계정을 만들거나 기존 계정을 골라요. 그 안에 실습 사이트의 데이터를 모을 GA4 속성을 만들어요. 속성은 보고서를 모아 두는 곳이고, 웹 데이터 스트림은 어느 사이트에서 오는 기록인지 연결하는 입구예요.",
+            "관리 화면에서 웹 데이터 스트림을 만들고 내 Netlify 사이트 주소와 스트림 이름을 적어요. 스트림 상세 화면에 나오는 G-로 시작하는 값이 측정 ID예요. 태그를 설정할 때 이 ID를 사용해야 실습용 보고서에 이벤트가 들어가요."
+          ],
+          "steps": [
+            {
+              "title": "Google 태그를 HTML에 직접 넣기",
+              "body": "웹 스트림의 태그 설치 안내에서 내 사이트용 코드를 복사해 HTML의 head에 넣고 다시 배포해요. GA4 기본 측정을 시작하는 방법이에요."
+            },
+            {
+              "title": "태그 관리자에서 Google 태그 설정하기",
+              "body": "GTM으로 관리하는 경우에는 컨테이너 코드를 사이트에 설치하고, 측정 ID는 GTM 안의 Google 태그에 넣어요. 이 실습의 공지 열기 이벤트는 이 방법으로 이어서 설정해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "속성",
+              "웹 데이터 스트림",
+              "측정 ID",
+              "Google 태그"
+            ]
+          }
+        },
+        {
+          "title": "GTM에서 언제 기록을 보낼지 정해요",
+          "p": [
+            "GTM에서 내 실습 사이트의 웹 컨테이너를 만들어요. 컨테이너는 사이트에 붙일 태그와 작동 조건을 모아 두는 상자예요. GTM-으로 시작하는 값은 컨테이너 ID이고, G-로 시작하는 값은 GA4의 측정 ID예요.",
+            "GTM 설치 화면에서 내 컨테이너 코드를 복사해 안내된 위치에 붙이고 다시 배포해요. 현재 안내에서는 코드가 head 위쪽에 들어가요. 강의처럼 두 조각이 표시되는 설치 안내에서는 두 번째 조각을 body 시작 바로 다음에 붙여요. 기본 측정을 GTM으로 할 때는 같은 측정 ID의 기본 태그가 한 번만 실행되도록 확인해요."
+          ],
+          "steps": [
+            {
+              "title": "기본 Google 태그",
+              "body": "GTM의 태그에서 새 Google 태그를 만들고 GA4 측정 ID를 넣어요. 트리거는 Initialization – All Pages로 설정해 각 페이지에서 기본 측정을 시작해요."
+            },
+            {
+              "title": "공지 열기 트리거",
+              "body": "트리거에서 새 맞춤 이벤트를 만들고 이름을 notice_open으로 적어요. 코드가 dataLayer에 같은 이름을 넣을 때 동작하는 조건이에요."
+            },
+            {
+              "title": "GA4 이벤트 태그",
+              "body": "Google Analytics: GA4 Event 태그를 만들고 측정 ID와 이벤트 이름 notice_open을 넣어요. 방금 만든 맞춤 이벤트 트리거를 연결하고 저장해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "웹 컨테이너",
+              "컨테이너 ID",
+              "트리거",
+              "Initialization – All Pages",
+              "notice_open"
+            ]
+          }
+        },
+        {
+          "title": "페이지를 연 기록과 공지를 펼친 기록을 구분해요",
+          "p": [
+            "GA4는 웹사이트에서 일어난 일을 이벤트라는 이름표로 받아요. 기본 태그가 설정되면 page_view, first_visit, session_start, user_engagement 같은 기록을 볼 수 있어요. 향상된 측정을 켜면 설정에 따라 스크롤, 바깥 사이트로 가는 링크 클릭, 파일 다운로드도 기록할 수 있어요.",
+            "특정 행동에 알맞은 표준 이름이 있다면 추천 이벤트를 쓸 수 있어요. 예를 들어 search는 실제로 검색이 일어날 때 보내는 이벤트예요. 강의에서는 태그 설정 화면을 보여주려고 All Pages 조건을 선택했어요. 실습에서는 공지를 실제로 펼친 순간에만 맞춤 이벤트 notice_open을 보내도록 연결해요."
+          ],
+          "example": {
+            "label": "브라우저에서 확인할 두 가지 행동",
+            "text": "페이지를 열어요 → page_view\n‘토요일 공지 보기’를 펼쳐요 → notice_open\n공지를 닫아요 → 새 notice_open은 생기지 않아요."
+          },
+          "emphasis": {
+            "strong": [
+              "이벤트",
+              "page_view",
+              "향상된 측정",
+              "추천 이벤트",
+              "search"
+            ]
+          }
+        },
+        {
+          "title": "미리보기에서 확인하고 태그를 게시해요",
+          "p": [
+            "먼저 GTM에서 미리보기를 누르고 사이트 주소를 넣어 Tag Assistant를 연결해요. 페이지를 한 번 열고 공지를 펼쳐서, 기본 Google 태그와 공지 열기 태그가 각각 의도한 순간에 실행되는지 살펴봐요.",
+            "GA4의 DebugView에서는 지금 테스트한 브라우저에서 온 이벤트와 값을 시간순으로 볼 수 있어요. page_view가 들어오고, 공지를 펼쳤을 때 notice_open이 한 번 더 추가되는지 확인해요. 설정대로 동작하면 GTM에서 제출하고 게시해요.",
+            "게시 후 GA4 실시간 보고서에서는 최근 5분과 30분의 방문 활동과 이벤트 수를 볼 수 있어요. 실습에서는 사용자 수, 페이지 조회 수, 공지 열기 횟수를 각각 읽어 봐요. 같은 방문자가 페이지를 새로 열면 조회 수는 늘 수 있어요. 나중에는 유입 보고서에서 검색이나 다른 사이트의 링크처럼 방문자가 들어온 경로도 살펴볼 수 있어요."
+          ],
+          "steps": [
+            {
+              "title": "Tag Assistant",
+              "body": "브라우저에서 어떤 태그가 어느 행동에서 실행됐는지 확인해요."
+            },
+            {
+              "title": "DebugView",
+              "body": "테스트 기기에서 보낸 이벤트가 GA4에 들어왔는지 확인해요."
+            },
+            {
+              "title": "실시간 보고서",
+              "body": "최근 방문과 페이지 조회, 이벤트 이름별 횟수를 살펴봐요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Tag Assistant",
+              "DebugView",
+              "실시간 보고서"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Netlify 공식 문서 · 폴더 업로드와 재배포",
+          "href": "https://docs.netlify.com/deploy/create-deploys/#drag-and-drop"
+        },
+        {
+          "label": "Netlify 공식 문서 · 프로젝트 이름과 기본 주소",
+          "href": "https://docs.netlify.com/manage/projects/customize-project-name-and-cover-image/"
+        },
+        {
+          "label": "Google 공식 문서 · GA4 속성과 웹 데이터 스트림",
+          "href": "https://support.google.com/analytics/answer/9304153?hl=ko"
+        },
+        {
+          "label": "Google 공식 문서 · GTM 웹 컨테이너 설치",
+          "href": "https://support.google.com/tagmanager/answer/14847097?hl=ko"
+        },
+        {
+          "label": "Google 공식 문서 · GTM에 Google 태그 추가",
+          "href": "https://support.google.com/tagmanager/answer/14842872?hl=ko"
+        },
+        {
+          "label": "Google 공식 문서 · 맞춤 이벤트 트리거",
+          "href": "https://support.google.com/tagmanager/answer/7679219?hl=ko"
+        },
+        {
+          "label": "Google 공식 문서 · 향상된 측정 이벤트",
+          "href": "https://support.google.com/analytics/answer/9216061?hl=ko"
+        },
+        {
+          "label": "Google 공식 문서 · DebugView",
+          "href": "https://support.google.com/analytics/answer/7201382?hl=ko"
+        },
+        {
+          "label": "Google 공식 문서 · 실시간 보고서",
+          "href": "https://support.google.com/analytics/answer/9271392?hl=ko"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "HTML을 수정한 뒤 기존 사이트 주소에서 새 내용이 보이게 하려면 Netlify에서 무엇을 해야 하나요?",
+          "answer": "기존 프로젝트의 Deploys에서 수정한 폴더를 다시 올려요.",
+          "explanation": "같은 프로젝트에 새 버전을 배포하면 해당 사이트 주소가 새 파일을 보여 줘요."
+        },
+        {
+          "question": "G-로 시작하는 값과 GTM-으로 시작하는 값은 각각 무엇일까요?",
+          "answer": "G-는 GA4 측정 ID이고, GTM-은 태그 관리자 컨테이너 ID예요.",
+          "explanation": "측정 ID는 기록을 받을 웹 스트림을 가리키고, 컨테이너 ID는 사이트에 연결할 태그 모음을 가리켜요."
+        },
+        {
+          "question": "페이지를 열고 공지를 한 번 펼치면 어떤 이벤트 둘을 확인할 수 있나요?",
+          "answer": "페이지를 여는 page_view와 공지를 펼치는 notice_open을 확인해요.",
+          "explanation": "기본 태그가 페이지 조회를 보내고, 공지 열기는 맞춤 이벤트 트리거가 연결된 태그로 보내요."
+        },
+        {
+          "question": "공지 태그가 공지를 펼친 순간에만 실행되게 하려면 어떤 조건을 연결하나요?",
+          "answer": "notice_open이라는 이름을 듣는 맞춤 이벤트 트리거를 연결해요.",
+          "explanation": "페이지 코드도 공지가 열릴 때만 같은 이름을 dataLayer에 넣어요."
+        },
+        {
+          "question": "방금 테스트한 브라우저의 notice_open이 GA4에 도착했는지 자세히 보려면 어디를 열까요?",
+          "answer": "디버그 모드에서 GA4의 DebugView를 열어요.",
+          "explanation": "Tag Assistant는 브라우저에서 태그가 실행됐는지 보여 주고, DebugView는 GA4에 도착한 테스트 이벤트를 보여 줘요."
+        }
+      ]
+    },
+    {
+      "slug": "bootstrap-responsive-web",
+      "createdAt": "2026-12-12T17:42:17+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 12,
+      "title": "12. Bootstrap으로 반응형 화면 만들기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 12주차",
+      "excerpt": "같은 도서관 화면을 휴대폰과 컴퓨터에서 열어 봐요. Bootstrap으로 책 카드를 알맞게 배치하고, React에서 버튼과 알림, 메뉴와 선택 상자를 조합해요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "화면이 좁아지면 책 카드는 어떻게 놓일까요?",
+          "p": [
+            "지난주에는 도서관 안내 페이지를 인터넷에 올리는 방법을 배웠어요. 이번에는 그 화면에 책 카드 두 개를 놓아 봐요. 컴퓨터에서는 나란히 읽기 좋지만, 휴대폰에서 카드 두 개를 한 줄에 넣으면 각 카드가 좁아져요.",
+            "화면의 너비에 맞춰 칸의 수와 배치를 바꾸는 것을 반응형 웹 디자인이라고 해요. Bootstrap은 버튼이나 카드의 기본 모양과 화면을 나누는 그리드를 준비해 둔 프론트엔드 도구예요. 어떤 모양과 배치를 쓸지 HTML의 class, 또는 React 컴포넌트의 속성으로 정할 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "반응형 웹 디자인",
+              "Bootstrap",
+              "그리드"
+            ]
+          }
+        },
+        {
+          "title": "직접 꾸민 버튼과 준비된 버튼",
+          "p": [
+            "HTML에 button을 적으면 누를 수 있는 버튼이 생겨요. CSS를 쓰면 글자색과 배경색, 글자와 테두리 사이의 여백을 정할 수 있어요. 강의는 버튼 하나를 이렇게 직접 꾸며 보는 것부터 시작해요.",
+            "Bootstrap CSS를 연결하면 class에 btn과 btn-primary를 적는 방법도 있어요. btn은 버튼의 기본 모양을, btn-primary는 주로 쓰는 버튼의 색을 골라요. React-Bootstrap에서는 Button의 variant에 primary를 넣어 같은 종류의 버튼을 고를 수 있어요. 나란히 두고 싶은 버튼은 ButtonGroup으로 묶을 수 있어요."
+          ],
+          "example": {
+            "label": "HTML과 CSS · 버튼에 모양 입히기",
+            "text": "<style>\n  .library-button {\n    padding: 8px 16px;\n    border: 0;\n    border-radius: 6px;\n    color: white;\n    background: #155cab;\n  }\n</style>\n\n<button type=\"button\" class=\"library-button\">도서관 안내</button>\n\n<!-- Bootstrap CSS가 연결된 경우 -->\n<button type=\"button\" class=\"btn btn-primary\">도서관 안내</button>"
+          },
+          "emphasis": {
+            "strong": [
+              "btn",
+              "btn-primary",
+              "Button",
+              "variant",
+              "ButtonGroup"
+            ]
+          }
+        },
+        {
+          "title": "한 줄을 12칸으로 나눠요",
+          "p": [
+            "책상을 가로로 12칸 나눈다고 생각해 봐요. 좁은 화면에서는 책 하나가 12칸을 써서 꽉 채워요. 넓어지면 책 하나에 6칸씩 주면 두 권을 나란히 둘 수 있어요. 화면의 배치가 바뀌는 기준 너비를 브레이크포인트라고 해요.",
+            "React-Bootstrap의 Container는 내용의 바깥 범위를 잡고, Row는 카드가 들어가는 줄을 만들고, Col은 한 카드가 몇 칸을 쓸지 정해요. Col에 xs={12}와 md={6}을 함께 주면 Bootstrap 5의 기본 설정에서 768px 미만은 한 열, 768px 이상은 두 열이 돼요. Row의 g-3은 카드 사이 간격을 만들어요."
+          ],
+          "illustration": "full-stack-week-twelve-bootstrap-grid",
+          "illustrationAlt": "책 카드 두 장이 768px 미만 화면에서는 위아래 한 열로 배치되고 768px 이상 화면에서는 각각 6칸을 사용해 가로 두 열로 배치된다.",
+          "illustrationCaption": "한 줄 12칸을 기준으로 카드가 쓸 칸 수를 화면 너비에 맞춰 바꿔요.",
+          "emphasis": {
+            "strong": [
+              "12칸",
+              "브레이크포인트",
+              "Container",
+              "Row",
+              "Col",
+              "768px"
+            ]
+          }
+        },
+        {
+          "title": "Bootstrap을 프로젝트에 연결해요",
+          "p": [
+            "간단한 HTML 페이지에는 공식 CDN 주소를 연결하거나, 다운로드한 CSS 파일을 폴더에 넣어 쓸 수 있어요. npm으로 관리하는 React 프로젝트에서는 bootstrap 패키지를 설치하고 CSS를 가져와요. 아래에서 설치하는 react-bootstrap은 Button이나 Card를 React 컴포넌트로 쓸 수 있게 해주고, react-select는 검색하거나 여러 항목을 고를 수 있는 별도 선택 상자를 제공해요.",
+            "강의에서는 Gatsby 프로젝트의 src/pages/bootstrap/index.js에 화면을 넣고 gatsby develop로 /bootstrap/ 경로를 열었어요. 아래 실습은 새 React 프로젝트에서 바로 따라 할 수 있도록 Node.js 24와 Vite로 준비해요."
+          ],
+          "example": {
+            "label": "Windows PowerShell · React 실습 폴더 준비",
+            "text": "npm.cmd create vite@latest bootstrap-library -- --template react --no-interactive\ncd bootstrap-library\nnpm.cmd install bootstrap@5.3 react-bootstrap@2 react-select@5"
+          },
+          "emphasis": {
+            "strong": [
+              "CDN",
+              "bootstrap",
+              "react-bootstrap",
+              "react-select",
+              "Gatsby",
+              "Vite"
+            ]
+          }
+        },
+        {
+          "title": "버튼과 카드, 알림과 메뉴를 한 화면에 넣어요",
+          "p": [
+            "실습 폴더의 src/App.jsx를 아래 코드로 바꿔요. 책 제목과 설명은 Card에 담고, 운영 안내가 열리면 Alert로 보여 줘요. Dropdown에서는 어떤 종류의 책을 볼지 하나 고를 수 있어요.",
+            "관심 주제는 react-select의 Select에 입력해 찾아보고 여러 개를 고를 수 있어요. options는 선택할 항목, isMulti는 여러 개를 고르게 하는 설정이에요. 관심 주제를 한 개만 고르는 상자가 필요할 때는 isMulti 없이 쓸 수 있어요."
+          ],
+          "example": {
+            "label": "src/App.jsx · 반응형 도서관 화면",
+            "text": "import React, { useState } from 'react'\nimport { Alert, Button, Card, Col, Container, Dropdown, Row } from 'react-bootstrap'\nimport Select from 'react-select'\nimport 'bootstrap/dist/css/bootstrap.min.css'\n\nconst topics = [\n  { value: 'space', label: '우주' },\n  { value: 'stories', label: '이야기' },\n]\n\nconst books = [\n  { title: '별빛 여행', topic: 'space', summary: '별과 행성을 만나러 떠나요.' },\n  { title: '달 토끼의 책장', topic: 'stories', summary: '달 토끼의 하루를 읽어요.' },\n]\n\nexport default function App() {\n  const [showHours, setShowHours] = useState(false)\n  const [category, setCategory] = useState('all')\n  const [selectedTopics, setSelectedTopics] = useState([])\n\n  const visibleBooks = category === 'all'\n    ? books\n    : books.filter((book) => book.topic === category)\n  const categoryLabel = topics.find((topic) => topic.value === category)?.label ?? '전체'\n\n  return (\n    <Container as=\"main\" className=\"py-4\">\n      <h1 className=\"mb-3\">우리 학교 도서관</h1>\n\n      <Button\n        variant=\"primary\"\n        type=\"button\"\n        aria-controls=\"library-hours\"\n        aria-expanded={showHours}\n        onClick={() => setShowHours((open) => !open)}\n      >\n        {showHours ? '운영 안내 닫기' : '운영 안내 열기'}\n      </Button>\n      <div id=\"library-hours\">\n        {showHours && (\n          <Alert variant=\"info\" className=\"mt-3\">\n            토요일에는 오전 10시에 문을 열어요.\n          </Alert>\n        )}\n      </div>\n\n      <Dropdown className=\"my-3\" onSelect={setCategory}>\n        <Dropdown.Toggle id=\"library-category\" variant=\"outline-secondary\">\n          책 종류 · {categoryLabel}\n        </Dropdown.Toggle>\n        <Dropdown.Menu>\n          <Dropdown.Item as=\"button\" eventKey=\"all\" active={category === 'all'}>\n            전체\n          </Dropdown.Item>\n          {topics.map(({ value, label }) => (\n            <Dropdown.Item as=\"button\" key={value} eventKey={value} active={category === value}>\n              {label}\n            </Dropdown.Item>\n          ))}\n        </Dropdown.Menu>\n      </Dropdown>\n\n      <Row className=\"g-3\">\n        {visibleBooks.map((book) => (\n          <Col key={book.title} xs={12} md={6}>\n            <Card className=\"h-100\">\n              <Card.Body>\n                <Card.Title as=\"h2\" className=\"h5\">{book.title}</Card.Title>\n                <Card.Text>{book.summary}</Card.Text>\n              </Card.Body>\n            </Card>\n          </Col>\n        ))}\n      </Row>\n\n      <div className=\"mt-4\">\n        <label className=\"form-label\" htmlFor=\"library-topics\">관심 주제</label>\n        <Select\n          inputId=\"library-topics\"\n          instanceId=\"library-topics\"\n          options={topics}\n          value={selectedTopics}\n          onChange={setSelectedTopics}\n          isSearchable\n          isMulti\n          placeholder=\"주제를 찾아 골라요\"\n          noOptionsMessage={() => '맞는 주제가 없어요'}\n        />\n        <p className=\"mt-2\" aria-live=\"polite\">\n          {selectedTopics.length\n            ? '고른 주제: ' + selectedTopics.map((topic) => topic.label).join(', ')\n            : '아직 고른 주제가 없어요.'}\n        </p>\n      </div>\n    </Container>\n  )\n}"
+          },
+          "emphasis": {
+            "strong": [
+              "Card",
+              "Alert",
+              "Dropdown",
+              "Select",
+              "isMulti"
+            ]
+          }
+        },
+        {
+          "title": "브라우저에서 너비를 바꿔 확인해요",
+          "p": [
+            "src/main.jsx를 아래처럼 바꾸고 PowerShell에서 npm.cmd run dev를 실행해요. 한국어 화면의 언어를 알 수 있도록 index.html의 html 태그에 lang=\"ko\"를 설정해요. 터미널에 나온 로컬 주소를 Chrome에서 열어요. Chrome 개발자 도구의 기기 도구 모음에서 너비를 390px로 설정하면 책 카드가 위아래로 놓여요. 화면을 768px 이상으로 넓히면 카드가 나란히 놓여요.",
+            "운영 안내를 열었다가 닫고, 책 종류에서 ‘우주’를 골라 한 권만 보이는지 확인해요. ‘전체’를 고르면 두 권이 돌아와요. 관심 주제 상자에 ‘우’를 입력해 우주를 고른 뒤 이야기도 추가해 보세요. 아래 문장에 두 주제가 표시돼요."
+          ],
+          "example": {
+            "label": "src/main.jsx · React 화면 시작",
+            "text": "import React from 'react'\nimport { createRoot } from 'react-dom/client'\nimport App from './App.jsx'\n\ncreateRoot(document.getElementById('root')).render(<App />)"
+          },
+          "emphasis": {
+            "strong": [
+              "390px",
+              "768px",
+              "전체"
+            ]
+          }
+        }
+      ],
+      "references": [
+        {
+          "label": "Bootstrap 공식 문서 · 시작하기와 파일 연결",
+          "href": "https://getbootstrap.com/docs/5.3/getting-started/introduction/"
+        },
+        {
+          "label": "Bootstrap 공식 문서 · 12칸 그리드",
+          "href": "https://getbootstrap.com/docs/5.3/layout/grid/"
+        },
+        {
+          "label": "Bootstrap 공식 문서 · 브레이크포인트",
+          "href": "https://getbootstrap.com/docs/5.3/layout/breakpoints/"
+        },
+        {
+          "label": "React-Bootstrap 공식 문서 · 설치와 CSS",
+          "href": "https://react-bootstrap.github.io/docs/getting-started/introduction/"
+        },
+        {
+          "label": "React-Bootstrap 공식 문서 · Dropdown",
+          "href": "https://react-bootstrap.github.io/docs/components/dropdowns/"
+        },
+        {
+          "label": "React Select · 검색과 다중 선택",
+          "href": "https://github.com/JedWatson/react-select"
+        },
+        {
+          "label": "Vite 공식 문서 · React 프로젝트 시작",
+          "href": "https://vite.dev/guide/"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "같은 책 카드 두 장이 휴대폰에서는 위아래로, 컴퓨터에서는 옆으로 놓여요. 이런 디자인을 뭐라고 부를까요?",
+          "answer": "반응형 웹 디자인이에요.",
+          "explanation": "화면 너비에 맞춰 카드가 차지하는 칸과 배치를 바꾸기 때문이에요."
+        },
+        {
+          "question": "Col에 xs={12}와 md={6}을 설정하면 390px과 768px에서 각각 한 줄에 카드가 몇 개 들어가나요?",
+          "answer": "390px에서는 한 개, 768px에서는 두 개가 들어가요.",
+          "explanation": "768px부터 카드는 12칸 가운데 6칸을 써서 두 개가 같은 줄에 들어가요."
+        },
+        {
+          "question": "React-Bootstrap의 Button에 variant=\"primary\"를 주면 무엇을 고른 걸까요?",
+          "answer": "기본 버튼 가운데 대표 동작에 쓰는 색과 모양을 골랐어요.",
+          "explanation": "variant는 버튼이나 알림의 용도에 따라 미리 정의된 표현을 선택하는 속성이에요."
+        },
+        {
+          "question": "운영 시간을 강조하는 상자와 책 한 권의 제목과 설명을 담는 상자에는 각각 어떤 컴포넌트가 어울릴까요?",
+          "answer": "운영 시간에는 Alert, 책에는 Card가 어울려요.",
+          "explanation": "Alert는 눈에 띄게 전할 정보를, Card는 서로 관련 있는 내용을 함께 담아요."
+        },
+        {
+          "question": "관심 주제 상자에서 검색하고 주제 두 개를 고르게 하려면 무엇을 쓰나요?",
+          "answer": "react-select의 Select를 쓰고 isMulti를 켜요.",
+          "explanation": "검색으로 원하는 항목을 찾고, isMulti로 여러 선택을 한 상자에 담을 수 있어요."
+        }
+      ]
+    },
+    {
+      "slug": "v0-frontend-mvp",
+      "createdAt": "2026-12-12T17:47:25+09:00",
+      "kind": "tech",
+      "group": "ai-masters",
+      "parentSlug": "full-stack-service-development",
+      "seriesOrder": 13,
+      "title": "13. v0로 프론트엔드 MVP 만들기",
+      "category": "AI MASTERS · FULL-STACK DEVELOPMENT · 13주차",
+      "excerpt": "말로 설명한 과제 관리 화면을 브라우저에서 열어 봐요. v0로 첫 화면을 만들고, 마감일과 모바일 배치를 개선한 뒤 코드를 내려받아 Windows에서 실행해요.",
+      "meta": "풀스택서비스구축",
+      "status": "record",
+      "presentation": "article",
+      "sections": [
+        {
+          "title": "말로 설명한 화면을 눌러볼 수 있게 만들어요",
+          "p": [
+            "12주차에는 Bootstrap 컴포넌트를 조합해 도서관 화면을 만들었어요. 이번에는 ‘진행 중인 과제만 골라 볼 수 있는 화면을 만들어 줘’라고 설명한 뒤, 나온 화면을 직접 눌러 보며 다듬어요.",
+            "v0는 Vercel이 만든 웹 개발 도구예요. 만들고 싶은 화면을 글로 설명하거나, 본인이 만든 스케치나 Figma 디자인을 참고 자료로 줄 수 있어요. 브라우저에서 미리보기를 열어 보고, 옆에서 코드를 확인하거나 다음 요청을 적을 수 있어요.",
+            "MVP는 핵심 기능을 먼저 써 볼 수 있게 만든 작은 버전이에요. 이번 과제의 예로는 내가 할 과제를 한눈에 보고 상태에 따라 골라 보는 화면이면 충분해요. 비슷한 방법으로 소개 페이지나 내부 관리 도구의 초안도 만들어 볼 수 있어요."
+          ],
+          "emphasis": {
+            "strong": [
+              "v0",
+              "미리보기",
+              "MVP"
+            ]
+          }
+        },
+        {
+          "title": "첫 요청에 누구를 위한 화면인지 적어요",
+          "p": [
+            "v0.app에 로그인하고 새 대화에서 시작해요. Projects에서 작업을 찾고, 이전 대화로 돌아가 같은 화면을 이어서 수정할 수 있어요. 이미 정해 둔 디자인 시스템이 있다면 색과 컴포넌트 같은 공통 규칙을 함께 참고할 수 있어요.",
+            "첫 프롬프트에는 이 화면을 누가 쓰는지, 무슨 정보가 필요한지, 버튼을 누르면 어떤 일이 일어나는지 적어요. 과제 자료처럼 위에는 과목 이름, 가운데는 과제 목록, 오른쪽에는 상태 필터를 배치한다고 설명해 봐요. 사람 이름이나 과제 데이터는 연습용 예시를 써요."
+          ],
+          "example": {
+            "label": "첫 프롬프트 · 대학원 과제 목록 만들기",
+            "text": "대학원생이 제출할 과제를 확인하는 대시보드를 만들어 줘.\nNext.js App Router, React, TypeScript, Tailwind CSS와 shadcn/ui를 사용해 줘.\n\n위쪽에는 과목 이름과 예시 사용자 이름을 보여 줘.\n가운데에는 과제 제목, 짧은 설명, 진행률이 있는 카드 3장을 놓아 줘.\n오른쪽에는 '모든 과제', '진행 중', '완료' 상태 필터를 배치해 줘.\n필터를 누르면 카드 목록이 해당 상태로 바뀌게 해 줘.\n처음에는 화면 안의 예시 데이터로 동작하게 해 줘."
+          },
+          "emphasis": {
+            "strong": [
+              "Projects",
+              "디자인 시스템",
+              "프롬프트",
+              "상태 필터"
+            ]
+          }
+        },
+        {
+          "title": "미리보기에서 눌러 보고 한 번씩 고쳐요",
+          "p": [
+            "첫 화면이 뜨면 ‘진행 중’과 ‘완료’를 각각 눌러, 각 상태에 맞는 카드가 남는지 확인해요. 나온 결과를 보고 한 번에 확인할 수 있을 만큼 구체적인 내용을 다음 요청으로 적어요.",
+            "강의 과제에서는 과제 카드에 마감일과 난이도 배지를 추가했어요. 난이도 배지는 ‘쉬움’, ‘보통’, ‘어려움’을 작게 보여 주는 표식이에요. 휴대폰에서 필터가 답답해 보인다면 좁은 화면에서 어디로 옮길지도 요청에 적어요. 수정한 화면을 다시 열고 상태 필터도 한 번씩 눌러 봐요.",
+            "대화에서 새 버전이 생기면 버전 메뉴로 이전 화면도 열 수 있어요. 처음 화면과 수정한 화면을 나란히 확인하면 과제에 개선 내용을 설명하기 쉬워요."
+          ],
+          "illustration": "full-stack-week-thirteen-v0-iteration",
+          "illustrationAlt": "첫 요청에 과제 카드와 상태 필터를 적고 미리보기에서 필터 동작을 확인한다. 마감일과 난이도를 추가해 달라고 요청한 뒤 화면을 다시 확인한다.",
+          "illustrationCaption": "첫 화면을 눌러 봐야 어느 부분을 어떻게 바꿔 달라고 할지 구체적으로 적을 수 있어요.",
+          "example": {
+            "label": "수정 프롬프트 · 마감일과 모바일 배치 개선",
+            "text": "각 카드에 마감일을 'YYYY-MM-DD' 형식으로 표시해 줘.\n난이도는 '쉬움', '보통', '어려움' 중 하나를 이름이 보이는 배지로 넣어 줘.\n\n너비 390px에서는 과제 카드가 한 열로 보이게 해 줘.\n휴대폰에서는 상태 필터가 목록 위에 오게 하고 가로 스크롤 없이 모두 누를 수 있게 해 줘.\n수정 후 '진행 중'과 '완료' 필터를 눌렀을 때 해당 카드만 보이는지 확인해 줘."
+          },
+          "emphasis": {
+            "strong": [
+              "마감일",
+              "난이도 배지",
+              "390px"
+            ]
+          }
+        },
+        {
+          "title": "생성된 코드에서 화면의 자리도 찾아봐요",
+          "p": [
+            "v0의 Code 화면을 열면 프로젝트의 파일을 볼 수 있어요. 강의처럼 Next.js를 사용한 결과에서 React는 화면 조각을 조합하고, Tailwind CSS는 여백과 색, 화면 너비에 따라 달라지는 배치를 클래스 이름으로 적어요. shadcn/ui는 버튼이나 카드 같은 화면 조각의 출발점으로 쓰여요.",
+            "한 번에 화면을 만들어 보기 좋은 도구지만, 상태 필터처럼 행동이 정확해야 하는 부분과 여러 화면에 걸친 코드 스타일은 직접 살펴볼 일이 있어요. 과제 예시는 가상의 값으로 실습하고, 실제 계정 정보나 API 키가 필요한 기능은 별도로 설계해요."
+          ],
+          "steps": [
+            {
+              "title": "app/layout.tsx",
+              "body": "여러 페이지가 함께 쓰는 HTML 구조나 글꼴, 공통 배치를 설정해요."
+            },
+            {
+              "title": "app/page.tsx",
+              "body": "처음 열리는 화면을 만들어요. 예시에서는 과제 목록과 상태 필터가 이어지는 곳이에요."
+            },
+            {
+              "title": "app/globals.css",
+              "body": "여러 화면에 적용하는 스타일과 Tailwind CSS 연결을 확인할 수 있어요."
+            },
+            {
+              "title": "components 폴더",
+              "body": "카드나 헤더처럼 따로 나눈 화면 조각을 찾아볼 수 있어요. 프로젝트마다 파일 이름은 달라질 수 있어요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Code",
+              "React",
+              "Tailwind CSS",
+              "shadcn/ui"
+            ]
+          }
+        },
+        {
+          "title": "코드를 내려받아 Windows에서 열어요",
+          "p": [
+            "v0에서 결과를 확인했다면 프로젝트 메뉴에서 코드를 ZIP으로 내려받아 압축을 풀어요. GitHub에 연결된 프로젝트는 해당 저장소에서도 가져올 수 있어요. VS Code에서 package.json이 보이는 폴더를 열고, 터미널이 그 폴더에서 시작하는지 확인해요.",
+            "아래는 과제 자료처럼 npm을 쓰는 프로젝트를 위한 PowerShell 명령이에요. 다른 패키지 관리자가 지정된 프로젝트라면 README와 package.json의 안내를 따라요. 개발 서버가 켜지면 터미널에 표시된 Local 주소를 Chrome에서 열어 화면을 확인해요."
+          ],
+          "example": {
+            "label": "VS Code PowerShell · npm 프로젝트 실행",
+            "text": "node --version\nnpm.cmd --version\nnpm.cmd install\nnpm.cmd run dev"
+          },
+          "emphasis": {
+            "strong": [
+              "ZIP",
+              "VS Code",
+              "package.json",
+              "Local"
+            ]
+          }
+        },
+        {
+          "title": "최종 화면과 모바일 화면을 확인해요",
+          "p": [
+            "과제 자료의 Network 주소는 개발 서버가 터미널에 표시하는 주소예요. Network 줄에 나온 주소로 사이트를 열어 최종 화면을 남겨요. 같은 실습 네트워크에 있는 기기에서 확인할 때도 내 컴퓨터에 표시된 주소를 사용해요.",
+            "Chrome에서 개발자 도구의 기기 도구 모음을 켜고 너비를 390px로 바꿔 봐요. 필터 버튼이 화면에 들어오는지, 카드가 한 열로 읽히는지, 긴 제목이나 마감일이 잘리지 않는지 확인해요. 전체, 진행 중, 완료를 눌러 본 뒤 가로 스크롤도 확인해요."
+          ],
+          "steps": [
+            {
+              "title": "데스크톱",
+              "body": "모든 과제에서 카드 3장을 볼 수 있는지, 상태를 바꾸면 그에 맞는 카드가 나타나는지 확인해요."
+            },
+            {
+              "title": "모바일",
+              "body": "카드가 한 열에 보이고 위쪽 상태 필터를 모두 누를 수 있는지 확인해요."
+            }
+          ],
+          "emphasis": {
+            "strong": [
+              "Network",
+              "기기 도구 모음",
+              "390px"
+            ]
+          }
+        },
+        {
+          "title": "과제에 제출할 기록을 모아요",
+          "p": [
+            "완성 화면만 보면 무엇을 요청했고 어떤 점이 좋아졌는지 알기 어려워요. 과제 PDF에서는 첫 요청부터 로컬 실행까지 확인할 수 있도록 아래 자료를 제출하게 해요."
+          ],
+          "bullets": [
+            "프롬프트 내용 · 첫 요청과 수정 요청을 읽을 수 있게 남겨요.",
+            "UI 반복 개선 · 수정된 화면을 캡처해 마감일과 난이도처럼 달라진 부분을 볼 수 있게 해요.",
+            "VS Code 터미널 실행 화면 · 개발 서버가 켜지고 주소가 나온 화면을 남겨요.",
+            "Network 주소에서 실행한 최종 UI · 터미널에 표시된 주소로 연 브라우저 화면을 남겨요.",
+            "모바일 레이아웃 · 좁은 너비에서 카드와 필터가 보이는 화면을 남겨요."
+          ]
+        }
+      ],
+      "references": [
+        {
+          "label": "v0 공식 문서 · 첫 프로젝트와 미리보기",
+          "href": "https://v0.app/docs/quickstart"
+        },
+        {
+          "label": "v0 공식 문서 · 자연어 요청 작성",
+          "href": "https://v0.app/docs/text-prompting"
+        },
+        {
+          "label": "v0 공식 문서 · 스크린샷과 참고 파일",
+          "href": "https://v0.app/docs/screenshots"
+        },
+        {
+          "label": "v0 공식 문서 · 이전 버전 확인",
+          "href": "https://v0.app/docs/versions"
+        },
+        {
+          "label": "v0 공식 문서 · GitHub에 연결하기",
+          "href": "https://v0.app/docs/github"
+        },
+        {
+          "label": "Next.js 공식 문서 · 설치와 개발 서버",
+          "href": "https://nextjs.org/docs/app/getting-started/installation"
+        },
+        {
+          "label": "Chrome 공식 문서 · 모바일 화면 확인하기",
+          "href": "https://developer.chrome.com/docs/devtools/device-mode/"
+        }
+      ],
+      "exercises": [
+        {
+          "question": "과제 관리 화면의 MVP에서 가장 먼저 확인할 동작은 무엇인가요?",
+          "answer": "과제 목록을 보고 상태에 따라 과제를 골라 볼 수 있는지 확인해요.",
+          "explanation": "이 화면의 핵심은 해야 할 일을 찾는 것이므로, 예시 과제와 상태 필터로 먼저 확인할 수 있어요."
+        },
+        {
+          "question": "첫 프롬프트를 쓸 때 ‘멋진 화면을 만들어 줘’보다 어떤 정보를 더 적으면 좋을까요?",
+          "answer": "누가 쓰는 화면인지, 어떤 정보가 필요한지, 눌렀을 때 어떻게 동작할지를 적어요.",
+          "explanation": "과제 카드와 상태 필터처럼 확인할 수 있는 요구를 적으면 미리보기에서 결과를 점검하기 쉬워요."
+        },
+        {
+          "question": "과제 카드에 마감일과 난이도를 추가한 다음 무엇을 다시 눌러볼까요?",
+          "answer": "진행 중과 완료 필터를 다시 눌러 봐요.",
+          "explanation": "새 정보가 보이는지 확인하고, 상태에 맞게 목록이 바뀌는 동작도 함께 점검해요."
+        },
+        {
+          "question": "내려받은 Next.js 앱의 첫 화면을 수정하려면 어느 파일부터 찾아볼까요?",
+          "answer": "app/page.tsx부터 살펴봐요.",
+          "explanation": "App Router에서 이 파일은 첫 화면을 담당해요. 카드가 별도 조각이면 components 폴더에서 찾을 수도 있어요."
+        },
+        {
+          "question": "과제 PDF가 요구한 실행 화면 중 작은 화면에서 카드와 필터가 보이는 자료는 무엇인가요?",
+          "answer": "모바일 레이아웃 캡처예요.",
+          "explanation": "Chrome 기기 도구 모음에서 폭을 줄이면 필터가 눌리는지와 카드가 잘리지 않는지를 함께 확인할 수 있어요."
+        }
+      ]
     },
     {
       "slug": "aruco-markers-vs-uwb",

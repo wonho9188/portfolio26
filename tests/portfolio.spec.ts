@@ -196,11 +196,11 @@ test("graduate courses open articles beside the sidebar and preserve direct link
     /#\/blog\?topic=ai-masters&article=understanding-big-data$/,
   );
   await expect(
-    article.getByRole("heading", { name: "빅데이터 이해" }),
+    article.getByRole("heading", { name: "2. 빅데이터 이해와 데이터 분석" }),
   ).toBeVisible();
   await expect(dataCourse).toHaveAttribute("aria-current", "true");
   await expect(
-    sidebar.getByRole("link", { name: "빅데이터 이해", exact: true }),
+    sidebar.getByRole("link", { name: "2. 빅데이터 이해와 데이터 분석", exact: true }),
   ).toHaveAttribute("aria-current", "page");
   await page.reload();
   await expect(dataCourse).toHaveAttribute("aria-current", "true");
@@ -228,7 +228,7 @@ test("graduate courses open articles beside the sidebar and preserve direct link
   await dataCourse.click();
   await expect(article).toBeFocused();
   await expect(
-    article.getByRole("heading", { name: "빅데이터 이해" }),
+    article.getByRole("heading", { name: "2. 빅데이터 이해와 데이터 분석" }),
   ).toBeInViewport();
 });
 
