@@ -48,6 +48,7 @@ import llmWeekElevenFlip from "../assets/llm-week-eleven-flip.svg";
 import llmWeekTwelveConsistency from "../assets/llm-week-twelve-consistency.svg";
 import llmWeekThirteenFeedback from "../assets/llm-week-thirteen-feedback.svg";
 import llmFinalExamCover from "../assets/llm-final-exam-cover.svg";
+import graduateExamCover from "../assets/graduate-exam-cover.svg";
 
 export const links = {
   email: "mailto:wonho9188@gmail.com",
@@ -351,6 +352,7 @@ export const articleIllustrations: Record<string, string> = {
   "llm-week-twelve-consistency": llmWeekTwelveConsistency,
   "llm-week-thirteen-feedback": llmWeekThirteenFeedback,
   "llm-final-exam-cover": llmFinalExamCover,
+  "graduate-exam-cover": graduateExamCover,
 };
 export type Post = {
   slug: string;
