@@ -476,7 +476,7 @@ function PostArticle({
           )}
           {visibleSections.map((s, i) => (
             <section
-              key={`${s.title}-${screenIndex}`}
+              key={`${i}-${s.title}-${screenIndex}`}
               id={`section-${i}`}
               tabIndex={-1}
             >

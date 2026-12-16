@@ -9639,6 +9639,48 @@
       ]
     },
     {
+      "slug": "meditation-in-code",
+      "createdAt": "2026-12-16T23:19:04+09:00",
+      "kind": "life",
+      "group": "personal-thoughts",
+      "title": "개발 코드로 구현한 명상",
+      "category": "REFLECTIONS",
+      "excerpt": "",
+      "meta": "나의 생각",
+      "status": "record",
+      "numberSections": false,
+      "sections": [
+        {
+          "title": "",
+          "p": [
+            "명상의 본질은 이상한 망상으로부터 내 생각을 현실로 한번씩 꺼내는 연습이라고 한다. 사람은 부정적인 감정에 빠지면, 그 감정을 계속 곱씹으면서 헤어나오지 못하는 늪에 빠지곤 하는데, 자신이 늪에 빠진 것을 인지하고, 한번씩 그 부정적인 생각 덩어리에서 스스로 꺼내보는 것이다.",
+            "100번 시도해도 101번 부정적인 생각이 또 들텐데, 그럼 또 101번 현실로 자신을 꺼내도록 반복하는 것\n그것을 명상이라고 한다.",
+            "이것을 개발자가 코드로 구현한다면 아래와 같을 거 같다."
+          ],
+          "example": {
+            "label": "Python",
+            "text": "def thought():\n    worry()\n    regret()\n    self_criticism()\n    anxiety()\n    thought()"
+          }
+        },
+        {
+          "title": "",
+          "p": [
+            "늪에 빠진다는 것은 걱정하고, 자기 혐오하고, 불안함을 담은 생각 함수를 재귀적으로 무한 반복하는 것이다. 이 때 명상을 하면, 아래와 같은 코드가 실행된다."
+          ],
+          "example": {
+            "label": "Python",
+            "text": "while meditating:\n    if notice_mind_wandering():\n        gently_return_to_present()"
+          }
+        },
+        {
+          "title": "",
+          "p": [
+            "즉 명상을 하면 내 마음을 알아차리는 함수가 실행되면서 현실로 되돌아오는 것이다."
+          ]
+        }
+      ]
+    },
+    {
       "slug": "things-i-want-to-do",
       "createdAt": "2026-12-07T23:37:43+09:00",
       "kind": "life",
